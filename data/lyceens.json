@@ -1,5 +1,5 @@
 {
-  "maj": "27/11/2026 00:48",
+  "maj": "29/11/2026 12:51",
   "titre": "Révolte lycéenne — France 2026",
   "intro": "Mouvement lycéen et étudiant : blocus des lycées, revendications sur les moyens de l'éducation, réponse du gouvernement. Quatre lectures ici : la chronique « Version des Lycéens » (le fil jour après jour, écrit du point de vue des élèves, chapitres transverses en fin de fil), la « Version du gouvernement », les « Faits multisources » (les seules informations corroborées par plusieurs médias indépendants) et la « Chronologie résumée » des jalons.",
   "note": "Badge ✅ vérifié : information corroborée par au moins deux médias indépendants. Badge ⚠️ non vérifié : une seule source à ce stade — une piste, pas un fait. Les déclarations sont attribuées à leurs auteurs, jamais reformulées.",
@@ -19,6 +19,19 @@
     "Mercredi 7 octobre (lendemain de l'acte III) : cours perturbés dans 459 lycées ; usage des grenades assourdissantes suspendu ; le policier auteur du tir tendu au visage d un élève est mis en examen ; à Lens, la mère du lycéen amputé annonce porter plainte ; Laurent Nuñez juge « excessif » de parler de répression policière."
   ],
   "version_gouvernement": [
+    {
+      "id": "amx1s3naq-gc0s",
+      "date": "29/11/2026",
+      "titre": "Mouvement lycéen et étudiant : l'interdiction des mortiers d'artifice prolongée jusqu'au 12 décembre",
+      "texte": "Alors que les blocages et mobilisations se poursuivent dans plusieurs établissements scolaires et universitaires, le gouvernement veut limiter les risques de violences. L'interdiction de vente et d'u…",
+      "source": "20 minutes / Europe 1",
+      "sources": [
+        "20 minutes",
+        "Europe 1"
+      ],
+      "url": "https://www.europe1.fr/police-justice/mouvement-lyceen-et-etudiant-linterdiction-des-mortiers-dartifice-prolongee-jusquau-12-decembre-1246858?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+      "verifie": true
+    },
     {
       "id": "amwwripaq-1xtw",
       "date": "25/11/2026",
@@ -176,23 +189,6 @@
         "L'Humanité"
       ],
       "url": "https://www.lefigaro.fr/politique/crise-etudiante-valerie-pecresse-propose-de-deployer-en-urgence-des-cameras-dans-50-lycees-d-ile-de-france-20261112",
-      "verifie": true
-    },
-    {
-      "id": "amwdfrd47-fnvo",
-      "date": "12/11/2026",
-      "titre": "Tirs de mortiers, incendies, violences sur les proviseurs… Le mouvement lycéen se radicalise alors que les discussions …",
-      "texte": "Cibles directes des violences, les proviseurs appellent l’État à prendre ses responsabilités. Depuis le début du mouvement, 245 personnels ont été blessés, indique le ministre de l’Éducation qui déno…",
-      "source": "Le Figaro / franceinfo / La Croix / Libération / Mediapart / BFMTV",
-      "sources": [
-        "Le Figaro",
-        "franceinfo",
-        "La Croix",
-        "Libération",
-        "Mediapart",
-        "BFMTV"
-      ],
-      "url": "https://www.lefigaro.fr/actualite-france/mortiers-tires-a-l-interieur-des-lycees-incendies-violences-sur-les-proviseurs-le-mouvement-lyceen-se-radicalise-alors-que-les-discussions-sont-dans-l-impasse-20261112",
       "verifie": true
     }
   ],
