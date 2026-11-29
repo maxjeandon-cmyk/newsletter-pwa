@@ -1,17 +1,17 @@
 {
-  "date": "28/11/2026",
-  "heure": "22:07",
+  "date": "29/11/2026",
+  "heure": "11:51",
   "relevesOng": {
-    "rafraichis": 0,
-    "echecs": 1,
-    "publie": false
+    "rafraichis": 8,
+    "echecs": 2,
+    "publie": true
   },
   "lyceens": {
-    "nouvelles": 0,
+    "nouvelles": 1,
     "fusionnees": 0,
-    "moissonnes": 5,
+    "moissonnes": 7,
     "total": 22,
-    "publie": false
+    "publie": true
   },
   "etudiants": {
     "items": 0,
@@ -23,13 +23,13 @@
   "verifs": [
     {
       "nom": "validate-latest.js",
-      "ok": true,
-      "detail": "\n[Cohérence]\n  ✅ date dans le HTML — recherche de « 25/11/2026 »\n\n48/48 contrôles passés (format 14 chapitres)\nÉdition conforme — publication validée. 🌱\n\nToutes les éditions récentes sont conformes. 🌱"
+      "ok": false,
+      "detail": "  ✅ boutons avec data-resume — trouvé(s)=15\n  ✅ <script> de partage équilibré\n\n[Cohérence]\n  ✅ date dans le HTML — recherche de « 27/11/2026 »\n\n48/48 contrôles passés (format 14 chapitres)\nÉdition conforme — publication validée. 🌱\n1 édition(s) non conforme(s).\n"
     },
     {
       "nom": "check-site.js",
       "ok": true,
-      "detail": "=== check-site ===\nℹ️  latest.json : 62 édition(s), plus récente 2026-11-27\nℹ️  édition 2026-11-27 : JSON OK, HTML 81937 octets, structure OK\nℹ️  site public joignable (1461 octets)\n\nSite et édition conformes. 🌱"
+      "detail": "=== check-site ===\nℹ️  latest.json : 64 édition(s), plus récente 2026-11-28\nℹ️  édition 2026-11-28 : JSON OK, HTML 62689 octets, structure OK\nℹ️  site public joignable (1461 octets)\n\nSite et édition conformes. 🌱"
     },
     {
       "nom": "sonde notifications",
@@ -38,13 +38,13 @@
     },
     {
       "nom": "ong-releve.js",
-      "ok": false,
-      "detail": "0 rafraîchi(s), 1 échec(s) — relevé précédent conservé pour les sites muets"
+      "ok": true,
+      "detail": "8 rafraîchi(s), 2 échec(s) — relevé précédent conservé pour les sites muets"
     },
     {
       "nom": "lyceens.js",
       "ok": true,
-      "detail": "0 nouvelle(s) info, 0 fusionnée(s) sur 5 moissonnée(s) — 22 au total"
+      "detail": "1 nouvelle(s) info, 0 fusionnée(s) sur 7 moissonnée(s) — 22 au total"
     },
     {
       "nom": "etudiants.js",
@@ -52,6 +52,8 @@
       "detail": "0 info(s) des dernières heures, 0 paragraphe(s) ajouté(s)"
     }
   ],
-  "problemes": [],
-  "intervention": "Aucune intervention nécessaire : éditions et site publics conformes."
+  "problemes": [
+    "validate-latest.js"
+  ],
+  "intervention": "Anomalies détectées — aucune correction automatique appliquée (éditions/ figé) : correction manuelle requise."
 }
