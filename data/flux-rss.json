@@ -1041,6 +1041,16 @@
       "ligne": "sciences et environnement par la BBC"
     },
     {
+      "id": "rfi-sciences",
+      "nom": "RFI — Sciences",
+      "emoji": "🔬",
+      "categorie": "Sciences 🔬",
+      "flux": [
+        "https://www.rfi.fr/science/rss"
+      ],
+      "ligne": "sciences par RFI"
+    },
+    {
       "id": "spacenews",
       "nom": "SpaceNews",
       "emoji": "🚀",
@@ -1089,6 +1099,26 @@
         "https://www.france24.com/fr/culture/rss"
       ],
       "ligne": "culture par France 24"
+    },
+    {
+      "id": "rfi-culture",
+      "nom": "RFI — Culture",
+      "emoji": "🎭",
+      "categorie": "Culture & idées 🎭",
+      "flux": [
+        "https://www.rfi.fr/culture/rss"
+      ],
+      "ligne": "culture par RFI"
+    },
+    {
+      "id": "le-monde-idees",
+      "nom": "Le Monde — Idées",
+      "emoji": "🧠",
+      "categorie": "Culture & idées 🎭",
+      "flux": [
+        "https://www.lemonde.fr/idees/rss_full.xml"
+      ],
+      "ligne": "débats et idées du Monde"
     }
   ]
 }
