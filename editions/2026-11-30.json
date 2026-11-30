@@ -1,364 +1,461 @@
 {
- "date": "2026-11-30",
- "genere_le": "2026-11-29T23:20:24.215Z",
- "html": "editions/2026-11-30.html",
- "resume_executif": [
-  "IA : OpenAI et Apple s'accusent mutuellement de vol de secrets industriels alors que le cr\u00e9ateur de ChatGPT pr\u00e9pare ses premiers objets connect\u00e9s, et Anthropic agace les math\u00e9maticiens avec une \u00ab preuve \u00bb de l'hypoth\u00e8se de Riemann v\u00e9rifi\u00e9e par ordinateur (S10)(S11)(S12).",
-  "Spatial : SpaceX doit lancer dimanche le cargo Cygnus NG-25, baptis\u00e9 S.S. James A. Lovell, vers la Station spatiale internationale, et l'US Space Force attend son tour \u00e0 Vandenberg apr\u00e8s un report (S4).",
-  "\u00c9conomie : l'Opep+ reporte la mise en \u0153uvre de nouvelles r\u00e9f\u00e9rences de production de p\u00e9trole, l'UE inflige 471,9 millions d'euros d'amendes au trio mondial des parfums, et le Smic fran\u00e7ais passe \u00e0 12,51 euros brut de l'heure au 1er d\u00e9cembre (S5)(S37)(S8).",
-  "Politique et monde : le S\u00e9nat adopte la partie recettes du budget 2027 apr\u00e8s l'avoir largement modifi\u00e9e, Teddy Riner affirme d\u00e9tenir une centaine de parrainages, et l'Espagne porte la droite au pouvoir avec l'appui de l'extr\u00eame droite (S7)(S18)(S33).",
-  "G\u00e9opolitique : la Russie revendique 1 017 drones ukrainiens abattus en une nuit, Volodymyr Zelensky reproppose un cessez-le-feu sans passer par les \u00c9tats-Unis, et Isra\u00ebl entre dans une s\u00e9quence in\u00e9dite judiciaire et politique (S1)(S2)(S5)."
- ],
- "chapitres": [
-  {
-   "id": "intelligence-artificielle",
-   "emoji": "\ud83e\udd16",
-   "nom": "Intelligence artificielle",
-   "resume": "OpenAI et Apple s'accusent mutuellement de vol de secrets industriels devant la justice californienne alors que le cr\u00e9ateur de ChatGPT (1,2 milliard d'utilisateurs hebdomadaires revendiqu\u00e9s) pr\u00e9pare ses premiers objets connect\u00e9s avec le studio de Jony Ive, pendant qu'Anthropic d\u00e9fraie la chronique scientifique avec une preuve de l'hypoth\u00e8se de Riemann v\u00e9rifi\u00e9e par ordinateur, et que la Banque des\u2026"
-  },
-  {
-   "id": "spatial",
-   "emoji": "\ud83d\ude80",
-   "nom": "Spatial",
-   "resume": "Dimanche charg\u00e9 au programme : un Falcon 9 de SpaceX doit lancer le cargo Cygnus NG-25, baptis\u00e9 S.S. James A. Lovell en l'honneur de l'astronaute des missions Apollo 8 et 13, vers la Station spatiale internationale depuis la Floride, tandis que l'US Space Force attend \u00e0 Vandenberg le tir report\u00e9 de sa constellation de donn\u00e9es USSF-380, et que Rocket Lab vient de battre un nouveau record de\u2026"
-  },
-  {
-   "id": "economie-pour-les-nuls",
-   "emoji": "\ud83d\udcb0",
-   "nom": "L\u2019\u00c9conomie pour les nuls",
-   "resume": "Deux mouvements \u00e0 expliquer ce dimanche : dans le monde, les pays exportateurs de p\u00e9trole de l'Opep+ reportent la mise en \u0153uvre de nouvelles r\u00e9f\u00e9rences de production et Bruxelles inflige 471,9 millions d'euros d'amendes au trio mondial des parfums pour entente ; en France, le Smic monte de 1,6 % \u00e0 partir du 1er d\u00e9cembre, et le ministre du Commerce avertit que \u00ab l'inflation dans l'alimentaire est\u2026"
-  },
-  {
-   "id": "droit-pour-les-nuls",
-   "emoji": "\u2696\ufe0f",
-   "nom": "Le Droit pour les nuls",
-   "resume": "Le concept du jour tombe \u00e0 point : alors que le S\u00e9nat a r\u00e9int\u00e9gr\u00e9 dimanche la demi-part fiscale \u00e0 vie pour les m\u00e8res c\u00e9libataires, passage en revue du quotient familial, ce m\u00e9canisme qui fait payer moins d'imp\u00f4ts aux foyers avec des enfants ou un parent seul, avec les textes applicables et les pi\u00e8ges courants \u00e0 conna\u00eetre (S7)."
-  },
-  {
-   "id": "jeu-video-pop-culture",
-   "emoji": "\ud83c\udfae",
-   "nom": "Jeu vid\u00e9o & pop culture",
-   "resume": "La Switch 2 dicte l'actualit\u00e9 du week-end : une erreur de prix signal\u00e9e dimanche a fait s'effondrer les stocks, et le programme de sorties de novembre (Zelda : Ocarina of Time, Stellar Blade, Pikmin 4) a anim\u00e9 les discussions des joueurs, entre p\u00e9nurie assum\u00e9e par Nintendo et excited de la communaut#233;xcitation de la communautexcited de la communaut#233;\u00e9 (S32)(S39)."
-  },
-  {
-   "id": "culture",
-   "emoji": "\ud83c\udfad",
-   "nom": "Culture",
-   "resume": "Dimanche calme c\u00f4t\u00e9 grandes premi\u00e8res, riche c\u00f4t\u00e9 curiosit\u00e9s : les salles fran\u00e7aises dig\u00e8rent un mois de novembre charg\u00e9 (Godzilla Minus Zero, nouveau volet d'Hunger Games), la culture physique de la g\u00e9n\u00e9ration Z fait l'objet d'une \u00e9tonnante g\u00e9n\u00e9alogie napol\u00e9onienne, et les sorties de la semaine \u00e0 venir s'annoncent (S32)(S40)(S41)."
-  },
-  {
-   "id": "sciences",
-   "emoji": "\ud83d\udd2c",
-   "nom": "Sciences",
-   "resume": "Trois avanc\u00e9es \u00e0 la loupe ce dimanche : des chercheurs japonais ont cr\u00e9\u00e9 des cellules hybrides hamster-algue surnomm\u00e9es \u00ab planimales \u00bb, un pas th\u00e9orique vers des mammif\u00e8res photosynth\u00e9tiques ; les oiseaux communs de France continuent de d\u00e9cliner ; et les proth\u00e8ses bioniques franchissent un seuil, celles qui redonnent le toucher (S12)(S13)."
-  },
-  {
-   "id": "climat",
-   "emoji": "\ud83c\udf0d",
-   "nom": "Climat",
-   "resume": "Huit jours apr\u00e8s l'\u00e9chec de la COP31 d'Antalya, les cons\u00e9quences se lisent encore dans l'actualit\u00e9 : aucun accord politique g\u00e9n\u00e9ral n'a \u00e9t\u00e9 adopt\u00e9 faute de consensus sur la sortie des \u00e9nergies fossiles, et la comparaison entre les d\u00e9clarations et les r\u00e9alit\u00e9s reste le point de mire de cette newsletter, du silence des engagements \u00e0 l'\u00e9rosion mesur\u00e9e de la biodiversit\u00e9 (S15)(S16)(S44)."
-  },
-  {
-   "id": "politique-francaise",
-   "emoji": "\ud83c\uddeb\ud83c\uddf7",
-   "nom": "Politique fran\u00e7aise",
-   "resume": "Marathon budg\u00e9taire et campagne pr\u00e9sidentielle se superposent : le S\u00e9nat a adopt\u00e9 dimanche la partie recettes du projet de loi de finances 2027 apr\u00e8s l'avoir largement modifi\u00e9e, Teddy Riner affirme d\u00e9tenir une centaine de parrainages et promet d'aller \u00ab au bout \u00bb, et le pr\u00e9sident du Crif met en garde contre le RN \u00e0 cinq mois du scrutin (S7)(S18)(S19)."
-  },
-  {
-   "id": "etats-unis",
-   "emoji": "\ud83c\uddfa\ud83c\uddf8",
-   "nom": "\u00c9tats-Unis",
-   "resume": "L'administration Trump remet la main sur le levier tarifaire : apr\u00e8s la d\u00e9cision de la Cour supr\u00eame de f\u00e9vrier invalidant les droits de douane \u00ab d'urgence \u00bb, l'USTR a propos\u00e9 de nouveaux droits sur 14 \u00e9conomies pour \u00ab surcapacit\u00e9 industrielle \u00bb, dont la Chine jusqu'\u00e0 20 % et l'UE plafonn\u00e9e \u00e0 15 %, \u00e0 quelques jours d'une tr\u00eave commerciale fragile avec P\u00e9kin (S20)(S21)(S25)."
-  },
-  {
-   "id": "chine",
-   "emoji": "\ud83c\udde8\ud83c\uddf3",
-   "nom": "Chine",
-   "resume": "P\u00e9kin dig\u00e8re la proposition de tarifs am\u00e9ricains une semaine apr\u00e8s le sommet Trump-Xi \u00e0 Shenzhen, tandis que la Bourse de Hong Kong termine la semaine en fanfare port\u00e9e par la tech, et que le minist\u00e8re chinois de la D\u00e9fense redonne de la voix sur la mer de Chine m\u00e9ridionale (S22)(S23)(S24)."
-  },
-  {
-   "id": "russie",
-   "emoji": "\ud83c\uddf7\ud83c\uddfa",
-   "nom": "Russie",
-   "resume": "Deuxi\u00e8me nuit d'affil\u00e9e au-dessus du seuil des mille drones : le minist\u00e8re russe de la D\u00e9fense revendique 1 017 drones ukrainiens intercept\u00e9s, dont 542 vers la r\u00e9gion de Moscou, tandis que les frappes russes tuent en Ukraine et que Volodymyr Zelensky reproppose un cessez-le-feu \u00e0 la front, sans passer par les \u00c9tats-Unis (S1)(S2)(S3)."
-  },
-  {
-   "id": "geopolitique",
-   "emoji": "\ud83c\udf10",
-   "nom": "G\u00e9opolitique",
-   "resume": "Le scrutin du jour redessine l'Europe : l'Espagne porte la droite au pouvoir avec l'appui de l'extr\u00eame droite, une premi\u00e8re depuis 1975 ; huit pays dont la France appellent \u00e0 des \u00e9lections palestiniennes au premier trimestre 2027 ; et la justice isra\u00e9lienne s'appr\u00eate \u00e0 demander la peine de mort pour la premi\u00e8re fois dans le pays (S33)(S5)."
-  },
-  {
-   "id": "grande-info-semaine",
-   "emoji": "\ud83d\udcf0",
-   "nom": "Grande information de la semaine",
-   "resume": "La semaine qui s'ach\u00e8ve aura \u00e9t\u00e9 celle de tous les s\u00e9ismes : l'\u00e9chec de la COP31 d'Antalya, la vague de tarifs am\u00e9ricains contre quatorze \u00e9conomies, la victoire de la droite et de l'extr\u00eame droite en Espagne, le sacre du XV de France \u00e0 Twickenham et les violences autour de l'OM, sans oublier la r\u00e9cession officielle de l'\u00e9conomie fran\u00e7aise (S15)(S20)(S33)(S26)(S35)."
-  }
- ],
- "sources": [
-  {
-   "label": "S1 \u2014 20 Minutes (AFP), \u00ab Guerre en Ukraine : un millier de drones d\u00e9truits par la Russie, Zelensky propose \u00e0 nouveau un cessez-le-feu \u00bb",
-   "ref": "https://www.20minutes.fr/monde/ukraine/4266608-20261129-guerre-ukraine-millier-drones-detruits-russie-zelensky-propose-nouveau-cessez-feu",
-   "fiabilite": 4,
-   "maj": "29/11/2026"
-  },
-  {
-   "label": "S2 \u2014 Al Jazeera (AP), \u00ab Russian strikes on Ukraine kill three as Moscow claims to capture village \u00bb",
-   "ref": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village",
-   "fiabilite": 4,
-   "maj": "29/11/2026"
-  },
-  {
-   "label": "S3 \u2014 Political.org, \u00ab Russia and Ukraine trade massive drone barrages... as US-mediated peace talks continue \u00bb",
-   "ref": "https://political.org/2026/11/29/russia-and-ukraine-trade-massive-drone-barrages-killing-at-least-4-as-us-mediated-peace-talks-continue/",
-   "fiabilite": 3,
-   "maj": "29/11/2026"
-  },
-  {
-   "label": "S4 \u2014 Spaceflight Now, couverture de novembre 2026 : NG-25 Cygnus vers l'ISS, USSF-380, record Rocket Lab",
-   "ref": "https://spaceflightnow.com/2026/11/",
-   "fiabilite": 5,
-   "maj": "28/11/2026"
-  },
-  {
-   "label": "S5 \u2014 La Tribune, \u00ab Archives du 29 novembre 2026 \u00bb (Opep+, justice isra\u00e9lienne, tribune de 290 dirigeants, Fillon et accord Verts-LFI, \u00e9tat des mobilisations)",
-   "ref": "https://www.latribune.fr/archives/2026-11-29/",
-   "fiabilite": 4,
-   "maj": "29/11/2026"
-  },
-  {
-   "label": "S6 \u2014 AFP, \u00ab Actualit\u00e9s du dimanche 29 novembre 2026 \u00bb (d\u00e9p\u00eache sans URL publique ; cort\u00e8ges du 28 novembre, Espagne, Papin, appel de huit pays pour des \u00e9lections palestiniennes, Netanyahu-Eisenkot)",
-   "ref": "",
-   "fiabilite": 4,
-   "maj": "29/11/2026"
-  },
-  {
-   "label": "S7 \u2014 Public S\u00e9nat, \u00ab Budget : le S\u00e9nat adopte la partie recettes du projet de loi de finances \u00bb, \u00ab Le S\u00e9nat supprime la fiscalisation des indemnit\u00e9s journali\u00e8res pour les affections de longue dur\u00e9e \u00bb, \u00ab Le S\u00e9nat r\u00e9introduit la demi-part fiscale \u00e0 vie pour les m\u00e8res c\u00e9libataires \u00bb, 29/11/2026",
-   "ref": "https://www.publicsenat.fr/actualites",
-   "fiabilite": 5,
-   "maj": "29/11/2026"
-  },
-  {
-   "label": "S8 \u2014 L\u00e9gifrance, d\u00e9cret n\u00b0 2026-1082 du 25 novembre 2026 portant rel\u00e8vement du Smic \u00e0 12,51 euros brut horaire au 1er d\u00e9cembre",
-   "ref": "https://www.legifrance.gouv.fr/eli/decret/2026/11/25/TRSX2630843D/jo/texte",
-   "fiabilite": 5,
-   "maj": "25/11/2026"
-  },
-  {
-   "label": "S9 \u2014 Service-Public.fr, \u00ab Quelle revalorisation pour le Smic \u00e0 compter du 1er d\u00e9cembre ? \u00bb, communiqu\u00e9 du conseil des ministres et d\u00e9cret au JO",
-   "ref": "https://www.service-public.gouv.fr/particuliers/actualites/A17008",
-   "fiabilite": 5,
-   "maj": "26/11/2026"
-  },
-  {
-   "label": "S10 \u2014 ActuIA, \u00ab Veille IA du 28 novembre 2026 : 21 br\u00e8ves \u00bb (Banque des Territoires/Mistral, MiniMax/OpenRouter, CBS News)",
-   "ref": "https://www.actuia.com/veille/2026-11-28/",
-   "fiabilite": 4,
-   "maj": "28/11/2026"
-  },
-  {
-   "label": "S11 \u2014 Le Monde F\u00e9minin (compilation AFP et presse), \u00ab Revue de presse IA du 28/11/2026 \u00bb, avec l'AFP sur la demande reconventionnelle OpenAI-Apple",
-   "ref": "https://www.lemondefeminin.com/revue-presse-intelligence-artificielle-28b/",
-   "fiabilite": 3,
-   "maj": "28/11/2026"
-  },
-  {
-   "label": "S12 \u2014 Les mots ont un sens, \u00ab Le reste de l'actu \u2013 29 novembre 2026 \u00bb (geo.fr : planimales ; mediapart.fr : hirondelles ; futurism.com : Riemann/Anthropic)",
-   "ref": "https://www.lesmotsontunsens.com/le-reste-de-lactu-29-novembre-2026/",
-   "fiabilite": 3,
-   "maj": "29/11/2026"
-  },
-  {
-   "label": "S13 \u2014 OpenTrends, \u00ab Biotechnology digest \u00b7 2026-11-29 \u00bb (MIT Technology Review : proth\u00e8ses bioniques avec sens du toucher ; Nature ; arXiv)",
-   "ref": "https://opentrends.io/trends/biotech/2026-11-29",
-   "fiabilite": 3,
-   "maj": "29/11/2026"
-  },
-  {
-   "label": "S15 \u2014 ONU Info, \u00ab La COP31 s'ach\u00e8ve sans accord final, les \u00e9nergies fossiles au c\u0153ur des divergences entre \u00c9tats \u00bb",
-   "ref": "https://news.un.org/fr/story/2026/11/1159887",
-   "fiabilite": 5,
-   "maj": "22/11/2026"
-  },
-  {
-   "label": "S16 \u2014 RFI, \u00ab Climat : la COP31 s'ach\u00e8ve officiellement sans \u00eatre parvenue \u00e0 un accord \u00bb",
-   "ref": "https://www.rfi.fr/fr/environnement/20261122-cop31-faute-de-consensus-la-presidence-turque-annonce-le-rejet-de-la-proposition-d-accord-final",
-   "fiabilite": 4,
-   "maj": "22/11/2026"
-  },
-  {
-   "label": "S17 \u2014 ONU Info, \u00ab COP31 : le bras de fer sur les \u00e9nergies fossiles menace l'accord final \u00bb (initiative France-Panama, Monique Barbut)",
-   "ref": "https://news.un.org/fr/story/2026/11/1159882",
-   "fiabilite": 5,
-   "maj": "20/11/2026"
-  },
-  {
-   "label": "S18 \u2014 20 Minutes, \u00ab Pr\u00e9sidentielle 2027 : Teddy Riner affirme avoir une centaine de parrainages, le pr\u00e9sident du Crif se m\u00e9fie du RN \u00bb (J-140)",
-   "ref": "https://www.20minutes.fr/politique/4266594-20261129-presidentielle-2027-teddy-riner-affirme-avoir-centaine-parrainages-president-crif-mefie-rn",
-   "fiabilite": 4,
-   "maj": "29/11/2026"
-  },
-  {
-   "label": "S19 \u2014 Yahoo Actualit\u00e9s/AFP, \u00ab Il faut aller au bout : Teddy Riner assure qu'il ne se retirera pas de la course \u00e0 la pr\u00e9sidentielle \u00bb",
-   "ref": "https://fr.news.yahoo.com/faut-aller-au-bout-teddy-211400961.html",
-   "fiabilite": 4,
-   "maj": "29/11/2026"
-  },
-  {
-   "label": "S20 \u2014 AP/WTOP, \u00ab US to hike tariffs on China, EU, Brazil and others over subsidized factories \u00bb",
-   "ref": "https://wtop.com/national/2026/11/trump-plans-a-20-tariff-on-chinese-goods-and-new-import-taxes-for-the-eu-and-a-dozen-other-major-trading-partners/",
-   "fiabilite": 4,
-   "maj": "25/11/2026"
-  },
-  {
-   "label": "S21 \u2014 RTE/Reuters, \u00ab US proposes new tariffs on trading partners, including EU \u00bb (14 \u00e9conomies, 62 % pour l'abrogation Reuters/Ipsos, effet janvier)",
-   "ref": "https://www.rte.ie/news/us/2026/1125/1600630-us-tariffs/",
-   "fiabilite": 4,
-   "maj": "26/11/2026"
-  },
-  {
-   "label": "S22 \u2014 The Star/SCMP, \u00ab Could potential US tariffs put the US-China trade truce at risk ? \u00bb",
-   "ref": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/29/could-potential-us-tariffs-put-the-us-china-trade-truce-at-risk",
-   "fiabilite": 3,
-   "maj": "29/11/2026"
-  },
-  {
-   "label": "S23 \u2014 The Star/SCMP, \u00ab US proposes new tariffs on China a week after Trump-Xi summit \u00bb (sommet de Shenzhen, taux par \u00e9conomie)",
-   "ref": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/29/us-proposes-new-tariffs-on-china-a-week-after-trump-xi-summit",
-   "fiabilite": 3,
-   "maj": "29/11/2026"
-  },
-  {
-   "label": "S24 \u2014 China Daily Brief, \u00ab Daily Brief \u2014 Sunday, November 29, 2026 \u00bb (Hang Seng Tech +3,61 %, d\u00e9fense chinoise sur la mer de Chine m\u00e9ridionale)",
-   "ref": "https://chinadailybrief.com/daily-brief/2026-11-29",
-   "fiabilite": 3,
-   "maj": "29/11/2026"
-  },
-  {
-   "label": "S25 \u2014 Crowell &amp; Moring, \u00ab USTR Proposes New Section 301 Tariffs on 14 Economies Over Structural Excess Capacity \u00bb",
-   "ref": "https://www.cmtradelaw.com/2026/11/ustr-proposes-new-section-301-tariffs-on-14-economies-over-structural-excess-capacity/",
-   "fiabilite": 4,
-   "maj": "25/11/2026"
-  },
-  {
-   "label": "S26 \u2014 Sky Sports, \u00ab Nations Championship \u2013 France 40-34 South Africa \u00bb (essais Attissogbe x2, Gailleton, Ollivon)",
-   "ref": "https://www.skysports.com/rugby-union/news/13617577/nations-championship-france-40-34-south-africa-theo-attissogbe-try-in-final-play-beats-springboks-in-epic-final-at-allianz-stadium-twickenham",
-   "fiabilite": 4,
-   "maj": "29/11/2026"
-  },
-  {
-   "label": "S27 \u2014 F\u00e9d\u00e9ration fran\u00e7aise de rugby, \u00ab Championnat des Nations : France \u2013 Afrique du Sud 40-34 \u00bb",
-   "ref": "https://www.ffr.fr/actualites/xv-de-france/championnat-des-nations-france-afrique-du-sud-40-34",
-   "fiabilite": 5,
-   "maj": "29/11/2026"
-  },
-  {
-   "label": "S28 \u2014 Equipe-France.fr, \u00ab Attissogbe offre le Championnat des nations aux Bleus apr\u00e8s la sir\u00e8ne \u00bb",
-   "ref": "https://www.equipe-france.fr/rugby/masculin/championnat-des-nations-2026-attissogbe-offre-le-championnat-des-nations-aux-bleus-apres-la-sirene",
-   "fiabilite": 4,
-   "maj": "29/11/2026"
-  },
-  {
-   "label": "S29 \u2014 Formula1.com, \u00ab FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2026 \u2013 RACE RESULT \u00bb",
-   "ref": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result",
-   "fiabilite": 5,
-   "maj": "29/11/2026"
-  },
-  {
-   "label": "S30 \u2014 ESPN, \u00ab 2026 Qatar Airways Qatar Grand Prix F1 Final Results \u00bb",
-   "ref": "https://www.espn.com/f1/race/_/id/600057450",
-   "fiabilite": 4,
-   "maj": "29/11/2026"
-  },
-  {
-   "label": "S31 \u2014 RFI/AFP, \u00ab L1 : Marseille se relance, Lyon rate le coche, Rennes toujours plomb\u00e9 \u00bb",
-   "ref": "https://www.rfi.fr/fr/sport/20261129-l1-marseille-se-relance-lyon-rate-le-coche-rennes-toujours-plomb%C3%A9",
-   "fiabilite": 4,
-   "maj": "29/11/2026"
-  },
-  {
-   "label": "S32 \u2014 20 Minutes, \u00ab Archives du 29 novembre 2026 \u00bb (Dupont, Switch 2, r\u00e9f\u00e9rendum suisse, emmental, Lidl, gens du voyage, Lisnard, Napol\u00e9on et la musculation)",
-   "ref": "https://www.20minutes.fr/archives/2026/11-29",
-   "fiabilite": 3,
-   "maj": "29/11/2026"
-  },
-  {
-   "label": "S33 \u2014 RFI, \u00ab DIRECT \u2013 L\u00e9gislatives en Espagne : d\u00e9faite de Pedro Sanchez, majorit\u00e9 absolue pour la droite avec l'extr\u00eame droite \u00bb",
-   "ref": "https://www.rfi.fr/fr/europe/20261129-direct-%E2%80%93-%C3%A9lections-l%C3%A9gislatives-en-espagne-participation-record-pour-un-scrutin-d%C3%A9cisif-pour-pedro-sanchez",
-   "fiabilite": 4,
-   "maj": "29/11/2026"
-  },
-  {
-   "label": "S35 \u2014 Reuters/Boursier, \u00ab Macron condamne les violences contre des supporters bulgares \u00e0 Marseille \u00bb",
-   "ref": "https://www.boursier.com/actualites/reuters/football-macron-condamne-les-violences-contre-des-supporters-bulgares-a-marseille-431063.html",
-   "fiabilite": 4,
-   "maj": "27/11/2026"
-  },
-  {
-   "label": "S36 \u2014 RTL, \u00ab Violents affrontements, saluts nazis... Des supporters bless\u00e9s au V\u00e9lodrome en marge du match OM-Levski Sofia \u00bb",
-   "ref": "https://www.rtl.fr/sport/football/violents-affrontements-saluts-nazis-des-supporters-blesses-au-velodrome-en-marge-du-match-om-levski-sofia-les-deux-pays-condamnent-des-images-effroyables-7900701167",
-   "fiabilite": 3,
-   "maj": "28/11/2026"
-  },
-  {
-   "label": "S37 \u2014 Commission europ\u00e9enne, communiqu\u00e9 de presse du 25/11/2026 : \u00ab Commission fines Firmenich, Givaudan and IFF \u20ac471.9 million for participating in an international fragrance cartel \u00bb",
-   "ref": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2574/IP_26_2574_EN.pdf",
-   "fiabilite": 5,
-   "maj": "25/11/2026"
-  },
-  {
-   "label": "S38 \u2014 AI-Explorer, \u00ab Mistral vs ChatGPT : lequel choisir ? Comparatif (nov. 2026) \u00bb (indice Artificial Analysis, prix, poids ouverts)",
-   "ref": "https://ai-explorer.io/blog/mistral-vs-chatgpt-ia-francaise-rivaliser-2026/",
-   "fiabilite": 3,
-   "maj": "24/11/2026"
-  },
-  {
-   "label": "S39 \u2014 Pro-Gamer, \u00ab Jeux Switch 2 et Switch de novembre 2026 : Zelda Ocarina of Time, Stellar Blade, Pikmin 4 et les 9 sorties phares \u00bb",
-   "ref": "https://pro-gamer.fr/jeux-nintendo-switch-2-switch-novembre-2026-zelda-stellar-blade-pikmin-4-programme/",
-   "fiabilite": 3,
-   "maj": "29/10/2026"
-  },
-  {
-   "label": "S40 \u2014 Path\u00e9, \u00ab Les films de novembre 2026 \u00e0 voir au cin\u00e9ma \u00bb (Godzilla Minus Zero de Takashi Yamazaki)",
-   "ref": "https://www.pathe.fr/actualites/les-films-de-novembre-2026-a-voir-au-cinema",
-   "fiabilite": 3,
-   "maj": "20/10/2026"
-  },
-  {
-   "label": "S41 \u2014 Cin\u00e9fil, \u00ab Sorties cin\u00e9ma de novembre 2026 : les 175 films du mois \u00bb",
-   "ref": "https://www.cinefil.com/sorties-cinema-du-mois/mois-2026-11",
-   "fiabilite": 3,
-   "maj": "29/11/2026"
-  },
-  {
-   "label": "S42 \u2014 France 3 R\u00e9gions (Franceinfo), rubrique Sant\u00e9, alerte aux \u00ab fake injectors \u00bb du 29/11/2026",
-   "ref": "https://france3-regions.franceinfo.fr/societe/sante",
-   "fiabilite": 4,
-   "maj": "29/11/2026"
-  },
-  {
-   "label": "S44 \u2014 Agence 2030 en France, \u00ab Que retenir de la COP31 ? \u00bb",
-   "ref": "https://www.agenda-2030.fr/a-la-une/actualites-a-la-une/article/que-retenir-de-la-cop31",
-   "fiabilite": 4,
-   "maj": "26/11/2026"
-  },
-  {
-   "label": "S45 \u2014 France 24, \u00ab Climat : la COP31 \u00e9choue devant la division des pays sur les \u00e9nergies fossiles \u00bb",
-   "ref": "https://www.france24.com/fr/asie-pacifique/20261122-climat-accord-incertain-%C3%A0-la-cop31-des-pays-d%C3%A9noncent-l-absence-de-sortie-des-%C3%A9nergies-fossiles",
-   "fiabilite": 4,
-   "maj": "22/11/2026"
-  }
- ],
- "hors_chapitres": [
-  "Sport, rugby. Le XV de France est champion ! Men\u00e9 33-34 au-del\u00e0 des 80 minutes, la France a renvers\u00e9 l'Afrique du Sud 40-34 dimanche \u00e0 Twickenham en finale de la premi\u00e8re \u00e9dition du Championnat des nations : le doubl\u00e9 de Th\u00e9o Attissogbe, dont l'essai victorieux \u00e0 la 84e minute apr\u00e8s la sir\u00e8ne, plus des essais d'Emilien Gailleton et de Charles Ollivon, ont scell\u00e9 un sacre historique face aux doubles champions du monde (S26)(S27)(S28).",
-  "Sport, rugby. Apr\u00e8s la victoire, Antoine Dupont a \u00ab chambr\u00e9 \u00bb ses adversaires sud-africains, port\u00e9 par un French flair qui a \u00ab fait pleurer les inf\u00e2mes Springboks \u00bb, titrait dimanche soir la presse sportive fran\u00e7aise (S32).",
-  "Sport, football. 12e journ\u00e9e de Ligue 1 : Marseille s'est relanc\u00e9 en gagnant 2-0 \u00e0 Auxerre, Lyon a rat\u00e9 le podium en s'inclinant 1-3 contre Monaco, Rennes a poursuivi sa chute \u00e0 Toulouse (3-2), et Lens a atomis\u00e9 Angers 5-2 avec un quintupl\u00e9 de Sima (S31)(S32).",
-  "Sport, F1. Kimi Antonelli (Mercedes), d\u00e9j\u00e0 assur\u00e9 du titre mondial, a remport\u00e9 le Grand Prix du Qatar, 22e et avant-derni\u00e8re manche de la saison, devant son co\u00e9quipier George Russell et Oscar Piastri (McLaren), \u00e0 Lusail (S29)(S30).",
-  "Soci\u00e9t\u00e9. La Suisse votait dimanche sur un \u00e9mouvant r\u00e9f\u00e9rendum : augmenter la TVA pour financer un treizi\u00e8me mois de retraite pour les retrait\u00e9s (S32).",
-  "Sant\u00e9. Des \u00ab fake injectors \u00bb (fausses injections esth\u00e9tiques) se multiplieraient en France, alertaient dimanche des professionnels de sant\u00e9 interrog\u00e9s par France 3 R\u00e9gions (S42).",
-  "Soci\u00e9t\u00e9. Nouveau samedi de mobilisation contre les violences faites aux femmes : 44 500 manifestants recens\u00e9s dans le pays selon le minist\u00e8re de l'Int\u00e9rieur, plus bas niveau depuis le 17 octobre, avec 12 500 personnes cumul\u00e9es dans les deux cort\u00e8ges parisiens (55 000 selon les organisateurs) (S6).",
-  "Consommation. Un emmental r\u00e2p\u00e9 est rappel\u00e9 dans toute la France en raison d'un risque de pr\u00e9sence de verre (S32).",
-  "Consommation. Lidl a lanc\u00e9 dimanche une liquidation de stocks jusqu'\u00e0 -60 % sur une s\u00e9rie de produits, entra\u00eenant des ruptures en magasin (S32).",
-  "Fait de vie. Pour se venger de ses voisins, un propri\u00e9taire fran\u00e7ais a vendu sa propri\u00e9t\u00e9 \u00e0 des gens du voyage, une histoire qui a fait le tour des m\u00e9dias r\u00e9gionaux dimanche (S32)."
- ]
+  "date": "2026-11-30",
+  "genere_le": "2026-11-30T23:57:07.997Z",
+  "html": "editions/2026-11-30.html",
+  "resume_executif": [
+    "IA : pour la premi\u00e8re fois en 2026, les d\u00e9penses des d\u00e9veloppeurs sur les mod\u00e8les de Google ont d\u00e9pass\u00e9 dimanche celles des mod\u00e8les d'Anthropic sur OpenRouter, port\u00e9es par Gemini 4 Neon et par la plateforme Antigravity, pendant que Nvidia cherchait un responsable de la conformit\u00e9 et que Mistral consolidait son ancrage Asie-Pacifique (S1)(S2)(S3)(S4).",
+    "Spatial : le cargo Cygnus XL NG-25 de Northrop Grumman, lanc\u00e9 dimanche par une Falcon 9 de SpaceX avec pr\u00e8s de cinq tonnes de mat\u00e9riel, file vers la Station spatiale internationale o\u00f9 il sera saisi mardi, emportant une chambre de culture de plantes et des mod\u00e8les de tissus c\u00e9r\u00e9braux (S5)(S6).",
+    "\u00c9conomie : la pr\u00e9sidente de la BCE Christine Lagarde voit une inflation \u00e0 4,0 % mais une croissance 2026 meilleure que pr\u00e9vu et plaide pour une \u00ab approche mesur\u00e9e \u00bb, tandis qu'en France le S\u00e9nat a donn\u00e9 son premier feu vert au budget 2027 et que S\u00e9bastien Lecornu entame une semaine de n\u00e9gociations d\u00e9cisives (S8)(S9)(S10)(S31).",
+    "Politique et monde : Nicolas Sarkozy est condamn\u00e9 en appel \u00e0 cinq ans de prison ferme sans mandat de d\u00e9p\u00f4t dans l'affaire libyenne, Marine Tondelier annonce un accord des \u00c9cologistes avec LFI autour de Jean-Luc M\u00e9lenchon, et l'Espagne bascule \u00e0 droite avec une majorit\u00e9 absolue PP-Vox (S29)(S27)(S55).",
+    "G\u00e9opolitique : la Russie a frapp\u00e9 des installations \u00e9nerg\u00e9tiques dans six r\u00e9gions ukrainiennes dans la nuit, l'Iran dit garder \u00ab sur la table \u00bb sa proposition de rouvrir le d\u00e9troit d'Ormuz en deux jours apr\u00e8s des explosions de tankers, et Isra\u00ebl a autoris\u00e9 un premier d\u00e9ploiement pilote de la force internationale \u00e0 Gaza (S50)(S35)(S33)."
+  ],
+  "chapitres": [
+    {
+      "id": "intelligence-artificielle",
+      "emoji": "\ud83e\udd16",
+      "nom": "Intelligence artificielle",
+      "resume": "Premier retournement de l'ann\u00e9e dans la bataille des mod\u00e8les : selon les donn\u00e9es d'OpenRouter, la plateforme o\u00f9 les d\u00e9veloppeurs paient pour acc\u00e9der \u00e0 des centaines de mod\u00e8les, les utilisateurs ont d\u00e9pens\u00e9 dimanche davantage d'argent sur les mod\u00e8les de Google que sur ceux d'Anthropic, une premi\u00e8re en 2026, et Google s'est hiss\u00e9 en t\u00eate des concepteurs de mod\u00e8les sur la plateforme (S1)."
+    },
+    {
+      "id": "spatial",
+      "emoji": "\ud83d\ude80",
+      "nom": "Spatial",
+      "resume": "Cinq tonnes de science en route vers la Station spatiale internationale : le cargo Cygnus XL de Northrop Grumman, lanc\u00e9 dimanche 29 novembre \u00e0 10h47 (heure de la c\u00f4te est) au sommet d'une Falcon 9 de SpaceX depuis Cap Canaveral, poursuit sa route, avec capture pr\u00e9vue mardi 1er d\u00e9cembre vers 8h35 heure de Paris par les astronautes Jessica Watkins et Luke Delaney au moyen du bras Canadarm2 (S5)(S6)."
+    },
+    {
+      "id": "economie-pour-les-nuls",
+      "emoji": "\ud83d\udcb0",
+      "nom": "L\u2019\u00c9conomie pour les nuls",
+      "resume": "Deux dossiers \u00e0 expliquer ce lundi : dans le monde, la pr\u00e9sidente de la Banque centrale europ\u00e9enne Christine Lagarde a dress\u00e9 devant le Parlement europ\u00e9en un bilan \u00e0 double face (inflation \u00e0 4,0 %, mais croissance meilleure que pr\u00e9vu) ; en France, le S\u00e9nat a donn\u00e9 dimanche son premier feu vert au budget 2027 et le Premier ministre entame une semaine de n\u00e9gociations cruciales (S8)(S9)(S10)(S31)."
+    },
+    {
+      "id": "droit-pour-les-nuls",
+      "emoji": "\u2696\ufe0f",
+      "nom": "Le Droit pour les nuls",
+      "resume": "Le concept du jour, utile toute l'ann\u00e9e et particuli\u00e8rement en p\u00e9riode de f\u00eates : le cr\u00e9dit \u00e0 la consommation. Depuis le 20 novembre 2026, la r\u00e9forme issue de la directive europ\u00e9enne CCD2 change les r\u00e8gles du jeu pour tout emprunt \u00e0 la consommation \u2014 y compris les paiements en 3 ou 4 fois et les d\u00e9couverts courts (S13)(S14)(S15)."
+    },
+    {
+      "id": "jeu-video-pop-culture",
+      "emoji": "\ud83c\udfae",
+      "nom": "Jeu vid\u00e9o & pop culture",
+      "resume": "Semaine de sortie XXL avant les f\u00eates : Rayman Legends Retold, Warhammer 40,000: Dawn of War IV ou encore Petit Planet arrivent dans les bacs et les stores entre le 30 novembre et le 6 d\u00e9cembre, sur tous les \u00e9crans (S16)."
+    },
+    {
+      "id": "culture",
+      "emoji": "\ud83c\udfad",
+      "nom": "Culture",
+      "resume": "La semaine culturelle est domin\u00e9e par un \u00e9v\u00e9nement : Ast\u00e9rix revient au cin\u00e9ma mercredi 2 d\u00e9cembre avec \u00ab Le Royaume de Nubie \u00bb, et les critiques publi\u00e9es ce lundi donnent le ton d'un triomphe en pr\u00e9paration (S17)(S18)(S19)."
+    },
+    {
+      "id": "sciences",
+      "emoji": "\ud83d\udd2c",
+      "nom": "Sciences",
+      "resume": "La revue scientifique du jour passe par un hologramme qui clignote, des gouttes de pluie calcul\u00e9es par un ordinateur quantique, des algues qui coulent vers les abysses et un plancher oc\u00e9anique antarctique qui livre ses secrets (S22)."
+    },
+    {
+      "id": "climat",
+      "emoji": "\ud83c\udf0d",
+      "nom": "Climat",
+      "resume": "Les mesures contre les d\u00e9clarations : l'automne m\u00e9t\u00e9orologique 2026 (septembre-novembre) s'ach\u00e8ve lundi en France comme le 5e automne le plus doux jamais mesur\u00e9, avec un exc\u00e9dent thermique national de +1,6 \u00b0C, pendant que le bilan officiel des \u00e9missions fran\u00e7aises confirme la difficult\u00e9 \u00e0 tenir la trajectoire (S23)(S25)."
+    },
+    {
+      "id": "politique-francaise",
+      "emoji": "\ud83c\uddeb\ud83c\uddf7",
+      "nom": "Politique fran\u00e7aise",
+      "resume": "Trois fronts ce lundi, \u00e0 cinq mois du premier tour de la pr\u00e9sidentielle : un verdict judiciaire historique avec la condamnation en appel de Nicolas Sarkozy, un basculement \u00e0 gauche avec l'accord annonc\u00e9 entre les \u00c9cologistes et LFI, et une semaine budg\u00e9taire d\u00e9cisive (S27)(S29)(S31)."
+    },
+    {
+      "id": "etats-unis",
+      "emoji": "\ud83c\uddfa\ud83c\uddf8",
+      "nom": "\u00c9tats-Unis",
+      "resume": "Donald Trump joue les m\u00e9diateurs sous pression : le pr\u00e9sident am\u00e9ricain a r\u00e9uni lundi son \u00ab Conseil de paix \u00bb sur Gaza, pendant que la guerre avec l'Iran s'enlise dans le d\u00e9troit d'Ormuz et que son administration continue de dig\u00e9rer la d\u00e9route des midterms du 3 novembre (S33)(S35)(S37)."
+    },
+    {
+      "id": "chine",
+      "emoji": "\ud83c\udde8\ud83c\uddf3",
+      "nom": "Chine",
+      "resume": "La deuxi\u00e8me \u00e9conomie mondiale cherche son second souffle : l'activit\u00e9 manufacturi\u00e8re s'est contract\u00e9e en novembre pour le deuxi\u00e8me mois cons\u00e9cutif, pendant que P\u00e9kin pr\u00e9pare la visite d'\u00c9tat de Kim Jong-un et soigne ses alliances \u00e0 l'ONU (S38)(S39)."
+    },
+    {
+      "id": "russie",
+      "emoji": "\ud83c\uddf7\ud83c\uddfa",
+      "nom": "Russie",
+      "resume": "La guerre en Ukraine a chang\u00e9 de visage : \u00e0 l'offensive a\u00e9rienne russe sur le r\u00e9seau \u00e9lectrique ukrainien r\u00e9pond une campagne ukrainienne syst\u00e9matique contre les raffineries et le secteur p\u00e9trolier russe, avec une intensit\u00e9 record ce week-end (S50)(S51)."
+    },
+    {
+      "id": "geopolitique",
+      "emoji": "\ud83e\udded",
+      "nom": "G\u00e9opolitique",
+      "resume": "Le scrutin de l'ann\u00e9e en Europe a eu lieu : l'Espagne bascule \u00e0 droite avec une majorit\u00e9 absolue, tandis que le Moyen-Orient cherche ses points de stabilisation (Gaza, Ormuz) et que le S\u00e9n\u00e9gal fr\u00f4le la dissolution (S55)(S33)(S35)(S56)."
+    },
+    {
+      "id": "grande-info-semaine",
+      "emoji": "\ud83d\udcf0",
+      "nom": "Grande information de la semaine",
+      "resume": "Au-del\u00e0 des 24 heures, la semaine qui s'ach\u00e8ve (24-30 novembre) aura \u00e9t\u00e9 domin\u00e9e par cinq grandes tendances : le marathon budg\u00e9taire fran\u00e7ais, la recomposition politique espagnole et fran\u00e7aise, la guerre \u00e9conomique p\u00e9troli\u00e8re entre Ukraine et Russie, l'enlisement du Moyen-Orient, et les signaux \u00e9conomiques mondiaux (S10)(S55)(S51)(S35)(S8)."
+    }
+  ],
+  "sources": [
+    {
+      "label": "S1 \u2014 Boursorama (AOF), \u00ab Google bouscule la domination d'Anthropic dans l'IA \u00bb",
+      "ref": "https://www.boursorama.com/bourse/actualites/google-bouscule-la-domination-d-anthropic-dans-l-ia-51ccd7c2787a14ebf66ad6efb4e92acc",
+      "fiabilite": 4,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S2 \u2014 ToolDirectory, \u00ab New AI tools November 2026: launches, deals, shutdowns \u00bb",
+      "ref": "https://tooldirectory.ai/blog/ai-tools-news-november-2026",
+      "fiabilite": 3,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S3 \u2014 Reuters (reprise Boursorama) et AFP Vid\u00e9o, \u00ab Nvidia : recherch\u00e9, un responsable de la conformit\u00e9 pr\u00eat \u00e0 tenir t\u00eate \u00e0 son patron \u00bb et \u00ab En Chine, des villages misent sur l'IA pour attirer des jeunes \u00bb (d\u00e9p\u00eaches du 30/11/2026, sans URL publique d\u00e9di\u00e9e)",
+      "ref": "",
+      "fiabilite": 4,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S4 \u2014 Le Monde Informatique, \u00ab Mistral AI installe \u00e0 Singapour son si\u00e8ge Asie-Pacifique, tourn\u00e9 vers l'IA souveraine \u00bb",
+      "ref": "https://www.lemondeinformatique.fr/donnees-ia/mistral-ai-installe-a-singapour-son-siege-asie-pacifique-tourne-vers-l-ia-souveraine",
+      "fiabilite": 4,
+      "maj": "20/11/2026"
+    },
+    {
+      "label": "S5 \u2014 Opale Magazine, \u00ab Un cargo Cygnus emporte cinq tonnes de mat\u00e9riel et de nouvelles exp\u00e9riences vers l'ISS \u00bb",
+      "ref": "https://www.opale-magazine.com/2026/11/30/un-cargo-cygnus-emporte-cinq-tonnes-de-materiel-et-de-nouvelles-experiences-vers-liss/",
+      "fiabilite": 4,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S6 \u2014 NASA (blog Station spatiale), \u00ab NASA Rolls Toward Northrop Grumman CRS-25 Launch with Pad Arrival \u00bb",
+      "ref": "https://www.nasa.gov/blogs/spacestation/2026/11/28/nasa-rolls-toward-northrop-grumman-crs-25-launch-with-pad-arrival/",
+      "fiabilite": 5,
+      "maj": "28/11/2026"
+    },
+    {
+      "label": "S7 \u2014 Outre-mer La 1\u00e8re (franceinfo), \u00ab Ariane 6 : mission r\u00e9ussie, les 36 satellites d'Amazon Leo plac\u00e9s en orbite apr\u00e8s un report \u00bb",
+      "ref": "https://la1ere.franceinfo.fr/guyane/ariane-6-mission-reussie-les-36-satellites-d-amazon-leo-ont-ete-places-en-orbite-apres-un-report-du-vol-1761080.html",
+      "fiabilite": 4,
+      "maj": "24/11/2026"
+    },
+    {
+      "label": "S8 \u2014 FinScans, \u00ab La BCE : Lagarde voit une inflation \u00e0 4,0 % alors que les marges des entreprises amortissent le choc \u00e9nerg\u00e9tique \u00bb",
+      "ref": "https://finscans.com/fr/news/2026/11/30/la-bce-lagarde-voit-une-inflation-a-40-alors-que-les-marges",
+      "fiabilite": 3,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S9 \u2014 Boursorama, \u00ab BCE : la croissance de la zone euro devrait d\u00e9passer les pr\u00e9visions en 2026, dit Lagarde \u00bb",
+      "ref": "https://www.boursorama.com/bourse/actualites/bce-la-croissance-de-la-zone-euro-devrait-depasser-les-previsions-en-2026-dit-lagarde-cfee085620811d66f1bb7db9d533a1d1",
+      "fiabilite": 4,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S10 \u2014 Public S\u00e9nat, \u00ab Budget : que contient la partie recettes adopt\u00e9e par le S\u00e9nat ? \u00bb",
+      "ref": "https://www.publicsenat.fr/actualites/politique/budget-que-contient-la-partie-recettes-adoptee-par-le-senat",
+      "fiabilite": 5,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S11 \u2014 S\u00e9nat, dossier l\u00e9gislatif \u00ab Projet de loi de finances pour 2027 \u00bb",
+      "ref": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
+      "fiabilite": 5,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S12 \u2014 Banque des Territoires (Localtis), \u00ab Budget 2027 : le S\u00e9nat divise par \"plus de deux\" l'effort demand\u00e9 aux collectivit\u00e9s \u00bb",
+      "ref": "https://www.banquedesterritoires.fr/budget-2027-le-senat-divise-par-plus-de-deux-leffort-demande-aux-collectivites",
+      "fiabilite": 4,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S13 \u2014 Minist\u00e8re de l'\u00c9conomie (DAJ), \u00ab La r\u00e9forme du cr\u00e9dit \u00e0 la consommation entre en vigueur le 20 novembre 2026 \u00bb",
+      "ref": "https://www.economie.gouv.fr/daj/la-reforme-du-credit-la-consommation-entre-en-vigueur-le-20-novembre-2026",
+      "fiabilite": 5,
+      "maj": "29/10/2026"
+    },
+    {
+      "label": "S14 \u2014 Service-Public.fr, \u00ab Cr\u00e9dits \u00e0 la consommation : les r\u00e8gles \u00e9voluent pour pr\u00e9venir le surendettement \u00bb",
+      "ref": "https://www.service-public.gouv.fr/particuliers/actualites/A18451",
+      "fiabilite": 5,
+      "maj": "20/11/2026"
+    },
+    {
+      "label": "S15 \u2014 L\u00e9gifrance, d\u00e9cret n\u00b0 2026-861 du 12 septembre 2026 relatif au cr\u00e9dit \u00e0 la consommation",
+      "ref": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000054834730/",
+      "fiabilite": 5,
+      "maj": "12/09/2026"
+    },
+    {
+      "label": "S16 \u2014 Big-N, \u00ab Sorties jeux vid\u00e9o de la semaine du 30 novembre : Rayman Legends Retold, Dawn of War IV, Petit Planet et bien d'autres \u00bb",
+      "ref": "https://big-n.fr/switch-2/72204-sorties-jeux-video-semaine-30-novembre-2026/",
+      "fiabilite": 3,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S17 \u2014 Avoir \u00e0 lire, \u00ab Ast\u00e9rix \u2014 Le Royaume de Nubie \u2014 critique \u00bb",
+      "ref": "https://www.avoir-alire.com/asterix-le-royaume-de-nubie-alexandre-heboyan-critique",
+      "fiabilite": 3,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S18 \u2014 \u00c9cran noir, \u00ab Asterix : Le Royaume de Nubie prouve encore que le h\u00e9ros gaulois est irr\u00e9ductible en version anim\u00e9e \u00bb",
+      "ref": "https://www.ecrannoir.fr/2026/11/29/asterix-le-royaume-de-nubie-prouve-encore-que-le-heros-gaulois-est-irreductible-en-version-animee/",
+      "fiabilite": 3,
+      "maj": "29/11/2026"
+    },
+    {
+      "label": "S19 \u2014 Cin\u00e9fil, \u00ab Sorties cin\u00e9ma de la semaine du 30 novembre 2026 : 27 films \u00bb",
+      "ref": "https://www.cinefil.com/sorties-cinema-de-la-semaine/jour-30-11-2026",
+      "fiabilite": 3,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S20 \u2014 ParisOut, agenda culturel du lundi 30 novembre 2026",
+      "ref": "https://parisout.com/",
+      "fiabilite": 3,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S21 \u2014 Sortir \u00e0 Paris, \u00ab Que faire ce lundi \u00e0 Paris ? Sorties et bons plans du 30 novembre 2026 \u00bb",
+      "ref": "https://www.sortiraparis.com/actualites/a-paris/guides/197759-que-faire-ce-lundi-a-paris-sorties-et-bons-plans-du-30-novembre-2026",
+      "fiabilite": 3,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S22 \u2014 Phys.org, archive des publications scientifiques du 30/11/2026",
+      "ref": "https://phys.org/archive/30-11-2026/",
+      "fiabilite": 4,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S23 \u2014 La Cha\u00eene M\u00e9t\u00e9o, \u00ab Bilan m\u00e9t\u00e9o de l'automne 2026 : 5e automne le plus doux, le sud-est tr\u00e8s arros\u00e9 \u00bb",
+      "ref": "https://actualite.lachainemeteo.com/actualite-meteo/2026-11-27/bilan-meteo-de-l-automne-2026-5eme-automne-le-plus-doux-le-sud-est-tres-arrose-par-5-episodes-mediterraneens-94700",
+      "fiabilite": 4,
+      "maj": "28/11/2026"
+    },
+    {
+      "label": "S24 \u2014 M\u00e9t\u00e9o-France, \u00ab Intensification des pluies en novembre 2026 : des niveaux de s\u00e9cheresse diff\u00e9rents selon les r\u00e9gions \u00bb",
+      "ref": "https://meteofrance.com/actualites/intensification-des-pluies-en-novembre-2026-des-niveaux-de-secheresse-differents",
+      "fiabilite": 5,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S25 \u2014 SDES (Minist\u00e8re de la Transition \u00e9cologique), \u00ab Chiffres cl\u00e9s du climat \u2014 France, Europe et Monde \u2014 \u00c9dition 2026 \u00bb",
+      "ref": "https://www.statistiques.developpement-durable.gouv.fr/chiffres-cles-du-climat-france-europe-et-monde-edition-2026",
+      "fiabilite": 5,
+      "maj": "04/11/2026"
+    },
+    {
+      "label": "S26 \u2014 France 24, \u00ab Climat : accord incertain \u00e0 la COP31, des pays d\u00e9noncent l'absence de sortie des \u00e9nergies fossiles \u00bb",
+      "ref": "https://www.france24.com/fr/asie-pacifique/20261122-climat-accord-incertain-%C3%A0-la-cop31-des-pays-d%C3%A9noncent-l-absence-de-sortie-des-%C3%A9nergies-fossiles",
+      "fiabilite": 4,
+      "maj": "22/11/2026"
+    },
+    {
+      "label": "S27 \u2014 RTL, \u00ab Pr\u00e9sidentielle 2027 : Marine Tondelier annonce un accord avec LFI autour de la candidature de Jean-Luc M\u00e9lenchon \u00bb",
+      "ref": "https://www.rtl.fr/actu/politique/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-lfi-autour-de-la-candidature-de-jean-luc-melenchon-qui-sera-soumis-au-vote-des-ecologistes-7900702350",
+      "fiabilite": 4,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S28 \u2014 Europe 1, \u00ab Pr\u00e9sidentielle 2027 : Marine Tondelier, cheffe des \u00c9cologistes, annonce un accord de coalition autour de Jean-Luc M\u00e9lenchon \u00bb",
+      "ref": "https://www.europe1.fr/politique/presidentielle-2027-marine-tondelier-cheffe-des-ecologistes-annonce-un-accord-de-coalition-autour-de-jean-luc-melenchon-1248106",
+      "fiabilite": 4,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S29 \u2014 Euronews, \u00ab Affaire libyenne : condamn\u00e9 \u00e0 5 ans de prison en appel, Nicolas Sarkozy a annonc\u00e9 se pourvoir en cassation \u00bb",
+      "ref": "https://fr.euronews.com/2026/11/30/affaire-libyenne-nicolas-sarkozy-face-au-verdict-de-la-cour-dappel",
+      "fiabilite": 4,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S30 \u2014 RTL, \u00ab Proc\u00e8s du financement libyen : Nicolas Sarkozy condamn\u00e9 en appel \u00e0 5 ans de prison ferme sans mandat de d\u00e9p\u00f4t \u00bb",
+      "ref": "https://www.rtl.fr/actu/justice-faits-divers/proces-du-financement-libyen-nicolas-sarkozy-condamne-en-appel-a-5-ans-de-prison-ferme-sans-mandat-de-depot-7900701937",
+      "fiabilite": 4,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S31 \u2014 LCP-Assembl\u00e9e nationale, \u00ab Sur le budget, S\u00e9bastien Lecornu entame une semaine de discussions pour tenter de trouver un compromis \u00bb",
+      "ref": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-entame-une-semaine-de-consultations-politiques-pour-tenter",
+      "fiabilite": 4,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S32 \u2014 Pr\u00e9siFrance, \u00ab Sondage pr\u00e9sidentielle 2027 : dernier sondage et moyenne \u00bb (donn\u00e9es au 26/11/2026)",
+      "ref": "https://presifrance.fr/sondages-presidentielle-2027",
+      "fiabilite": 3,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S33 \u2014 Journal de Qu\u00e9bec (AFP), \u00ab Donald Trump r\u00e9unit son \"Conseil de paix\" pour faire avancer son plan pour Gaza \u00bb",
+      "ref": "https://www.journaldequebec.com/2026/11/30/donald-trump-reunit-son-conseil-de-paix-pour-faire-avancer-son-plan-pour-gaza",
+      "fiabilite": 4,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S34 \u2014 WarMonit, bulletin quotidien du 30/11/2026 (Gaza, Ormuz, Estonie, Espagne, Papouasie-Nouvelle-Guin\u00e9e)",
+      "ref": "https://warmonit.com/fr/briefings/2026-11-30",
+      "fiabilite": 3,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S35 \u2014 Al Jazeera, \u00ab Iran's \"two-day proposal\" to open Strait of Hormuz on table, Araghchi says \u00bb",
+      "ref": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says",
+      "fiabilite": 3,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S36 \u2014 RTS (agences), \u00ab Pete Hegseth : une proc\u00e9dure de destitution lanc\u00e9e au Congr\u00e8s \u00bb",
+      "ref": "https://www.rts.ch/info/monde/2026/article/pete-hegseth-une-procedure-de-destitution-lancee-au-congres-29411293.html",
+      "fiabilite": 4,
+      "maj": "10/11/2026"
+    },
+    {
+      "label": "S37 \u2014 20 Minutes, \u00ab \u00c9tats-Unis : apr\u00e8s la d\u00e9route aux midterms, l'administration Trump se fissure de toutes parts \u00bb",
+      "ref": "https://www.20minutes.fr/monde/etats-unis/4263685-20261117-etats-unis-apres-deroute-midterms-administration-trump-fissure-toutes-parts",
+      "fiabilite": 4,
+      "maj": "17/11/2026"
+    },
+    {
+      "label": "S38 \u2014 Euronews, \u00ab L'activit\u00e9 manufacturi\u00e8re chinoise se contracte pour le deuxi\u00e8me mois d'affil\u00e9e \u00bb",
+      "ref": "https://fr.euronews.com/2026/11/30/lactivite-manufacturiere-chinoise-se-contracte-pour-le-deuxieme-mois-daffilee",
+      "fiabilite": 4,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S39 \u2014 RFI, \u00ab Le dirigeant nord-cor\u00e9en Kim Jong-un s'appr\u00eate \u00e0 effectuer une nouvelle visite en Chine \u00bb",
+      "ref": "https://www.rfi.fr/fr/asie-pacifique/20261130-le-dirigeant-nord-cor%C3%A9en-kim-jong-un-s-appr%C3%AAte-%C3%A0-effectuer-une-nouvelle-visite-en-chine",
+      "fiabilite": 4,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S40 \u2014 Zamin.uz, \u00ab Remontada de Monaco contre Lyon, victoires de Marseille et Toulouse \u00bb (12e journ\u00e9e de Ligue 1)",
+      "ref": "https://zamin.uz/fr/sport/228429-remontada-de-monaco-contre-lyon-victoires-de-marseille-et-toulouse.html",
+      "fiabilite": 3,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S41 \u2014 franceinfo (Radio France), \u00ab Champions des nations de rugby, les Bleus sont d\u00e9j\u00e0 tourn\u00e9s vers demain \u00bb",
+      "ref": "https://www.radiofrance.fr/franceinfo/podcasts/les-documents-franceinfo/rugby-champions-des-nations-les-bleus-en-pleine-euphorie-mais-deja-tournes-vers-demain-6545072",
+      "fiabilite": 4,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S42 \u2014 BeBasket, feuille de match France \u2014 Su\u00e8de (qualifications Mondial 2027, 130-126)",
+      "ref": "https://www.bebasket.fr/match/01a0442c-518e-7489-8968-eae5d2d31e08",
+      "fiabilite": 3,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S43 \u2014 Sant\u00e9-actu, \u00ab Grippe : 500 000 vaccinations en moins chez les plus de 65 ans, malgr\u00e9 une campagne en hausse \u00bb",
+      "ref": "https://www.sante-actu.com/grippe-500-000-vaccinations-65-ans-campagne-hausse/",
+      "fiabilite": 3,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S44 \u2014 CNews, \u00ab Violences sur des agents SNCF : le proc\u00e8s de l'acteur Omar Sy s'ouvre \u00e0 Paris \u00bb",
+      "ref": "https://www.cnews.fr/france/2026-11-30/violences-sur-des-agents-sncf-le-proces-de-lacteur-omar-sy-souvre-paris-1963161",
+      "fiabilite": 3,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S45 \u2014 RFI, \u00ab France : l'eurod\u00e9put\u00e9e Rima Hassan condamn\u00e9e \u00e0 six mois de prison avec sursis pour apologie du terrorisme \u00bb",
+      "ref": "https://www.rfi.fr/fr/france/20261130-france-l-eurod%C3%A9put%C3%A9e-rima-hassan-condamn%C3%A9e-%C3%A0-six-de-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme",
+      "fiabilite": 4,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S46 \u2014 RFI, \u00ab Une blogueuse iranienne condamn\u00e9e \u00e0 mort pour avoir partag\u00e9 une photo du site d'impact d'un missile \u00bb",
+      "ref": "https://www.rfi.fr/fr/moyen-orient/20261130-une-blogueuse-iranienne-condamn%C3%A9e-%C3%A0-mort-pour-avoir-partag%C3%A9-une-photo-du-site-d-impact-d-un-missile",
+      "fiabilite": 4,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S47 \u2014 Cour p\u00e9nale internationale, \u00ab Ouverture du proc\u00e8s dans l'affaire Le Procureur c. Rodrigo Roa Duterte \u00bb",
+      "ref": "https://www.icc-cpi.int/fr/news/ouverture-du-proces-dans-laffaire-le-procureur-c-rodrigo-roa-duterte-le-30-novembre",
+      "fiabilite": 5,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S48 \u2014 Euronews (AFP), \u00ab Caracas parade breaks Guinness record as 13,919 join world's largest band \u00bb",
+      "ref": "https://www.euronews.com/video/2026/11/30/caracas-parade-breaks-guinness-record-as-13919-join-worlds-largest-band",
+      "fiabilite": 4,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S49 \u2014 USGS, \u00ab M 7.4 \u2014 295 km ESE of Attu Station, Alaska \u00bb",
+      "ref": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrhoeg/executive",
+      "fiabilite": 5,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S50 \u2014 Boursorama (Reuters), \u00ab Ukraine-Frappes russes sur des installations \u00e9nerg\u00e9tiques dans six r\u00e9gions \u00bb",
+      "ref": "https://www.boursorama.com/actualite-economique/actualites/ukraine-frappes-russes-sur-des-installations-energetiques-dans-six-regions-pm-dc248a7250d1c0ae5024dd0700d74b85",
+      "fiabilite": 4,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S51 \u2014 RFI, \u00ab L'Ukraine continue \u00e0 frapper la Russie malgr\u00e9 les pressions am\u00e9ricaines \u00bb",
+      "ref": "https://www.rfi.fr/fr/europe/20261130-l-ukraine-continue-%C3%A0-frapper-la-russie-malgr%C3%A9-les-pressions-am%C3%A9ricaines",
+      "fiabilite": 4,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S52 \u2014 20 Minutes (direct), \u00ab Guerre en Ukraine : le secteur p\u00e9trolier russe aurait perdu des dizaines de milliards de dollars... \u00bb",
+      "ref": "https://www.20minutes.fr/monde/ukraine/4266777-20261130-direct-guerre-ukraine-zelensky-restreint-informations-impact-frappes-russes",
+      "fiabilite": 3,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S53 \u2014 20 Minutes, \u00ab Guerre en Ukraine : vive tension entre l'Estonie et la Russie, Zelensky se r\u00e9jouit des d\u00e9g\u00e2ts caus\u00e9s aux raffineries \u00bb",
+      "ref": "https://www.20minutes.fr/monde/ukraine/4266910-20261130-guerre-ukraine-vive-tension-entre-estonie-russie-zelensky-rejouit-degats-causes-raffineries",
+      "fiabilite": 4,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S54 \u2014 Radio-Canada, \u00ab L'Estonie ferme sa fronti\u00e8re avec la Russie sur fond de tensions croissantes \u00bb",
+      "ref": "https://ici.radio-canada.ca/article/info/2303923/estonie-fermer-frontiere-russie",
+      "fiabilite": 4,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S55 \u2014 RFI, \u00ab L\u00e9gislatives en Espagne : la victoire des conservateurs ouvre la porte \u00e0 une alliance in\u00e9dite avec Vox \u00bb",
+      "ref": "https://www.rfi.fr/fr/europe/20261130-l%C3%A9gislatives-en-espagne-la-victoire-des-conservateurs-ouvre-la-porte-%C3%A0-une-alliance-in%C3%A9dite-avec-vox",
+      "fiabilite": 4,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S56 \u2014 RFI, \u00ab S\u00e9n\u00e9gal : la dissolution r\u00e9clam\u00e9e par Sonko ne se fait pas \"selon la volont\u00e9 des uns et des autres\", r\u00e9pond Diomaye Faye \u00bb",
+      "ref": "https://www.rfi.fr/fr/afrique/20261130-s%C3%A9n%C3%A9gal-la-dissolution-r%C3%A9clam%C3%A9e-par-sonko-ne-se-fait-pas-selon-la-volont%C3%A9-des-uns-et-des-autres-r%C3%A9pond-diomaye-faye",
+      "fiabilite": 4,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S57 \u2014 France 24, \u00ab \u00c9lections en Espagne : la droite obtient la majorit\u00e9 absolue avec l'extr\u00eame droite de Vox \u00bb",
+      "ref": "https://www.france24.com/fr/europe/20261130-elections-legislatives-espagne-pp-alberto-nunez-feijoo-obtient-majorite-absolue-vox-sanchez-pedro-psoe-abascal",
+      "fiabilite": 4,
+      "maj": "30/11/2026"
+    }
+  ],
+  "hors_chapitres": [
+    "Sport, football. 12e journ\u00e9e de Ligue 1, l'essentiel dimanche : Monaco a renvers\u00e9 Lyon 3-1 \u00e0 Gerland (Nakamura avait ouvert le score, \u00e9galisation d'Ablin puis buts de Vanderson et de Balogun), Marseille a gagn\u00e9 2-0 \u00e0 Auxerre (Gouiri, Paix\u00e3o sur penalty) et Toulouse a battu Rennes 3-2 dans un match \u00e0 rebondissements (doubl\u00e9 de Le Pol tout de m\u00eame pour les Bretons) (S40).",
+    "Sport, rugby. Lendemain de sacre : champions des nations apr\u00e8s leur victoire 40-34 sur l'Afrique du Sud, les Bleus ont \u00e9t\u00e9 f\u00eat\u00e9s lundi comme l'\u00ab immense ivresse \u00bb d'une \u00e9quipe \u00ab d\u00e9j\u00e0 tourn\u00e9e vers demain \u00bb, \u00e0 dix mois du Mondial (S41).",
+    "Sport, basket. En qualifications au Mondial 2027, l'\u00e9quipe de France masculine a battu la Su\u00e8de 130-126 lundi, un match \u00e0 256 points au total (S42).",
+    "Sant\u00e9. Grippe : 500 000 vaccinations de moins chez les 65 ans et plus par rapport \u00e0 2025 (6,36 millions de vaccin\u00e9s entre le 13 octobre et le 20 novembre, contre 6,87 millions l'an pass\u00e9), alors que la moiti\u00e9 des r\u00e9gions sont en pr\u00e9-\u00e9pid\u00e9mie ; le total national progresse pourtant \u00e0 9,2 millions de doses, port\u00e9 par les moins de 65 ans (S43).",
+    "Justice. Le proc\u00e8s de l'acteur Omar Sy s'est ouvert lundi devant le tribunal judiciaire de Paris pour l'altercation avec des agents SNCF \u00e0 la gare de Lyon en mai 2025 (S44).",
+    "Justice. L'eurod\u00e9put\u00e9e LFI Rima Hassan a \u00e9t\u00e9 condamn\u00e9e lundi \u00e0 Paris \u00e0 six mois de prison avec sursis pour apologie du terrorisme, pour un tweet aujourd'hui supprim\u00e9 (S45).",
+    "Monde, Iran. Une blogueuse iranienne qui documentait les difficult\u00e9s \u00e9conomiques de sa ville a \u00e9t\u00e9 condamn\u00e9e \u00e0 mort pour avoir partag\u00e9 avec des m\u00e9dias \u00e9trangers la photo du site d'impact d'un missile (S46).",
+    "Monde, justice internationale. Le proc\u00e8s de l'ancien pr\u00e9sident philippin Rodrigo Duterte, accus\u00e9 de crimes contre l'humanit\u00e9 pour les milliers de meurtres de sa \u00ab guerre \u00e0 la drogue \u00bb, s'est ouvert lundi devant la Cour p\u00e9nale internationale (S47).",
+    "Insolite s\u00e9rieux. Le Venezuela a battu le record Guinness de la plus grande fanfare du monde : 13 919 musiciens et danseurs r\u00e9unis \u00e0 Caracas (S48).",
+    "Nature. Un s\u00e9isme de magnitude 7,4 a secou\u00e9 les \u00eeles Al\u00e9outiennes (Alaska), d\u00e9clenchant une alerte au tsunami lev\u00e9e quelques heures plus tard ; aucune victime n'\u00e9tait rapport\u00e9e dans l'imm\u00e9diat (S49)."
+  ],
+  "questions_ouvertes": [
+    "L'accord \u00c9cologistes-LFI survivra-t-il au vote des adh\u00e9rents du 12 d\u00e9cembre, et jusqu'o\u00f9 propulsera-t-il Jean-Luc M\u00e9lenchon face \u00e0 une Marine Le Pen toujours au-dessus de 33 % dans les sondages ?",
+    "La BCE rel\u00e8vera-t-elle ses taux le 17 d\u00e9cembre, alors que l'inflation globale est \u00e0 4,0 % mais que l'inflation sous-jacente reste contenue \u00e0 2,6 % ?",
+    "La semaine de n\u00e9gociations budg\u00e9taires de S\u00e9bastien Lecornu aboutira-t-elle \u00e0 un compromis sur le budget 2027, ou \u00e0 une crise politique \u00e0 cinq mois de la pr\u00e9sidentielle ?",
+    "La proposition iranienne de rouvrir le d\u00e9troit d'Ormuz \u00ab en deux jours \u00bb est-elle un vrai canal de d\u00e9escalade, ou seulement une position de n\u00e9gociation apr\u00e8s les explosions de tankers ?",
+    "Le futur gouvernement espagnol issu de l'alliance PP-Vox tiendra-t-il la dur\u00e9e, et avec quels effets d'entra\u00eenement sur les \u00e9quilibres politiques europ\u00e9ens ?"
+  ]
 }
