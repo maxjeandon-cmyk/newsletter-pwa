@@ -256,7 +256,7 @@
       "emoji": "🇪🇺",
       "categorie": "Presse généraliste 🇫🇷",
       "flux": [
-        "https://fr.euronews.com/rss"
+        "https://fr.euronews.com/rss?format=mrss&level=theme&name=news"
       ],
       "ligne": "info européenne en continu"
     },

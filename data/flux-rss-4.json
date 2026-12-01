@@ -81,6 +81,16 @@
       "ligne": "informatique et industry IT, ton mordant UK"
     },
     {
+      "id": "le-monde-informatique",
+      "nom": "Le Monde Informatique",
+      "emoji": "💾",
+      "categorie": "Tech & numérique 💻",
+      "flux": [
+        "https://www.lemondeinformatique.fr/flux-rss/thematique/toutes-les-actualites/rss.xml"
+      ],
+      "ligne": "actualites IT et entreprises, FR"
+    },
+    {
       "id": "20-minutes-economie",
       "nom": "20 Minutes — Économie",
       "emoji": "⏱️",

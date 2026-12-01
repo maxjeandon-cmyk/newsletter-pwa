@@ -151,16 +151,6 @@
       "ligne": "les sciences au quotidien, service public"
     },
     {
-      "id": "bbc-science-environment",
-      "nom": "BBC — Science & Environment",
-      "emoji": "🌡️",
-      "categorie": "Sciences 🔬",
-      "flux": [
-        "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"
-      ],
-      "ligne": "science et environnement, BBC"
-    },
-    {
       "id": "the-guardian-science",
       "nom": "The Guardian — Science",
       "emoji": "🔭",
@@ -219,16 +209,6 @@
         "https://www.sciencesetavenir.fr/rss.xml"
       ],
       "ligne": "recherche et sciences (fusion La Recherche)"
-    },
-    {
-      "id": "le-monde-planete",
-      "nom": "Le Monde — Planète",
-      "emoji": "🌱",
-      "categorie": "Sciences 🔬",
-      "flux": [
-        "https://www.lemonde.fr/planete/rss_full.xml"
-      ],
-      "ligne": "environnement et biodiversité"
     },
     {
       "id": "nyt-science",
@@ -419,16 +399,6 @@
         "https://www.nasa.gov/rss/dyn/breaking_news.rss"
       ],
       "ligne": "l'agence spatiale américaine"
-    },
-    {
-      "id": "spaceflight-now",
-      "nom": "Spaceflight Now",
-      "emoji": "🛫",
-      "categorie": "Spatial 🚀",
-      "flux": [
-        "https://spaceflightnow.com/feed/"
-      ],
-      "ligne": "lancements en direct"
     },
     {
       "id": "ciel-et-espace",
@@ -919,26 +889,6 @@
         "https://www.monde-diplomatique.fr/rss"
       ],
       "ligne": "géopolitique critique, essais"
-    },
-    {
-      "id": "france-24-culture",
-      "nom": "France 24 — Culture",
-      "emoji": "🎨",
-      "categorie": "Culture & idées 🎭",
-      "flux": [
-        "https://www.france24.com/fr/culture/rss"
-      ],
-      "ligne": "la culture mondiale en continu"
-    },
-    {
-      "id": "le-monde-idees",
-      "nom": "Le Monde — Idées",
-      "emoji": "💭",
-      "categorie": "Culture & idées 🎭",
-      "flux": [
-        "https://www.lemonde.fr/idees/rss_full.xml"
-      ],
-      "ligne": "débats et essais du Monde"
     },
     {
       "id": "the-guardian-culture",
