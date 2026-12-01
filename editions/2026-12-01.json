@@ -1,0 +1,606 @@
+{
+ "date": "2026-12-01",
+ "genere_le": "2026-12-01T23:30:00.000Z",
+ "html": "editions/2026-12-01.html",
+ "resume_executif": [
+  "IA : les deux leaders de l'intelligence artificielle ont plaid\u00e9 ensemble pour encadrer la \u00ab superintelligence \u00bb : OpenAI demande des limites de puissance prouv\u00e9es avant tout d\u00e9ploiement, Anthropic r\u00e9v\u00e8le avoir retard\u00e9 de six semaines l'entra\u00eenement de son prochain mod\u00e8le et propose cinq mesures f\u00e9d\u00e9rales, pendant qu'une juge am\u00e9ricaine interdisait l'IA dans sa salle d'audience et que la France et l'Allemagne officialisaient une IA souveraine avec Mistral AI (S1)(S2)(S3)(S6)(S8).",
+  "Spatial : le cargo Cygnus XL et ses cinq tonnes de mat\u00e9riel devait \u00eatre saisi aujourd'hui par le bras robotique de la Station spatiale internationale, la soci\u00e9t\u00e9 allemande Isar Aerospace a annonc\u00e9 une fus\u00e9e lourde r\u00e9utilisable et douze lancements sont programm\u00e9s en d\u00e9cembre, dont un Kuaizhou 11 chinois mardi (S11)(S12)(S13).",
+  "\u00c9conomie : l'inflation de la zone euro a ralenti plus fort que pr\u00e9vu en novembre, \u00e0 3,7 % sur un an contre 4,0 % en octobre, sans \u00e9carter un nouveau tour de vis mon\u00e9taire, tandis qu'en France le SMIC \u00e9tait revaloris\u00e9 au 1er d\u00e9cembre par le m\u00e9canisme l\u00e9gal d'indexation, apr\u00e8s l'annonce gouvernementale d'une hausse de 1,6 % (S18)(S19)(S20).",
+  "Politique fran\u00e7aise : 5,8 millions d'agents publics \u00e9taient appel\u00e9s \u00e0 la gr\u00e8ve sans impact majeur sur les transports, Emmanuel Macron a demand\u00e9 \u00e0 Donald Trump de ne pas \u00ab s'ing\u00e9rer \u00bb dans la pr\u00e9sidentielle o\u00f9 Marine Le Pen reste en t\u00eate des sondages malgr\u00e9 la progression de Jean-Luc M\u00e9lenchon, et l'eau s'est invit\u00e9e dans les programmes des candidats (S22)(S23)(S25)(S24).",
+  "G\u00e9opolitique : la Russie a frapp\u00e9 Kiev en plein jour (au moins quatre morts selon un premier bilan) alors que Volodymyr Zelensky discutait de garanties de s\u00e9curit\u00e9 \u00ab concr\u00e8tes \u00bb avec le commandant des forces am\u00e9ricaines en Europe, la CEDH condamnait Moscou pour les disparitions d'enfants ukrainiens, et l'ONU \u00e9voquait de probables \u00ab crimes contre l'humanit\u00e9 \u00bb commis par Isra\u00ebl au Liban (S37)(S38)(S40)(S41)."
+ ],
+ "chapitres": [
+  {
+   "id": "intelligence-artificielle",
+   "emoji": "\ud83e\udd16",
+   "nom": "Intelligence artificielle",
+   "resume": "Un front improbable se dessine : OpenAI et Anthropic, rivaux de la bataille des mod\u00e8les, ont appel\u00e9 lundi \u00e0 freiner l'IA \u00ab superintelligente \u00bb, la premi\u00e8re demandant des limites de puissance et la seconde r\u00e9v\u00e9lant un retard de six semaines pris pour la s\u00e9curit\u00e9, pendant que l'IA fran\u00e7aise concr\u00e9tisait sa souverainet\u00e9 c\u00f4t\u00e9 administration."
+  },
+  {
+   "id": "spatial",
+   "emoji": "\ud83d\ude80",
+   "nom": "Spatial",
+   "resume": "Cinq tonnes de science arrivent \u00e0 destination : le cargo Cygnus XL devait \u00eatre saisi aujourd'hui par la Station spatiale internationale, pendant qu'Isar Aerospace annon\u00e7ait une fus\u00e9e lourde r\u00e9utilisable et que d\u00e9cembre s'ouvrait sur douze lancements programm\u00e9s, dont un Kuaizhou 11 chinois."
+  },
+  {
+   "id": "economie-pour-les-nuls",
+   "emoji": "\ud83d\udcb0",
+   "nom": "L\u2019\u00c9conomie pour les nuls",
+   "resume": "Deux dossiers du jour, expliqu\u00e9s pour qui ne conna\u00eet rien \u00e0 l'\u00e9conomie : dans le monde, l'inflation de la zone euro ralentit plus fort que pr\u00e9vu \u00e0 3,7 %, sans \u00e9carter un nouveau tour de vis de la BCE ; en France, le SMIC est revaloris\u00e9 au 1er d\u00e9cembre par le m\u00e9canisme l\u00e9gal d'indexation, apr\u00e8s l'annonce d'une hausse de 1,6 %."
+  },
+  {
+   "id": "droit-pour-les-nuls",
+   "emoji": "\u2696\ufe0f",
+   "nom": "Le Droit pour les nuls",
+   "resume": "Le concept du jour, pioch\u00e9 dans l'actualit\u00e9 : le droit de gr\u00e8ve dans la fonction publique, \u00e0 l'heure o\u00f9 5,8 millions d'agents publics \u00e9taient appel\u00e9s \u00e0 se mobiliser ce 1er d\u00e9cembre. Ce que dit la loi, comment l'exercer, quels sont les pi\u00e8ges."
+  },
+  {
+   "id": "jeu-video-pop-culture",
+   "emoji": "\ud83c\udfae",
+   "nom": "Jeu vid\u00e9o & pop culture",
+   "resume": "Jour calme c\u00f4t\u00e9 annonces : le jeu vid\u00e9o dig\u00e8re un mois de d\u00e9cembre charg\u00e9, apr\u00e8s un GTA VI qui \u00ab a fait le vide \u00bb fin 2026. Le calendrier 2027 se remplit d\u00e9j\u00e0 \u2014 Until Dawn 2 sur PS5 en t\u00eate \u2014 et les joueurs d\u00e9battent du rythme des sorties de fin d'ann\u00e9e."
+  },
+  {
+   "id": "culture",
+   "emoji": "\ud83c\udfad",
+   "nom": "Culture",
+   "resume": "D\u00e9cembre s'ouvre en fanfare : Dune troisi\u00e8me partie le 16 d\u00e9cembre, Harry Potter, Emily in Paris et le retour de Brad Pitt dans la m\u00eame semaine, des albums de Vanessa Paradis, \u00c9tienne Daho et Polnareff, et un th\u00e9\u00e2tre parisien en premi\u00e8re s\u00e9rie."
+  },
+  {
+   "id": "sciences",
+   "emoji": "\ud83d\udd2c",
+   "nom": "Sciences",
+   "resume": "La revue du jour passe par une faille th\u00e9orique dans la cryptographie quantique publi\u00e9e par Anthropic, une \u00e9toile qui a explos\u00e9 il y a 850 ans avant de survivre, un m\u00e9dicament qui br\u00fble les graisses m\u00eame sous mauvais r\u00e9gime, et des phoques de la Caspienne qui meurent en masse sans explication."
+  },
+  {
+   "id": "climat",
+   "emoji": "\ud83c\udf0d",
+   "nom": "Climat",
+   "resume": "Les mesures contre les d\u00e9clarations, une semaine apr\u00e8s la COP31 : le sommet de l'ONU s'est achev\u00e9 sans accord final sur la sortie des \u00e9nergies fossiles, et les \u00e9missions mondiales de CO2 devraient baisser de 0,4 % en 2026 \u2014 une inflexion r\u00e9elle mais largement conjoncturelle."
+  },
+  {
+   "id": "politique-francaise",
+   "emoji": "\ud83c\uddeb\ud83c\uddf7",
+   "nom": "Politique fran\u00e7aise",
+   "resume": "\u00c0 cinq mois du premier tour, la journ\u00e9e du 1er d\u00e9cembre \u00e9tait \u00e9lectrique : mobilisation salariale interprofessionnelle, Macron demandant \u00e0 Trump de ne pas s'ing\u00e9rer dans la pr\u00e9sidentielle, l'eau dans les programmes des candidats, et des sondages o\u00f9 Marine Le Pen reste en t\u00eate malgr\u00e9 la progression de Jean-Luc M\u00e9lenchon."
+  },
+  {
+   "id": "etats-unis",
+   "emoji": "\ud83c\uddfa\ud83c\uddf8",
+   "nom": "\u00c9tats-Unis",
+   "resume": "Un mois apr\u00e8s leur victoire retentissante aux midterms, les d\u00e9mocrates ont r\u00e9\u00e9lu Chuck Schumer comme chef de leur majorit\u00e9 au S\u00e9nat malgr\u00e9 la col\u00e8re \u00e0 gauche ; Trump se d\u00e9clare sur la \u00ab m\u00eame longueur d'onde \u00bb qu'Eisenkot en Isra\u00ebl, son administration s'appr\u00eate \u00e0 d\u00e9finir les aliments ultra-transform\u00e9s, et le patron de Nvidia d\u00e9fend sa r\u00e9putation au Congr\u00e8s."
+  },
+  {
+   "id": "chine",
+   "emoji": "\ud83c\udde8\ud83c\uddf3",
+   "nom": "Chine",
+   "resume": "La deuxi\u00e8me \u00e9conomie mondiale cherche son second souffle : l'activit\u00e9 manufacturi\u00e8re s'est contract\u00e9e pour le deuxi\u00e8me mois cons\u00e9cutif, mais P\u00e9kin prolonge de deux ans son exemption de visas pour une cinquantaine de pays et re\u00e7oit Kim Jong-un en visite rare, deux semaines avant un sommet du G20 aux \u00c9tats-Unis."
+  },
+  {
+   "id": "russie",
+   "emoji": "\ud83c\uddf7\ud83c\uddfa",
+   "nom": "Russie",
+   "resume": "La guerre en Ukraine change encore de rythme : la Russie a frapp\u00e9 Kiev en plein jour \u2014 une attaque rare \u2014 faisant au moins quatre morts, pendant que la CEDH condamnait Moscou pour les disparitions d'enfants ukrainiens apr\u00e8s l'annexion de la Crim\u00e9e et que les n\u00e9gociations de paix sous \u00e9gide am\u00e9ricaine avan\u00e7aient \u00e0 petits pas."
+  },
+  {
+   "id": "geopolitique",
+   "emoji": "\ud83e\udded",
+   "nom": "G\u00e9opolitique",
+   "resume": "Le Moyen-Orient domine encore l'agenda : l'ONU \u00e9voque de probables \u00ab crimes contre l'humanit\u00e9 \u00bb commis par Isra\u00ebl au Liban, des colons attaquent trois sites chr\u00e9tiens en Cisjordanie, le p\u00e9trole reste pouss\u00e9 par les hostilit\u00e9s et le commerce mondial est pris en otage d'Ormuz \u00e0 Bab Al-Mandab \u2014 pendant que le Mali d\u00e9couvre un nouveau blocus jihadiste."
+  },
+  {
+   "id": "grande-info-semaine",
+   "emoji": "\ud83d\udcf0",
+   "nom": "Grande information de la semaine",
+   "resume": "Au-del\u00e0 des 24 heures, la semaine a bascul\u00e9 la politique espagnole vers la droite avec une majorit\u00e9 absolue PP-Vox, confirm\u00e9 la victoire d\u00e9mocrate aux midterms am\u00e9ricains, laiss\u00e9 la COP31 sans accord final et prolong\u00e9 l'\u00e9conomie de guerre du Moyen-Orient, de la fermeture d'Ormuz au prix du p\u00e9trole."
+  }
+ ],
+ "sources": [
+  {
+   "label": "S1 \u2014 Euronews, \u00ab OpenAI et Anthropic plaident pour freiner l'IA superintelligente \u00bb",
+   "ref": "https://fr.euronews.com/2026/12/01/openai-et-anthropic-plaident-pour-freiner-lia-superintelligente",
+   "fiabilite": 4,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S2 \u2014 AP News, \u00ab Anthropic delays the training of its latest AI model over safety concerns \u00bb",
+   "ref": "https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81",
+   "fiabilite": 5,
+   "maj": "30/11/2026"
+  },
+  {
+   "label": "S3 \u2014 AFP, \u00ab Anthropic a ralenti le rythme de d\u00e9veloppement de son nouveau mod\u00e8le d'IA, selon son patron \u00bb (d\u00e9p\u00eache du 30/11/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "30/11/2026"
+  },
+  {
+   "label": "S4 \u2014 AFP, \u00ab Anthropic fait \u00e9tat d'avanc\u00e9es sur la cryptographie, mais loin de la perc\u00e9e d\u00e9cisive redout\u00e9e \u00bb (d\u00e9p\u00eache du 01/12/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S5 \u2014 Nature, \u00ab Anthropic releases quantum code-breaking algorithm \u2014 but the Internet is safe for now \u00bb",
+   "ref": "https://www.nature.com/news",
+   "fiabilite": 5,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S6 \u2014 AFP, \u00ab Une juge am\u00e9ricaine interdit l'IA aux avocats dans son tribunal \u00bb (d\u00e9p\u00eache du 01/12/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S7 \u2014 AFP, \u00ab Le gouvernement canadien dit avoir \u00e9t\u00e9 victime d'une cyberattaque men\u00e9e avec l'aide de l'IA \u00bb (d\u00e9p\u00eache du 01/12/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S8 \u2014 Minist\u00e8re de l'\u00c9conomie (presse), \u00ab La France et l'Allemagne s'associent \u00e0 Mistral AI et SAP SE pour lancer une IA souveraine destin\u00e9e \u00e0 l'administration publique \u00bb",
+   "ref": "https://presse.economie.gouv.fr/la-france-et-lallemagne-sassocient-a-mistral-ai-et-sap-se-pour-lancer-une-ia-souveraine-destinee-a-ladministration-publique/",
+   "fiabilite": 5,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S9 \u2014 The Intelligent, \u00ab L'\u00c9tat fran\u00e7ais renforce son partenariat avec Mistral AI pour d\u00e9ployer l'IA souveraine dans les minist\u00e8res \u00bb",
+   "ref": "https://theintelligent.fr/technologie/2026/letat-francais-renforce-son-partenariat-avec-mistral-ai-pour-deployer-lia",
+   "fiabilite": 3,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S10 \u2014 CEA, \u00ab Le CEA et Mistral renouvellent leur accord pour d\u00e9ployer une IA g\u00e9n\u00e9rative souveraine et s\u00e9curis\u00e9e \u00bb",
+   "ref": "https://www.cea.fr/Pages/actualites/ntic/accord-cea-mistral.aspx",
+   "fiabilite": 5,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S11 \u2014 Opale Magazine, \u00ab Cygnus XL : cinq tonnes de mat\u00e9riel en route vers l'ISS \u00bb",
+   "ref": "https://www.opale-magazine.com/2026/11/30/un-cargo-cygnus-emporte-cinq-tonnes-de-materiel-et-de-nouvelles-experiences-vers-liss/",
+   "fiabilite": 3,
+   "maj": "30/11/2026"
+  },
+  {
+   "label": "S12 \u2014 Spaceflight Now, \u00ab Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket \u00bb",
+   "ref": "https://spaceflightnow.com/2026/12/",
+   "fiabilite": 4,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S13 \u2014 SpaceNexus, \u00ab Rocket Launches in December 2026: Every Launch Worldwide \u00bb",
+   "ref": "https://spacenexus.us/launches/worldwide/2026-12",
+   "fiabilite": 3,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S14 \u2014 Wikip\u00e9dia, \u00ab 2026 in spaceflight \u00bb",
+   "ref": "https://en.wikipedia.org/wiki/2026_in_spaceflight",
+   "fiabilite": 3,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S15 \u2014 Presse-Citron, \u00ab Artemis III : la NASA revoit son programme pour acc\u00e9l\u00e9rer le retour des astronautes sur la Lune \u00bb",
+   "ref": "https://www.presse-citron.net/artemis-iii-nasa-revoit-programme-accelerer-retour-astronautes-lune/",
+   "fiabilite": 3,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S16 \u2014 ScienceNow, \u00ab Artemis III : la r\u00e9p\u00e9tition g\u00e9n\u00e9rale avant la Lune \u00bb",
+   "ref": "https://sciencenow.fr/articles-sciencenow/exploration-spatiale/artemis-iii-repetition-generale-avant-la-lune",
+   "fiabilite": 3,
+   "maj": "14/11/2026"
+  },
+  {
+   "label": "S17 \u2014 Conte de l'Espace, \u00ab Calendrier des lancements 2026 \u00bb",
+   "ref": "https://contedelespace.fr/calendrier-des-lancements-2026/",
+   "fiabilite": 3,
+   "maj": "21/11/2026"
+  },
+  {
+   "label": "S18 \u2014 AFP, \u00ab Zone euro : l'inflation ralentit en novembre, \u00e0 3,7 % sur un an \u00bb (d\u00e9p\u00eache du 01/12/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S19 \u2014 DREETS Normandie, \u00ab Revalorisation annuelle du SMIC au 1er d\u00e9cembre 2026 \u00bb",
+   "ref": "https://normandie.dreets.gouv.fr/Revalorisation-annuelle-du-SMIC-au-1er-decembre-2026",
+   "fiabilite": 5,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S20 \u2014 info.gouv.fr, \u00ab L'actualit\u00e9 du Premier ministre : Conf\u00e9rence sociale \u2014 hausse du SMIC de 1,6 % \u00bb",
+   "ref": "https://www.info.gouv.fr/suivre-l-actualite-du-premier-ministre",
+   "fiabilite": 4,
+   "maj": "09/11/2026"
+  },
+  {
+   "label": "S21 \u2014 L\u00e9gifrance, Code du travail, articles L. 3231-1 \u00e0 L. 3231-9 (salaire minimum interprofessionnel de croissance)",
+   "ref": "https://www.legifrance.gouv.fr/",
+   "fiabilite": 5,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S22 \u2014 AFP, \u00ab Mobilisation du 1er d\u00e9cembre : \u201cpas d'impact\u201d sur les transports, selon la SNCF et la RATP \u00bb (d\u00e9p\u00eache du 29/11/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "29/11/2026"
+  },
+  {
+   "label": "S23 \u2014 AFP, \u00ab Macron appelle Trump \u00e0 ne pas \u201cs'ing\u00e9rer\u201d dans la pr\u00e9sidentielle fran\u00e7aise \u00bb (d\u00e9p\u00eache du 01/12/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S24 \u2014 AFP, \u00ab Pr\u00e9sidentielle : de l'eau dans les programmes des candidats \u00bb (d\u00e9p\u00eache du 01/12/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S25 \u2014 Ipsos, \u00ab Pr\u00e9sidentielle 2027 : M\u00e9lenchon progresse, Le Pen reste en t\u00eate \u00bb (sondage pour Le Parisien)",
+   "ref": "https://www.ipsos.com/fr-fr/presidentielle-2027-melenchon-progresse-le-pen-reste-en-tete",
+   "fiabilite": 4,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S26 \u2014 Votons 2027, \u00ab Sondages pr\u00e9sidentielle 2027 : classement au 1er d\u00e9cembre \u00bb (Ifop pour LCI, Le Figaro et Sud Radio, terrain 27-30 novembre)",
+   "ref": "https://votons-2027.fr/sondages",
+   "fiabilite": 3,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S27 \u2014 AFP, \u00ab Chuck Schumer r\u00e9\u00e9lu chef des d\u00e9mocrates au S\u00e9nat am\u00e9ricain, malgr\u00e9 la col\u00e8re \u00e0 gauche \u00bb (d\u00e9p\u00eache du 01/12/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S28 \u2014 AFP, \u00ab Isra\u00ebl : Trump dit \u00eatre sur la \u201cm\u00eame longueur d'onde\u201d qu'Eisenkot sur l'Iran \u00bb (d\u00e9p\u00eache du 01/12/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S29 \u2014 AFP, \u00ab Puces, Chine et espionnage : le patron de Nvidia dans le viseur du Congr\u00e8s mardi \u00bb (d\u00e9p\u00eache du 28/11/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "28/11/2026"
+  },
+  {
+   "label": "S30 \u2014 AFP, \u00ab Pas de fuites, pas d'infractions : le patron de Nvidia Jensen Huang cherche \u00e0 rassurer au Congr\u00e8s \u00bb (d\u00e9p\u00eache du 01/12/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S31 \u2014 The Washington Post, \u00ab Trump officials to issue first U.S. definition of ultra-processed food \u00bb",
+   "ref": "https://www.washingtonpost.com/donald-trump/",
+   "fiabilite": 4,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S32 \u2014 AFP, \u00ab La Chine va prolonger de deux ans l'exemption de visas pour les courts s\u00e9jours pour une cinquantaine de pays \u00bb (d\u00e9p\u00eache du 01/12/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S33 \u2014 Euronews, \u00ab La Chine prolonge l'exemption de visa pour 35 pays europ\u00e9ens \u00bb",
+   "ref": "https://fr.euronews.com/tag/chine",
+   "fiabilite": 4,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S34 \u2014 AFP, \u00ab Chine : l'activit\u00e9 manufacturi\u00e8re se contracte de nouveau en novembre \u00bb (d\u00e9p\u00eache du 30/11/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "30/11/2026"
+  },
+  {
+   "label": "S35 \u2014 AFP, \u00ab Le leader nord-cor\u00e9en Kim Jong Un en Chine : que savoir, qu'attendre ? \u00bb (d\u00e9p\u00eache du 01/12/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S36 \u2014 Radio-Canada International, \u00ab Kim Jong-un re\u00e7oit le \u201csoutien ind\u00e9fectible\u201d du pr\u00e9sident chinois \u00e0 P\u00e9kin \u00bb",
+   "ref": "https://ici.radio-canada.ca/info/international/en-continu",
+   "fiabilite": 4,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S37 \u2014 AFP, \u00ab La Russie frappe l'Ukraine en plein jour, au moins cinq morts \u00e0 Kiev \u00bb / \u00ab Ukraine : attaque de missiles russes sur Kiev, rare en plein jour \u00bb (d\u00e9p\u00eaches du 01/12/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S38 \u2014 AFP, \u00ab Zelensky discute de garanties de s\u00e9curit\u00e9 \u201cconcr\u00e8tes\u201d avec le chef des forces am\u00e9ricaines en Europe \u00bb (d\u00e9p\u00eache du 01/12/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S39 \u2014 RFI, \u00ab Nouvelle frappe russe massive en Ukraine, les ponts et les transports dans le viseur \u00bb",
+   "ref": "https://www.rfi.fr/fr/en-bref/",
+   "fiabilite": 4,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S40 \u2014 AFP, \u00ab Disparitions d'enfants ukrainiens apr\u00e8s l'annexion de la Crim\u00e9e : la Russie condamn\u00e9e par la CEDH \u00bb (d\u00e9p\u00eache du 01/12/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S41 \u2014 France 24, \u00ab L'essentiel du jour : Liban, l'ONU d\u00e9nonce de probables \u201ccrimes contre l'humanit\u00e9\u201d commis par Isra\u00ebl \u00bb",
+   "ref": "https://www.france24.com/fr/l-essentiel-du-jour/",
+   "fiabilite": 4,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S42 \u2014 Radio-Canada International, \u00ab Liban : le gouvernement durcit sa position sur le Hezbollah, qui bloque des routes \u00bb",
+   "ref": "https://ici.radio-canada.ca/info/international/en-continu",
+   "fiabilite": 4,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S43 \u2014 AFP, \u00ab Cisjordanie : des attaques de colons isra\u00e9liens contre trois sites chr\u00e9tiens suscitent une vol\u00e9e de condamnations \u00bb (d\u00e9p\u00eache du 01/12/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S44 \u2014 AFP, \u00ab Le p\u00e9trole de nouveau pouss\u00e9 par les hostilit\u00e9s au Moyen-Orient \u00bb (d\u00e9p\u00eache du 01/12/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S45 \u2014 ONU Info, \u00ab D'Ormuz \u00e0 Bab Al-Mandab, la guerre au Moyen-Orient prend le commerce mondial en otage \u00bb",
+   "ref": "https://news.un.org/fr/story/2026/11/1159841",
+   "fiabilite": 5,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S46 \u2014 AFP, \u00ab Trump r\u00e9unit son \u201cConseil de paix\u201d pour faire avancer son plan pour Gaza \u00bb (d\u00e9p\u00eache du 30/11/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "30/11/2026"
+  },
+  {
+   "label": "S47 \u2014 AFP, \u00ab Au Mali, le blocus des jihadistes sur la ville de Tonka a d\u00e9but\u00e9 \u00bb (d\u00e9p\u00eache du 30/11/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "30/11/2026"
+  },
+  {
+   "label": "S48 \u2014 ONU Info, \u00ab La COP31 s'ach\u00e8ve sans accord final, les \u00e9nergies fossiles au c\u0153ur des divergences entre \u00c9tats \u00bb",
+   "ref": "https://news.un.org/fr/story/2026/11/1159887",
+   "fiabilite": 5,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S49 \u2014 RTS, \u00ab Climat : les \u00e9missions mondiales de CO2 baissent de 0,4 % en 2026 \u00bb",
+   "ref": "https://www.rts.ch/info/monde/2026/article/climat-les-emissions-mondiales-de-co2-baissent-de-0-4-en-2026-29411388.html",
+   "fiabilite": 4,
+   "maj": "10/11/2026"
+  },
+  {
+   "label": "S50 \u2014 SWI swissinfo.ch, \u00ab Climat : vers une l\u00e9g\u00e8re baisse des \u00e9missions de CO2 en 2026 \u00bb",
+   "ref": "https://www.swissinfo.ch/fre/climat%3a-vers-une-l%c3%a9g%c3%a8re-baisse-des-%c3%a9missions-de-co2-en-2026/92354923",
+   "fiabilite": 4,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S51 \u2014 ScienceDaily, \u00ab A Star Exploded Nearly 850 Years Ago but Somehow Survived \u00bb",
+   "ref": "https://www.sciencedaily.com/news/",
+   "fiabilite": 4,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S52 \u2014 ScienceDaily, \u00ab New Drug Burns Fat Even on a Diet Packed with Fat and Sugar \u00bb",
+   "ref": "https://www.sciencedaily.com/news/",
+   "fiabilite": 4,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S53 \u2014 AFP, \u00ab En mer Caspienne, la mort massive de phoques interroge les chercheurs \u00bb (d\u00e9p\u00eache du 30/11/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "30/11/2026"
+  },
+  {
+   "label": "S54 \u2014 Cin\u00e9S\u00e9rie, \u00ab Cin\u00e9ma et s\u00e9ries : les films et nouveaut\u00e9s \u00e0 ne pas manquer en d\u00e9cembre 2026 \u00bb",
+   "ref": "https://www.cineserie.com/news/cinema/cinema-et-series-les-films-et-nouveautes-a-ne-pas-manquer-en-decembre-2026-8840048/",
+   "fiabilite": 3,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S55 \u2014 Movie in the Air, \u00ab Films et s\u00e9ries de d\u00e9cembre 2026 : sorties et ARTE \u00bb",
+   "ref": "https://movieintheair.com/2026/11/films-series-decembre-2026/",
+   "fiabilite": 3,
+   "maj": "28/11/2026"
+  },
+  {
+   "label": "S56 \u2014 Cin\u00e9fil, \u00ab Sorties cin\u00e9ma de d\u00e9cembre 2026 : les 97 films du mois \u00bb",
+   "ref": "https://www.cinefil.com/sorties-cinema-du-mois/mois-2026-12",
+   "fiabilite": 3,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S57 \u2014 Cult (Carrefour), \u00ab Sorties albums de d\u00e9cembre 2026 : Vanessa Paradis, \u00c9tienne Daho, Polnareff et encore du GTA VI \u00bb",
+   "ref": "https://cult.carrefour.fr/sorties-albums-decembre-2026/",
+   "fiabilite": 3,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S58 \u2014 Fnac, \u00ab Nouveaut\u00e9s vari\u00e9t\u00e9 fran\u00e7aise : Ambre, \u201cVictoria\u201d (4 d\u00e9cembre 2026) \u00bb",
+   "ref": "https://www.fnac.com/l196150/Nouveautes-variete-francaise-de-la-semaine/Variete-francaise",
+   "fiabilite": 3,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S59 \u2014 Arts in the City, \u00ab Th\u00e9\u00e2tre \u00e0 Paris : les nouveaut\u00e9s de d\u00e9cembre 2026 \u00bb",
+   "ref": "https://www.arts-in-the-city.com/272018-theatre-a-paris-les-nouveautes-de-decembre-2026",
+   "fiabilite": 3,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S60 \u2014 Sortir \u00e0 Paris, \u00ab Th\u00e9\u00e2tre \u00e0 Paris : les pi\u00e8ces \u00e0 voir en d\u00e9cembre 2026 \u00bb",
+   "ref": "https://www.sortiraparis.com/scenes/theatre/guides/156788-theatre-a-paris-les-pieces-a-voir-en-decembre-2026",
+   "fiabilite": 3,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S61 \u2014 Red Bull France, \u00ab Sorties jeux PS5 2026-2027 : le calendrier complet \u00bb",
+   "ref": "https://www.redbull.com/fr-fr/ps5-sorties-jeux",
+   "fiabilite": 3,
+   "maj": "17/11/2026"
+  },
+  {
+   "label": "S62 \u2014 Le Journal du Geek, \u00ab Calendrier de sortie des principaux jeux vid\u00e9o de 2026 \u00bb",
+   "ref": "https://www.journaldugeek.com/2026/11/01/calendrier-de-sortie-des-principaux-jeux-video-de-2026/",
+   "fiabilite": 3,
+   "maj": "01/11/2026"
+  },
+  {
+   "label": "S63 \u2014 PlayStation Blog (FR), \u00ab Until Dawn 2 arrive sur PS5 en 2027 \u00bb",
+   "ref": "https://blog.fr.playstation.com/",
+   "fiabilite": 4,
+   "maj": "03/06/2026"
+  },
+  {
+   "label": "S64 \u2014 Frandroid, \u00ab Quels sont les films et s\u00e9ries \u00e0 voir en d\u00e9cembre 2026 sur les plateformes de streaming ? \u00bb",
+   "ref": "https://www.frandroid.com/services/svod/3348367_quels-sont-les-films-et-series-a-voir-en-decembre-2026-sur-les-plateformes-de-streaming",
+   "fiabilite": 3,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S65 \u2014 AFP, \u00ab Coupe de France : tirage au sort favorable pour les clubs de l'\u00e9lite en 32es de finale \u00bb (d\u00e9p\u00eache du 30/11/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "30/11/2026"
+  },
+  {
+   "label": "S66 \u2014 RTS Sport, \u00ab Championnats du monde de natation, en direct de P\u00e9kin \u00bb",
+   "ref": "https://www.rts.ch/sport/",
+   "fiabilite": 4,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S67 \u2014 AFP, \u00ab VIH : entre Guyane et Br\u00e9sil, une lutte commune contre une maladie sans fronti\u00e8re \u00bb (d\u00e9p\u00eache du 01/12/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S68 \u2014 AFP, \u00ab VIH : un rapport alerte sur une s\u00e9rophobie persistante en France \u00bb (d\u00e9p\u00eache du 01/12/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S69 \u2014 France 3 R\u00e9gions, \u00ab Inondations : l'\u00e9tat de catastrophe d\u00e9clar\u00e9 dans 227 communes du Pas-de-Calais apr\u00e8s les fortes pr\u00e9cipitations \u00bb",
+   "ref": "https://france3-regions.franceinfo.fr/societe",
+   "fiabilite": 4,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S70 \u2014 AFP, \u00ab Mines : 14 ex-militaires et un homme d'affaires fran\u00e7ais d\u00e9tenus en RDC \u00bb (d\u00e9p\u00eache du 01/12/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S71 \u2014 AFP, \u00ab Le Liban arr\u00eate un ancien g\u00e9n\u00e9ral syrien poursuivi en France \u00bb (d\u00e9p\u00eache du 30/11/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "30/11/2026"
+  },
+  {
+   "label": "S72 \u2014 AFP, \u00ab Dans une banque de Somalie, l'or des femmes contre des pr\u00eats \u00bb (d\u00e9p\u00eache du 01/12/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S73 \u2014 AFP, \u00ab Le Venezuela bat le record de la plus grande fanfare avec pr\u00e8s de 14 000 personnes \u00bb (d\u00e9p\u00eache du 30/11/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "30/11/2026"
+  },
+  {
+   "label": "S74 \u2014 Radio-Canada International, \u00ab Un bureau de vote ouvrira \u00e0 Winnipeg pour les \u00e9lections pr\u00e9sidentielles fran\u00e7aises de 2027 \u00bb",
+   "ref": "https://ici.radio-canada.ca/info/politique/internationale",
+   "fiabilite": 4,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S75 \u2014 AFP, \u00ab Des centaines de scientifiques et d'associations appellent \u00e0 une alimentation \u201csaine et durable\u201d \u00bb (d\u00e9p\u00eache du 30/11/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "30/11/2026"
+  },
+  {
+   "label": "S76 \u2014 L\u00e9gifrance, Loi n\u00b0 83-634 du 13 juillet 1983 (droits et obligations des fonctionnaires, art. 10), d\u00e9cret n\u00b0 82-882 du 19 octobre 1982, loi n\u00b0 63-777 du 31 juillet 1963",
+   "ref": "https://www.legifrance.gouv.fr/",
+   "fiabilite": 5,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S77 \u2014 service-public.fr, \u00ab Gr\u00e8ve dans la fonction publique \u00bb (pr\u00e9avis, retenue sur traitement, interdictions)",
+   "ref": "https://www.service-public.fr/",
+   "fiabilite": 5,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S78 \u2014 CNEWS, \u00ab Assembl\u00e9e nationale : retrouvez en int\u00e9gralit\u00e9 la s\u00e9ance des Questions au gouvernement du 1er d\u00e9cembre \u00bb",
+   "ref": "https://www.cnews.fr/france/2026-12-01/assemblee-nationale-retrouvez-en-integralite-la-seance-des-questions-au",
+   "fiabilite": 4,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S79 \u2014 AFP, \u00ab Espagne : la droite en t\u00eate, en passe d'obtenir la majorit\u00e9 absolue avec l'extr\u00eame droite \u00bb (d\u00e9p\u00eache du 29/11/2026, sans URL publique \u2014 r\u00e9f\u00e9rence interne)",
+   "ref": "d\u00e9p\u00eache AFP/AP sans URL publique \u2014 r\u00e9f\u00e9rence interne",
+   "fiabilite": 5,
+   "maj": "29/11/2026"
+  },
+  {
+   "label": "S80 \u2014 Trackmusik, \u00ab Toutes les sorties d'albums \u00bb (Code Noir, Cafe Mundo, Stoney 10 Year Anniversary) \u00bb",
+   "ref": "https://www.trackmusik.fr/media/albums",
+   "fiabilite": 3,
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S81 \u2014 ONU Info, \u00ab COP31 : quels sont les enjeux du sommet de l'ONU sur le climat ? \u00bb",
+   "ref": "https://news.un.org/fr/story/2026/11/1159793",
+   "fiabilite": 5,
+   "maj": "30/11/2026"
+  }
+ ],
+ "hors_chapitres": [
+  "Sport, football. Tirage des 32es de finale de la Coupe de France : les R\u00e9unionnais de la Tamponnaise (R1), seul club d'Outre-Mer encore en lice, joueront contre Montpellier (L2), tandis que le Petit Poucet de la comp\u00e9tition, le FC Saint-Paul-en-Jarez (R\u00e9gional 3, 8e division), recevra Troyes ; \u00ab c'est l'\u00e9motion, c'est le r\u00eave, on voulait une Ligue 1, maintenant il faut trouver le stade \u00bb, a r\u00e9agi son vice-pr\u00e9sident sur beIN Sports (S65).",
+  "Sport, natation. Les championnats du monde de natation se poursuivent \u00e0 P\u00e9kin, avec des finales retransmises en direct (S66).",
+  "Sant\u00e9. Journ\u00e9e mondiale de lutte contre le VIH : l'\u00e9pid\u00e9mie touche durement la Guyane, o\u00f9 1,1 % de la population est porteuse du virus ; en 2025, le d\u00e9partement affichait un taux de d\u00e9couvertes de s\u00e9ropositivit\u00e9 de 656 par million d'habitants, contre 72 au niveau national selon Sant\u00e9 publique France (S67).",
+  "Sant\u00e9, soci\u00e9t\u00e9. Un rapport alerte sur une \u00ab s\u00e9rophobie \u00bb persistante en France : le rejet envers les personnes porteuses du VIH se nourrit de mythes et de pr\u00e9jug\u00e9s h\u00e9rit\u00e9s des premi\u00e8res ann\u00e9es de l'\u00e9pid\u00e9mie, selon des \u00e9changes men\u00e9s de septembre \u00e0 novembre avec des personnes concern\u00e9es et des associations (S68).",
+  "Alimentation. Des centaines de scientifiques et d'associations appellent \u00e0 une alimentation \u00ab saine et durable \u00bb : parmi leurs 12 propositions, l'encadrement des marges des distributeurs et industriels sur les produits sains, l'obligation de proposer 100 produits sains \u00e0 prix co\u00fbtant dans tous les supermarch\u00e9s et un Nutri-Score rendu obligatoire (S75).",
+  "Soci\u00e9t\u00e9. Inondations : l'\u00e9tat de catastrophe naturelle a \u00e9t\u00e9 d\u00e9clar\u00e9 dans 227 communes du Pas-de-Calais apr\u00e8s les fortes pr\u00e9cipitations (S69).",
+  "France et monde. Quatorze ex-militaires et un homme d'affaires fran\u00e7ais sont d\u00e9tenus en R\u00e9publique d\u00e9mocratique du Congo ; l'ambassade de France \u00e0 Kinshasa a rendu une visite consulaire aux d\u00e9tenus le 20 novembre et des discussions sont en cours pour leur lib\u00e9ration (S70).",
+  "France et monde. Le Liban a arr\u00eat\u00e9 l'ex-g\u00e9n\u00e9ral syrien Bassam al-Hassan, vis\u00e9 par un mandat d'arr\u00eat international \u00e9mis par la France pour son implication pr\u00e9sum\u00e9e dans de meurtri\u00e8res attaques chimiques sous Bachar el-Assad ; il a \u00e9t\u00e9 arr\u00eat\u00e9 \u00ab \u00e0 la demande de la France \u00bb (S71).",
+  "Initiative. En Somalie, une banque de Mogadiscio accepte d\u00e9sormais l'or des femmes comme garantie de pr\u00eat : selon la Banque mondiale, les femmes d\u00e9tiennent plus de la moiti\u00e9 des entreprises familiales du pays et jouent un r\u00f4le majeur dans l'\u00e9conomie informelle (S72).",
+  "Insolite s\u00e9rieux. Le Venezuela a battu dimanche le record du monde de la plus grande fanfare : pr\u00e8s de 14 000 participants, venus de 336 bandas de 24 \u00c9tats, rassembl\u00e9s sur 1,6 km de l'avenue de Los Pr\u00f3ceres \u00e0 Caracas, selon le Guinness Book et les autorit\u00e9s (S73).",
+  "D\u00e9mocratie. Un bureau de vote ouvrira \u00e0 Winnipeg, au Canada, pour les \u00e9lections pr\u00e9sidentielles fran\u00e7aises de 2027, pour les Fran\u00e7ais inscrits au registre des Fran\u00e7ais de l'\u00e9tranger de la circonscription (S74)."
+ ],
+ "questions_ouvertes": [
+  "L'inflation de la zone euro \u00e0 3,7 % suffira-t-elle \u00e0 \u00e9viter un nouveau tour de vis de la BCE le 17 d\u00e9cembre, alors que le choc \u00e9nerg\u00e9tique du Moyen-Orient reste entier ?",
+  "Le plaidoyer commun d'OpenAI et d'Anthropic pour encadrer l'IA superintelligente d\u00e9bouchera-t-il sur une loi f\u00e9d\u00e9rale am\u00e9ricaine, et l'Europe en tirera-t-elle les cons\u00e9quences pour son propre r\u00e8glement ?",
+  "La mobilisation du 1er d\u00e9cembre, \u00ab sans impact \u00bb sur les transports, p\u00e8sera-t-elle sur les n\u00e9gociations salariales \u00e0 cinq mois de la pr\u00e9sidentielle, ou restera-t-elle sans suite comme celle du 17 novembre ?",
+  "Les \u00ab options concr\u00e8tes \u00bb de garanties de s\u00e9curit\u00e9 discut\u00e9es avec le commandant des forces am\u00e9ricaines en Europe aboutiront-elles \u00e0 un cadre de paix cr\u00e9dible, alors que la Russie frappe Kiev en plein jour ?",
+  "La baisse des \u00e9missions mondiales de CO2 (0,4 % en 2026) se confirmera-t-elle en 2027, une fois pass\u00e9e la \u00ab chance \u00bb conjoncturelle du conflit au Moyen-Orient ?"
+ ]
+}

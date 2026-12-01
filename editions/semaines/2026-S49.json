@@ -6,12 +6,7 @@
     {
       "jour": "lundi",
       "date": "2026-11-30",
-      "essentiel": "Journ\u00e9e charni\u00e8re \u00e0 cinq mois de la pr\u00e9sidentielle : la cour d'appel de Paris condamnait Nicolas Sarkozy \u00e0 cinq ans de prison ferme sans mandat de d\u00e9p\u00f4t dans l'affaire libyenne, une association de malfaiteurs d'\u00ab exceptionnelle gravit\u00e9 \u00bb, et l'ancien pr\u00e9sident se pourvoyait en cassation. Marine Tondelier annon\u00e7ait un accord de coalition des \u00c9cologistes avec LFI autour de Jean-Luc M\u00e9lenchon, soumis au vote des adh\u00e9rents d'ici au 12 d\u00e9cembre. Le S\u00e9nat avait adopt\u00e9 dans la nuit la partie recettes du budget 2027 (surtaxe des grandes entreprises all\u00e9g\u00e9e \u00e0 5 milliards, effort des collectivit\u00e9s ramen\u00e9 \u00e0 2,4 milliards), et S\u00e9bastien Lecornu ouvrait une semaine de n\u00e9gociations d\u00e9cisives. L'Espagne basculait \u00e0 droite : PP et Vox totalisaient 184 si\u00e8ges, la majorit\u00e9 absolue, et Pedro S\u00e1nchez quittait la t\u00eate du PSOE. Sur OpenRouter, les d\u00e9penses des d\u00e9veloppeurs sur les mod\u00e8les de Google d\u00e9passaient pour la premi\u00e8re fois celles d'Anthropic, port\u00e9es par Gemini 4 Neon ; la BCE (Lagarde) chiffrait l'inflation \u00e0 4,0 % mais l'inflation sous-jacente \u00e0 2,6 %, et l'Ukraine frappait le secteur p\u00e9trolier russe avec plus de 2 000 drones en un week-end, la Russie visant des installations \u00e9nerg\u00e9tiques dans six r\u00e9gions. Enfin, l'Estonie fermait sa fronti\u00e8re avec la Russie et un s\u00e9isme de magnitude 7,4 secouait les Al\u00e9outiennes sans victime."
-    },
-    {
-      "jour": "mardi",
-      "date": "2026-12-01",
-      "essentiel": null
+      "essentiel": "Journée charnière à cinq mois de la présidentielle : la cour d'appel de Paris condamnait Nicolas Sarkozy à cinq ans de prison ferme sans mandat de dépôt dans l'affaire libyenne, une association de malfaiteurs d'« exceptionnelle gravité », et l'ancien président se pourvoyait en cassation. Marine Tondelier annonçait un accord de coalition des Écologistes avec LFI autour de Jean-Luc Mélenchon, soumis au vote des adhérents d'ici au 12 décembre. Le Sénat avait adopté dans la nuit la partie recettes du budget 2027 (surtaxe des grandes entreprises allégée à 5 milliards, effort des collectivités ramené à 2,4 milliards), et Sébastien Lecornu ouvrait une semaine de négociations décisives. L'Espagne basculait à droite : PP et Vox totalisaient 184 sièges, la majorité absolue, et Pedro Sánchez quittait la tête du PSOE. Sur OpenRouter, les dépenses des développeurs sur les modèles de Google dépassaient pour la première fois celles d'Anthropic, portées par Gemini 4 Neon ; la BCE (Lagarde) chiffrait l'inflation à 4,0 % mais l'inflation sous-jacente à 2,6 %, et l'Ukraine frappait le secteur pétrolier russe avec plus de 2 000 drones en un week-end, la Russie visant des installations énergétiques dans six régions. Enfin, l'Estonie fermait sa frontière avec la Russie et un séisme de magnitude 7,4 secouait les Aléoutiennes sans victime."
     },
     {
       "jour": "mercredi",
@@ -37,6 +32,11 @@
       "jour": "dimanche",
       "date": "2026-12-06",
       "essentiel": null
+    },
+    {
+      "jour": "mardi",
+      "date": "2026-12-01",
+      "essentiel": "La journée du 1er décembre était électrique à cinq mois de la présidentielle : 5,8 millions d'agents publics étaient appelés à la grève pour de meilleurs salaires, deux grands syndicats invitant le privé à les rejoindre, mais la SNCF et la RATP ne signalaient « pas d'impact » sur les transports. Emmanuel Macron appelait Donald Trump à ne pas « s'ingérer » dans la présidentielle, où Marine Le Pen restait en tête des sondages malgré la progression de Jean-Luc Mélenchon (accord Écologistes-LFI soumis au vote des adhérents jusqu'au 12 décembre), et l'eau s'invitait dans les programmes des candidats (Édouard Philippe : fonds d'adaptation de 2 milliards par an, « Canadair français », 10 % de réutilisation). L'inflation de la zone euro ralentissait plus fort que prévu à 3,7 % sur un an en novembre, le SMIC était revalorisé au 1er décembre, et OpenAI comme Anthropic plaidaient ensemble pour encadrer l'IA superintelligente, la seconde admettant un retard de six semaines pris pour la sécurité. La Russie frappait Kiev en plein jour (au moins quatre morts) alors que Zelensky discutait de garanties de sécurité « concrètes » avec le commandant des forces américaines en Europe, la CEDH condamnait Moscou pour les disparitions d'enfants ukrainiens, et l'ONU évoquait de probables « crimes contre l'humanité » commis par Israël au Liban. Enfin, la France et l'Allemagne officialisaient une IA souveraine avec Mistral AI et SAP pour l'administration publique, et la Chine prolongeait de deux ans son exemption de visas pour une cinquantaine de pays."
     }
   ]
 }
