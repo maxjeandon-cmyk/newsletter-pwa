@@ -1120,5 +1120,10 @@
       ],
       "ligne": "débats et idées du Monde"
     }
+  ],
+  "suite": [
+    "data/flux-rss-2.json",
+    "data/flux-rss-3.json",
+    "data/flux-rss-4.json"
   ]
 }

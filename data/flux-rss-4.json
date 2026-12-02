@@ -229,6 +229,26 @@
         "https://theconversation.com/fr/articles.atom"
       ],
       "ligne": "analyses par chercheurs, FR"
+    },
+    {
+      "id": "franceinfo-culture",
+      "nom": "franceinfo — Culture",
+      "emoji": "🎨",
+      "categorie": "Culture & idées 🎭",
+      "flux": [
+        "https://www.francetvinfo.fr/culture.rss"
+      ],
+      "ligne": "sorties et actualité culturelle, service public"
+    },
+    {
+      "id": "france-musique",
+      "nom": "France Musique",
+      "emoji": "🎼",
+      "categorie": "Culture & idées 🎭",
+      "flux": [
+        "https://www.radiofrance.fr/francemusique/rss"
+      ],
+      "ligne": "musique classique, jazz et création, radio publique"
     }
   ]
 }
