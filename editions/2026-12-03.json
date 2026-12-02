@@ -1,0 +1,539 @@
+{
+  "date": "2026-12-03",
+  "genere_le": "2026-12-02T23:42:19.863Z",
+  "html": "editions/2026-12-03.html",
+  "resume_executif": [
+    "IA : deux mod\u00e8les d'OpenAI (GPT-6 Astra et GPT-6.2 Astra) ont r\u00e9ussi le test d'attaque cyber le plus difficile de l'AI Security Institute britannique, l'un en cinq heures sans aide humaine, l'UE interdit les applications de \u00ab d\u00e9nudage \u00bb par IA et somme Google, Apple et Meta de les retirer, et l'affaire Nvidia domine toujours : Jensen Huang a admis sous serment des d\u00e9tournements de puces vers la Chine, avant une audition publique jeudi (S1)(S2)(S3)(S4).",
+    "Spatial : l'ESA publie la quatri\u00e8me moisson de donn\u00e9es de Gaia \u2014 pr\u00e8s de deux milliards d'\u00e9toiles cartographi\u00e9es, 23 trous noirs \u00ab dormants \u00bb in\u00e9dits dont le plus massif (37 masses solaires) et le plus proche (650 ann\u00e9es-lumi\u00e8re) jamais rep\u00e9r\u00e9s, et la premi\u00e8re carte 3D du Grand Nuage de Magellan ; le Pentagone confirme que la Chine a test\u00e9 une nouvelle arme dans l'espace (S5)(S8)(S9).",
+    "\u00c9conomie : le Br\u00e9sil entre en r\u00e9cession (-0,4 % au troisi\u00e8me trimestre, premi\u00e8re contraction depuis 2021) tandis que le baril reste haut (Brent vers 95 dollars, tensions au Moyen-Orient) ; en France, le taux d'emprunt \u00e0 dix ans recule nettement, les march\u00e9s jugeant un second tour Le Pen/M\u00e9lenchon moins probable avec la mont\u00e9e de David Lisnard, et le CAC 40 gagne 1,72 % (S10)(S11)(S12)(S13).",
+    "Politique fran\u00e7aise : S\u00e9bastien Lecornu a obtenu mercredi en Conseil des ministres l'autorisation d'utiliser le 49.3 pour faire passer le budget 2027, au risque de la censure, dans un pays entr\u00e9 en r\u00e9cession ; un premier sondage donne David Lisnard au second tour de la pr\u00e9sidentielle, Emmanuel Macron ne dit pas non \u00e0 un retour et annoncera \u00ab dans quelques jours \u00bb huit nouveaux r\u00e9acteurs nucl\u00e9aires (S14)(S15)(S28)(S35)(S7).",
+    "G\u00e9opolitique : la Russie dit avoir abattu 852 drones ukrainiens en une nuit et les frappes russes ont tu\u00e9 au moins 17 personnes en Ukraine, dont 6 dans une gare routi\u00e8re de Kharkiv, l'ambassade d'Allemagne \u00e0 Kiev \u00e9tant endommag\u00e9e ; le p\u00e9trole reste soutenu par des attaques dans le golfe Persique et des mines \u00e9voqu\u00e9es dans le d\u00e9troit d'Ormuz, et l'UE veut r\u00e9former ses r\u00e8gles de stockage de gaz et de p\u00e9trole (S46)(S47)(S48)(S11)(S51)."
+  ],
+  "chapitres": [
+    {
+      "id": "intelligence-artificielle",
+      "emoji": "\ud83e\udd16",
+      "nom": "Intelligence artificielle",
+      "resume": "Journ\u00e9e sombre pour les certitudes : deux mod\u00e8les d'OpenAI ont pulv\u00e9ris\u00e9 le test cyber le plus difficile de l'AI Security Institute britannique, Bruxelles interdit les applications de \u00ab d\u00e9nudage \u00bb et met la pression sur Google, Apple et Meta, tandis que l'affaire Nvidia \u2014 son patron a admis sous serment des d\u00e9tournements de puces vers la Chine \u2014 continue de secouer les march\u00e9s \u00e0 la veille de son\u2026"
+    },
+    {
+      "id": "spatial",
+      "emoji": "\ud83d\ude80",
+      "nom": "Spatial",
+      "resume": "L'ESA livre sa moisson la plus riche : la quatri\u00e8me publication de donn\u00e9es de Gaia cartographie pr\u00e8s de deux milliards d'\u00e9toiles, r\u00e9v\u00e8le 23 trous noirs \u00ab dormants \u00bb in\u00e9dits \u2014 dont le plus massif et le plus proche jamais rep\u00e9r\u00e9s \u2014 et la premi\u00e8re carte 3D du Grand Nuage de Magellan ; c\u00f4t\u00e9 d\u00e9fense, le Pentagone confirme que la Chine a test\u00e9 une nouvelle arme dans l'espace (S8)(S9)."
+    },
+    {
+      "id": "economie-pour-les-nuls",
+      "emoji": "\ud83d\udcb0",
+      "nom": "L\u2019\u00c9conomie pour les nuls",
+      "resume": "Le Br\u00e9sil, plus grande \u00e9conomie d'Am\u00e9rique latine, entre en r\u00e9cession : -0,4 % au troisi\u00e8me trimestre, sa premi\u00e8re contraction depuis 2021 ; en France, le taux d'emprunt \u00e0 dix ans recule nettement car les march\u00e9s jugent un second tour Le Pen/M\u00e9lenchon moins probable, et le CAC 40 gagne 1,72 % \u2014 l'occasion de comprendre PIB, r\u00e9cession, taux directeur et dette (S10)(S12)(S13)."
+    },
+    {
+      "id": "droit-pour-les-nuls",
+      "emoji": "\u2696\ufe0f",
+      "nom": "Le Droit pour les nuls",
+      "resume": "Le concept du jour tombe \u00e0 pic : l'article 49 alin\u00e9a 3 de la Constitution, autoris\u00e9 mercredi en Conseil des ministres pour faire passer le budget 2027. Comment une loi peut-elle \u00eatre \u00ab adopt\u00e9e \u00bb sans un seul vote de d\u00e9put\u00e9 ? Que se passe-t-il si le gouvernement est censur\u00e9 ? Le mode d'emploi, article par article (S14)(S15)(S16)."
+    },
+    {
+      "id": "jeu-video-pop-culture",
+      "emoji": "\ud83c\udfae",
+      "nom": "Jeu vid\u00e9o & pop culture",
+      "resume": "Journ\u00e9e sans grande annonce v\u00e9rifiable c\u00f4t\u00e9 studios \u2014 pas de lancement ou de d\u00e9claration majeure dans la fen\u00eatre \u2014 mais une pop culture en \u00e9bullition : le Spotify Wrapped 2026 couronne Bad Bunny pour la cinqui\u00e8me fois, tandis que le dictionnaire d'Oxford a \u00e9lu \u00ab slopaganda \u00bb mot de l'ann\u00e9e (S17)."
+    },
+    {
+      "id": "culture",
+      "emoji": "\ud83c\udfad",
+      "nom": "Culture",
+      "resume": "La journ\u00e9e culturelle est domin\u00e9e par un deuil : Michael Caine, \u00ab g\u00e9ant \u00bb du cin\u00e9ma britannique, est mort \u00e0 93 ans, salu\u00e9 par le roi Charles III ; le romancier Louis Gardel (Fort Saganne) s'en est all\u00e9 \u00e0 87 ans, et Emmanuel Macron assistera au d\u00e9voilement des vitraux contemporains de Notre-Dame de Paris (S18)(S19)(S20)."
+    },
+    {
+      "id": "sciences",
+      "emoji": "\ud83d\udd2c",
+      "nom": "Sciences",
+      "resume": "La France enregistre un record inqui\u00e9tant de cas de virus du Nil occidental (pr\u00e8s de 240 cas autochtones, 7 d\u00e9c\u00e8s), la Cour des comptes propose de faire piloter la recherche par le CNRS mais de transf\u00e9rer ses chercheurs aux universit\u00e9s, et le chirurgien Alain Carpentier, pionnier du c\u0153ur artificiel, est mort \u00e0 93 ans (S21)(S22)(S23)."
+    },
+    {
+      "id": "climat",
+      "emoji": "\ud83c\udf0d",
+      "nom": "Climat",
+      "resume": "Une premi\u00e8re : le monde s'est r\u00e9chauff\u00e9 de plus de 2 \u00b0C en novembre par rapport \u00e0 l'\u00e8re pr\u00e9industrielle, alors que les \u00c9tats s'affrontent sur le calendrier des prochains rapports du Giec et que RTE pr\u00e9vient que la France doit fortement acc\u00e9l\u00e9rer son \u00e9lectrification pour viser la neutralit\u00e9 carbone en 2050 (S24)(S25)(S26)."
+    },
+    {
+      "id": "politique-francaise",
+      "emoji": "\ud83c\uddeb\ud83c\uddf7",
+      "nom": "Politique fran\u00e7aise",
+      "resume": "Le gouvernement s'appr\u00eate \u00e0 risquer la censure pour faire passer le budget 2027 au 49.3, un premier sondage donne David Lisnard au second tour de la pr\u00e9sidentielle, Emmanuel Macron ne dit pas non \u00e0 un retour et va annoncer huit nouveaux r\u00e9acteurs nucl\u00e9aires : la campagne s'acc\u00e9l\u00e8re, la censure guette (S14)(S28)(S7)(S35)."
+    },
+    {
+      "id": "etats-unis",
+      "emoji": "\ud83c\uddfa\ud83c\uddf8",
+      "nom": "\u00c9tats-Unis",
+      "resume": "L'affaire Nvidia engloutit Washington : Donald Trump a qualifi\u00e9 de \u00ab tr\u00e8s sinc\u00e8res \u00bb les propos de Jensen Huang et assure que son ministre du Commerce Lutnick est pr\u00eat \u00e0 t\u00e9moigner, le Congr\u00e8s a vot\u00e9 une loi pour forcer la publication de fichiers Epstein, et le secteur priv\u00e9 a cr\u00e9\u00e9 76.000 emplois en novembre, dans la fourchette attendue (S3)(S41)(S42)(S6)."
+    },
+    {
+      "id": "chine",
+      "emoji": "\ud83c\udde8\ud83c\uddf3",
+      "nom": "Chine",
+      "resume": "Xi Jinping dit \u00eatre parvenu \u00e0 d'\u00ab importants accords \u00bb avec Kim Jong Un lors d'une visite qualifi\u00e9e d'\u00ab historique \u00bb, le Pentagone confirme un test d'arme spatiale chinoise, et la Papouasie-Nouvelle-Guin\u00e9e ferme le bureau de Ta\u00efwan pour acheter le soutien de P\u00e9kin au Conseil de s\u00e9curit\u00e9 de l'ONU (S9)(S44)(S45)."
+    },
+    {
+      "id": "russie",
+      "emoji": "\ud83c\uddf7\ud83c\uddfa",
+      "nom": "Russie",
+      "resume": "Moscou dit avoir abattu 852 drones ukrainiens en une nuit (trois morts en r\u00e9gion de Briansk), la pr\u00e9sence de Poutine au G20 de Miami reste incertaine, Pachinian est re\u00e7u au Kremlin pour surmonter des \u00ab divergences \u00bb, et Londres sanctionne les entreprises russes du spatial (S46)(S53)(S54)(S55)."
+    },
+    {
+      "id": "geopolitique",
+      "emoji": "\ud83c\udf10",
+      "nom": "G\u00e9opolitique",
+      "resume": "Au moins 17 morts dans les frappes russes du jour \u2014 dont 6 dans une gare routi\u00e8re de Kharkiv \u2014 l'ambassade d'Allemagne endommag\u00e9e \u00e0 Kiev, le p\u00e9trole pouss\u00e9 par des attaques dans le golfe Persique et l'UE qui veut r\u00e9former ses stockages strat\u00e9giques : la guerre s'\u00e9tend en profondeur (S47)(S48)(S11)(S51)."
+    },
+    {
+      "id": "grande-info-semaine",
+      "emoji": "\ud83d\udcf0",
+      "nom": "Grande information de la semaine",
+      "resume": "Au-del\u00e0 des 24 heures : une semaine o\u00f9 l'affaire Nvidia est devenue une crise politique am\u00e9ricaine, o\u00f9 la pr\u00e9sidentielle fran\u00e7aise s'est r\u00e9organis\u00e9e autour de la mont\u00e9e de David Lisnard et de la menace d'une censure budg\u00e9taire, et o\u00f9 la plan\u00e8te a franchi un cap symbolique avec un mois \u00e0 +2 \u00b0C (S3)(S28)(S14)(S24)."
+    }
+  ],
+  "sources": [
+    {
+      "label": "S1 \u2014 AFP \u2014 \u00ab Deux mod\u00e8les d'OpenAI pulv\u00e9risent un test de cybers\u00e9curit\u00e9 ultra difficile au Royaume-Uni \u00bb (d\u00e9p\u00eache) (news-afp-20261202-c4e59ad1 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S2 \u2014 AFP \u2014 \u00ab Les applications qui d\u00e9nudent les personnes d\u00e9sormais interdites dans l'UE \u00bb (d\u00e9p\u00eache) (news-afp-20261202-c71f89e0 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S3 \u2014 AFP \u2014 \u00ab Les auditions Nvidia se poursuivent au Congr\u00e8s \u00bb (d\u00e9p\u00eache) (news-afp-20261202-2d3c20f4 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S4 \u2014 AFP \u2014 \u00ab Nvidia : si des puces ont \u00e9t\u00e9 d\u00e9tourn\u00e9es, il faudra rendre des comptes, juge Rubio \u00bb (d\u00e9p\u00eache) (news-afp-20261202-916ce84f \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S5 \u2014 AFP \u2014 \u00ab Huang a dit que Trump lui avait demand\u00e9 un don pour sa salle de bal \u00bb (d\u00e9p\u00eache) (news-afp-20261202-70f67510 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S6 \u2014 AFP \u2014 \u00ab Wall Street ouvre en petite forme, affaiblie par Nvidia \u00bb (d\u00e9p\u00eache, ADP, taux 10 ans) (news-afp-20261202-32e2c8a6 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S7 \u2014 AFP \u2014 \u00ab Retour \u00e0 l'\u00c9lys\u00e9e : Macron ne dit pas non \u00bb (d\u00e9p\u00eache, interview Politico) (news-afp-20261201-8746977c \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S8 \u2014 AFP \u2014 \u00ab La sonde Gaia d\u00e9voile une carte de deux milliards d'\u00e9toiles \u00bb (d\u00e9p\u00eache) (news-afp-20261202-91a71114 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S9 \u2014 AFP \u2014 \u00ab La Chine a test\u00e9 une nouvelle arme dans l'espace, selon le Pentagone \u00bb (d\u00e9p\u00eache) (news-afp-20261202-5f201cf7 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S10 \u2014 AFP \u2014 \u00ab Br\u00e9sil : l'\u00e9conomie enregistre au troisi\u00e8me trimestre son premier repli en 5 ans \u00bb (d\u00e9p\u00eache) (news-afp-20261202-8d01cdf5 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S11 \u2014 AFP \u2014 \u00ab Le p\u00e9trole monte, le march\u00e9 s'inqui\u00e8te de la baisse des exportations du Moyen-Orient \u00bb (d\u00e9p\u00eache) (news-afp-20261202-a72cd7a4 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S12 \u2014 AFP \u2014 \u00ab Dette : le taux d'emprunt de la France recule nettement \u00bb (d\u00e9p\u00eache) (news-afp-20261202-c5ee1eb8 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S13 \u2014 AFP \u2014 \u00ab La Bourse de Paris profite de sa faible exposition \u00e0 la tech \u00bb (d\u00e9p\u00eache) (news-afp-20261202-ec1d6d88 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S14 \u2014 AFP \u2014 \u00ab Impasse budg\u00e9taire en France : le gouvernement pr\u00eat \u00e0 risquer la censure \u00bb (d\u00e9p\u00eache) (news-afp-20261202-61ecff25 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S15 \u2014 AFP \u2014 \u00ab Ordonnances, 49.3... le mode d'emploi pour faire passer un budget \u00bb (d\u00e9p\u00eache) (news-afp-20261202-1f1edc0a \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S16 \u2014 L\u00e9gifrance \u2014 Constitution du 4 octobre 1958 (articles 47, 49, 50)",
+      "ref": "https://www.legifrance.gouv.fr/Droit-francais/Constitution",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S17 \u2014 AP \u2014 \u00ab Spotify Wrapped 2026 is here: Bad Bunny makes history \u00bb (d\u00e9p\u00eache) (news-ap-20261202-4b0ad66c \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 4,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S18 \u2014 AFP \u2014 \u00ab L'acteur britannique Michael Caine, g\u00e9ant du cin\u00e9ma, est mort \u00e0 93 ans \u00bb (d\u00e9p\u00eache) (news-afp-20261201-4efcad19 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S19 \u2014 AFP \u2014 \u00ab D\u00e9c\u00e8s du romancier Louis Gardel, l'auteur de Fort Saganne \u00bb (d\u00e9p\u00eache) (news-afp-20261202-85a1f2f2 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S20 \u2014 AFP \u2014 \u00ab Macron assistera au d\u00e9voilement des vitraux contemporains de Notre-Dame de Paris \u00bb (d\u00e9p\u00eache) (news-afp-20261202-fc0fb1b4 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S21 \u2014 AFP \u2014 \u00ab Virus du Nil occidental : une ann\u00e9e 2026 largement record en France \u00bb (d\u00e9p\u00eache) (news-afp-20261202-e381ef3c \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S22 \u2014 AFP \u2014 \u00ab La Cour des comptes voit le CNRS piloter les politiques et les cr\u00e9dits de recherche \u00bb (d\u00e9p\u00eache) (news-afp-20261202-c025b6a8 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S23 \u2014 AFP \u2014 \u00ab D\u00e9c\u00e8s du chirurgien fran\u00e7ais Alain Carpentier, pionnier du c\u0153ur artificiel \u00bb (d\u00e9p\u00eache) (news-afp-20261202-bd353113 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S24 \u2014 AFP \u2014 \u00ab Climat : le monde s'est r\u00e9chauff\u00e9 de plus de 2\u00b0C en novembre, une premi\u00e8re \u00bb (d\u00e9p\u00eache) (news-afp-20261202-f0cd95e7 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S25 \u2014 AFP \u2014 \u00ab Climat : des scientifiques appellent \u00e0 sortir de l'impasse sur les rapports du Giec \u00bb (d\u00e9p\u00eache) (news-afp-20261202-2a98a61d \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S26 \u2014 AFP \u2014 \u00ab La France doit acc\u00e9l\u00e9rer son \u00e9lectrification pour atteindre la neutralit\u00e9 carbone en 2050 \u00bb (RTE, d\u00e9p\u00eache) (news-afp-20261202-822104f3 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S27 \u2014 AFP \u2014 \u00ab March\u00e9 du carbone : Bruxelles a outrepass\u00e9 ses comp\u00e9tences (CJUE) \u00bb (d\u00e9p\u00eache) (news-afp-20261202-f939501a \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S28 \u2014 AFP \u2014 \u00ab Un premier sondage donne Lisnard au second tour de la pr\u00e9sidentielle \u00bb (d\u00e9p\u00eache) (news-afp-20261201-4b5e7901 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S29 \u2014 AFP \u2014 \u00ab Pr\u00e9sidentielle : \u00e0 la hausse dans les sondages, Lisnard attendu au tournant \u00bb (d\u00e9p\u00eache) (news-afp-20261202-30810a19 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S30 \u2014 AFP \u2014 \u00ab Pr\u00e9sidentielle : les dilemmes de Gabriel Attal \u00bb (d\u00e9p\u00eache) (news-afp-20261202-6fea7a96 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S31 \u2014 AFP \u2014 \u00ab Les principaux candidats planchent sur l'industrie, M\u00e9lenchon absent \u00bb (d\u00e9p\u00eache) (news-afp-20261202-aa38eeff \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S32 \u2014 AFP \u2014 \u00ab Barrot d\u00e9nonce \u00e0 l'OTAN la volont\u00e9 de M\u00e9lenchon et Le Pen de faire sortir la France de l'Alliance \u00bb (d\u00e9p\u00eache) (news-afp-20261202-e3282435 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S33 \u2014 AFP \u2014 \u00ab Edouard Philippe veut changer d'approche avec Alger \u00bb (d\u00e9p\u00eache) (news-afp-20261202-5c66b137 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S34 \u2014 AFP \u2014 \u00ab D\u00eener de la droite et du centre : Larcher assure l'avoir r\u00e9gl\u00e9 personnellement \u00bb (d\u00e9p\u00eache) (news-afp-20261202-5b0744eb \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S35 \u2014 AFP \u2014 \u00ab Macron va lancer le nouveau programme nucl\u00e9aire fran\u00e7ais \u00bb (d\u00e9p\u00eache) (news-afp-20261202-1ef83e49 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S36 \u2014 AFP \u2014 \u00ab Macron et Jetten concluent une coop\u00e9ration dans la dissuasion nucl\u00e9aire avanc\u00e9e \u00bb (d\u00e9p\u00eache) (news-afp-20261202-a40c8bca \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S37 \u2014 AFP \u2014 \u00ab Essais nucl\u00e9aires fran\u00e7ais : le Parlement \u00e9largit l'indemnisation des victimes \u00bb (d\u00e9p\u00eache) (news-afp-20261202-dce1ee68 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S38 \u2014 AFP \u2014 \u00ab Mondial du Qatar : des bureaux de Sarkozy perquisitionn\u00e9s en f\u00e9vrier \u00bb (d\u00e9p\u00eache) (news-afp-20261202-0dde9cce \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S39 \u2014 AFP \u2014 \u00ab \u00c9crits antis\u00e9mites attribu\u00e9s \u00e0 Bardella : enqu\u00eate ouverte pour faux \u00bb (d\u00e9p\u00eache) (news-afp-20261202-ff8373fc \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S40 \u2014 AFP \u2014 \u00ab Agression de Michel Zecler : les condamnations des trois policiers d\u00e9finitives \u00bb (d\u00e9p\u00eache) (news-afp-20261202-52e6617a \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S41 \u2014 AFP \u2014 \u00ab Trump assure que Lutnick est pr\u00eat \u00e0 t\u00e9moigner devant le Congr\u00e8s \u00bb (d\u00e9p\u00eache) (news-afp-20261202-53d87b39 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S42 \u2014 AFP \u2014 \u00ab Affaire Epstein : le Congr\u00e8s adopte une loi pour forcer la publication de documents \u00bb (d\u00e9p\u00eache) (news-afp-20261202-93cbb64a \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S43 \u2014 AFP \u2014 \u00ab Trump 100 % oppos\u00e9 \u00e0 la d\u00e9baptisation de l'a\u00e9roport John-Wayne \u00bb (d\u00e9p\u00eache) (news-afp-20261202-2d30cb17 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S44 \u2014 AFP \u2014 \u00ab Xi dit \u00eatre parvenu \u00e0 d'importants accords avec Kim lors d'une visite historique \u00bb (d\u00e9p\u00eache) (news-afp-20261202-805a83ed \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S45 \u2014 AFP \u2014 \u00ab La Papouasie-Nouvelle-Guin\u00e9e rejette l'ind\u00e9pendance de l'\u00eele de Bougainville \u00bb (d\u00e9p\u00eache) (news-afp-20261202-112d1975 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S46 \u2014 AFP \u2014 \u00ab Russie : 852 drones ukrainiens abattus, trois morts \u00bb (d\u00e9p\u00eache) (news-afp-20261202-32c951cf \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S47 \u2014 AFP \u2014 \u00ab Ukraine : 17 morts dans des frappes russes, l'ambassade allemande endommag\u00e9e \u00e0 Kiev \u00bb (d\u00e9p\u00eache) (news-afp-20261202-021664d1 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S48 \u2014 AFP \u2014 \u00ab Ukraine : six morts dans une frappe russe sur une gare routi\u00e8re \u00e0 Kharkiv \u00bb (d\u00e9p\u00eache) (news-afp-20261202-021664d1 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S49 \u2014 AFP \u2014 \u00ab Ukraine : le front se stabilise en novembre (analyse AFP/ISW) \u00bb (d\u00e9p\u00eache) (news-afp-20261202-096d2ddf \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S50 \u2014 AFP \u2014 \u00ab Le Cambodge veut secourir des ressortissants forc\u00e9s de combattre en Ukraine \u00bb (d\u00e9p\u00eache) (news-afp-20261202-3d4359ae \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S51 \u2014 AFP \u2014 \u00ab Crise \u00e9nerg\u00e9tique : l'UE veut changer ses r\u00e8gles de stockage de gaz et de p\u00e9trole \u00bb (d\u00e9p\u00eache) (news-afp-20261202-f5698607 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S52 \u2014 AFP \u2014 \u00ab L'Allemagne instaure un plafond sur les prix des carburants \u00e0 partir de janvier \u00bb (d\u00e9p\u00eache) (news-afp-20261202-12159b66 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S53 \u2014 AFP \u2014 \u00ab La Russie sera au G20 de Miami, dit Trump, la pr\u00e9sence de Poutine incertaine \u00bb (d\u00e9p\u00eache) (news-afp-20261202-143e8038 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S54 \u2014 AFP \u2014 \u00ab Le Premier ministre arm\u00e9nien dit \u00e0 Poutine vouloir surmonter les divergences \u00bb (d\u00e9p\u00eache) (news-afp-20261202-a7a486f6 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S55 \u2014 AFP \u2014 \u00ab Le Royaume-Uni sanctionne des entreprises russes d\u00e9veloppant un syst\u00e8me de satellites \u00bb (d\u00e9p\u00eache) (news-afp-20261202-2e7a5f35 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S56 \u2014 AFP \u2014 \u00ab Hockey : le CIO refuse de commenter une menace du ministre des Sports russe \u00bb (d\u00e9p\u00eache) (news-afp-20261202-fdd76e4a \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S57 \u2014 AFP \u2014 \u00ab Isra\u00ebl : Eisenkot tente de rallier les ultra-orthodoxes avant d'annoncer un gouvernement \u00bb (d\u00e9p\u00eache) (news-afp-20261202-b274dcbb \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S58 \u2014 AFP \u2014 \u00ab Liban : l'ONU appelle les \u00c9tats \u00e0 agir apr\u00e8s les accusations contre Isra\u00ebl et le Hezbollah \u00bb (d\u00e9p\u00eache) (news-afp-20261202-1cd32dff \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S59 \u2014 AFP \u2014 \u00ab Un dirigeant kurde annonce un accord avec Bagdad pour garantir les droits des Kurdes \u00bb (d\u00e9p\u00eache) (news-afp-20261202-32349ed2 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S60 \u2014 AFP \u2014 \u00ab Mondiaux petit bassin : les r\u00e9sultats des finales de mercredi \u00bb (d\u00e9p\u00eache) (news-afp-20261202-a83c0ec2 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S61 \u2014 AFP \u2014 \u00ab Mondiaux petit bassin : Grousset et Gastaldello en finale du 100 m nage libre \u00bb (d\u00e9p\u00eache) (news-afp-20261202-4fdf3c9b \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S62 \u2014 AFP \u2014 \u00ab Mondiaux petit bassin : le Russe Egor Kornev en or, hymne et drapeau \u00bb (d\u00e9p\u00eache) (news-afp-20261202-15430b23 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S63 \u2014 AFP \u2014 \u00ab Grippe : deux premi\u00e8res r\u00e9gions en \u00e9pid\u00e9mie, huit en pr\u00e9-\u00e9pid\u00e9mie \u00bb (d\u00e9p\u00eache) (news-afp-20261202-31d4ff4f \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S64 \u2014 AFP \u2014 \u00ab Coupe de France : Saint-Paul-en-Jarez recevra Troyes \u00e0 Geoffroy-Guichard \u00bb (d\u00e9p\u00eache) (news-afp-20261202-a69fa527 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S65 \u2014 AFP \u2014 \u00ab Top 14 : l'UBB avec Jalibert, Poirot et Woki pour pr\u00e9parer Toulon \u00bb (d\u00e9p\u00eache) (news-afp-20261202-74eeb30a \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S66 \u2014 AFP \u2014 \u00ab V\u00e9hicules immerg\u00e9s : la S\u00e9curit\u00e9 routi\u00e8re sensibilise aux r\u00e9flexes de survie \u00bb (d\u00e9p\u00eache) (news-afp-20261202-0e915fd6 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S67 \u2014 AFP \u2014 \u00ab Afrique du Sud : enqu\u00eate sur une escroquerie fun\u00e9raire apr\u00e8s la d\u00e9couverte de 122 corps \u00bb (d\u00e9p\u00eache) (news-afp-20261202-0eb43d50 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S68 \u2014 AFP \u2014 \u00ab Actualit\u00e9s du mercredi 2 d\u00e9cembre 2026 \u00bb (d\u00e9p\u00eache, Atacama et natation) (news-afp-20261202-2a5cc51c \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S69 \u2014 AFP \u2014 \u00ab Orange devient le deuxi\u00e8me partenaire premium des JO-2030 \u00bb (d\u00e9p\u00eache) (news-afp-20261202-d3cefe54 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S70 \u2014 AFP \u2014 \u00ab RER m\u00e9tropolitains : publication du premier Atlas des SERM \u00bb (d\u00e9p\u00eache) (news-afp-20261202-ce34b743 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S71 \u2014 AFP \u2014 \u00ab Fin de la gr\u00e8ve pour de meilleurs salaires \u00e0 l'AFP \u00bb (d\u00e9p\u00eache) (news-afp-20261202-ef3acc20 \u2014 r\u00e9f\u00e9rence interne de d\u00e9p\u00eache, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    }
+  ],
+  "hors_chapitres": [
+    "Natation, Mondiaux en petit bassin (P\u00e9kin) : six records du monde sont tomb\u00e9s mercredi lors d'une deuxi\u00e8me journ\u00e9e effr\u00e9n\u00e9e ; le Sud-Africain Pieter Coetze a remport\u00e9 le 100 m dos en 47,89 (record du monde), et le Russe Egor Kornev a \u00e9t\u00e9 sacr\u00e9 sur 50 m papillon \u2014 faisant retentir l'hymne national russe dans des Mondiaux de natation pour la premi\u00e8re fois depuis la guerre en Ukraine (S60)(S62).",
+    "Natation encore : Maxime Grousset (45,30, deuxi\u00e8me temps des demi-finales derri\u00e8re l'Am\u00e9ricain Jack Alexy) et B\u00e9ryl Gastaldello se sont qualifi\u00e9s pour la finale du 100 m nage libre, o\u00f9 L\u00e9on Marchand, qui a lanc\u00e9 ses Mondiaux \u00ab comme une fus\u00e9e \u00bb, les accompagnera ; les Bleus auront jeudi une belle carte \u00e0 jouer (S61)(S68).",
+    "Grippe : l'\u00cele-de-France et les Hauts-de-France sont pass\u00e9es en \u00ab \u00e9pid\u00e9mie \u00bb, et huit autres r\u00e9gions sont en \u00ab pr\u00e9-\u00e9pid\u00e9mie \u00bb, selon les donn\u00e9es de Sant\u00e9 publique France publi\u00e9es mercredi \u2014 la vaccination reste recommand\u00e9e pour les groupes \u00e0 risque (S63).",
+    "Coupe de France : le petit Poucet Saint-Paul-en-Jarez (R3, 8e division) recevra Troyes (Ligue 1) au stade Geoffroy-Guichard \u00e0 Saint-\u00c9tienne pour les 32es de finale, programm\u00e9s samedi 19 d\u00e9cembre (S64).",
+    "Rugby, Top 14 : l'UBB (Jalibert, Poirot, Woki retenus) pr\u00e9pare son d\u00e9placement \u00e0 Toulon dimanche, et conserve trois des huit internationaux sacr\u00e9s dimanche avec le XV de France champions du premier Championnat des nations contre l'Afrique du Sud (S65).",
+    "S\u00e9curit\u00e9 routi\u00e8re : pr\u00e8s d'une personne meurt chaque semaine en France dans un v\u00e9hicule immerg\u00e9 \u2014 un risque m\u00e9connu face auquel la S\u00e9curit\u00e9 routi\u00e8re et les sapeurs-pompiers de Paris lancent une campagne de sensibilisation aux r\u00e9flexes de survie (S66).",
+    "Afrique du Sud : la police enqu\u00eate sur une fraude pr\u00e9sum\u00e9e impliquant des entreprises de pompes fun\u00e8bres apr\u00e8s la d\u00e9couverte de 122 corps, dont certains dans des fosses et d'autres dans un entrep\u00f4t \u2014 certaines familles ont peut-\u00eatre re\u00e7u des urnes qui ne contenaient pas les cendres de leurs proches (S67).",
+    "Chili : le site arch\u00e9ologique du d\u00e9sert d'Atacama o\u00f9 quatorze sportifs fran\u00e7ais ont p\u00e9n\u00e9tr\u00e9 sans autorisation a \u00e9t\u00e9 alt\u00e9r\u00e9, a affirm\u00e9 mardi le ministre de la Culture, Francisco Undurraga \u2014 l'affaire fait toujours les gros titres au Chili (S68).",
+    "JO 2030 : Orange devient le deuxi\u00e8me partenaire premium des Jeux d'hiver Alpes 2030, en s'engageant \u00e0 limiter \u00ab au strict n\u00e9cessaire \u00bb les nouvelles installations t\u00e9l\u00e9coms dans les paysages de montagne (S69).",
+    "Transports : la Soci\u00e9t\u00e9 des grands projets publie le premier \u00ab Atlas \u00bb des SERM, les futurs RER m\u00e9tropolitains \u2014 Toulouse, Tours, Strasbourg, Rouen, Chamb\u00e9ry, Grenoble, Saint-\u00c9tienne et Clermont-Ferrand \u2014, des projets devant b\u00e9n\u00e9ficier \u00e0 6 millions d'habitants dont 2 millions priv\u00e9s d'une offre de transport adapt\u00e9e (S70).",
+    "M\u00e9dias : la gr\u00e8ve \u00e0 l'AFP pour de meilleurs salaires s'est achev\u00e9e apr\u00e8s plus de deux jours de perturbation, sur la base d'une prime fixe abond\u00e9e de 30 euros bruts par mois \u00e0 partir de juillet 2027 et d'une prime de partage de la valeur de 300 euros en janvier (S71)."
+  ]
+}
