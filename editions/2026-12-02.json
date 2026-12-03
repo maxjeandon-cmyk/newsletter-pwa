@@ -1,0 +1,415 @@
+{
+  "date": "2026-12-02",
+  "genere_le": "2026-12-03T01:45:00.000Z",
+  "html": "editions/2026-12-02.html",
+  "resume_executif": [
+    "IA : l'Europe lance EFAI, une initiative public-priv\u00e9 historique pour l'IA souveraine (plus d'un milliard d'euros mobilis\u00e9s en premi\u00e8re phase, 800 millions d'engagements priv\u00e9s dont Schwarz Digits et AMD, 100 millions d'heures GPU publiques par an), Emmanuel Macron annonce huit nouveaux r\u00e9acteurs nucl\u00e9aires \u00ab et des gros, comme l'EPR \u00bb pour alimenter la course \u00e0 l'IA, le d\u00e9lai de gr\u00e2ce de l'article 50 de l'AI Act expire pour les syst\u00e8mes g\u00e9n\u00e9ratifs d\u00e9j\u00e0 sur le march\u00e9, et Nvidia s'associe \u00e0 SpaceX pour un supercalculateur orbital (S1)(S2)(S3)(S4)(S5)(S9).",
+    "Spatial : l'ESA publie Gaia DR4, la quatri\u00e8me moisson de la mission \u2014 cinq ans et demi d'observations, la totalit\u00e9 des donn\u00e9es de la mission nominale, avec la premi\u00e8re cartographie 3D du Grand Nuage de Magellan, de nouvelles donn\u00e9es spectroscopiques et des lentilles gravitationnelles ; la Chine place en orbite le complexe d'exp\u00e9rimentation DEAR-6/DEAR-11 avec une Kuaizhou-11 tir\u00e9e depuis Jiuquan, et un Falcon 9 devait lancer la mission am\u00e9ricaine confidentielle NROL-132 (S11)(S12)(S13)(S14).",
+    "\u00c9conomie : Warren Buffett, figure embl\u00e9matique des march\u00e9s financiers et septi\u00e8me fortune mondiale, est mort \u00e0 96 ans \u00e0 Omaha, \u00ab s'\u00e9tant \u00e9teint paisiblement \u00bb selon Berkshire Hathaway ; en France, le d\u00e9ficit du budget de l'\u00c9tat atteint 134,2 milliards d'euros \u00e0 fin octobre (contre 136,2 milliards fin octobre 2025), tandis que le taux d'emprunt \u00e0 dix ans recule \u00e0 4,59 %, son plus bas depuis d\u00e9but septembre (S1)(S6)(S8).",
+    "Politique fran\u00e7aise : S\u00e9bastien Lecornu a demand\u00e9 au Conseil des ministres l'autorisation de recourir au 49.3 pour faire passer les budgets de l'\u00c9tat et de la S\u00e9curit\u00e9 sociale \u00ab avant No\u00ebl \u00bb, avec une cible de d\u00e9ficit \u00e0 5 % en 2027 et une \u00ab stabilit\u00e9 fiscale \u00bb, sans totalement exclure les ordonnances ; un premier sondage donne David Lisnard au second tour de la pr\u00e9sidentielle et Emmanuel Macron ne ferme pas la porte \u00e0 un retour (S1)(S7)(S30)(S31).",
+    "G\u00e9opolitique : les frappes russes ont tu\u00e9 au moins 24 personnes en Ukraine et endommag\u00e9 l'ambassade d'Allemagne \u00e0 Kiev, la Russie dit avoir abattu 852 drones ukrainiens en une nuit et Marco Rubio met l'Otan en garde contre la propagation du conflit ; Xi Jinping d\u00e9clare \u00eatre parvenu \u00e0 d'\u00ab importants accords \u00bb avec Kim Jong-un en visite d'\u00c9tat \u00e0 P\u00e9kin, et le monde apprend qu'il a connu son premier mois civil \u00e0 plus de 2 \u00b0C au-dessus de l'\u00e8re pr\u00e9industrielle (S15)(S16)(S17)(S18)(S34)."
+  ],
+  "chapitres": [
+    {
+      "id": "intelligence-artificielle",
+      "emoji": "\ud83e\udd16",
+      "nom": "Intelligence artificielle",
+      "resume": "Journ\u00e9e europ\u00e9ennes par excellence : l'Europe lance EFAI, un laboratoire public-priv\u00e9 d'IA souveraine dot\u00e9 de plus d'un milliard d'euros en premi\u00e8re phase \u2014 sept pays fondateurs, 800 millions d'engagements priv\u00e9s dont Schwarz Digits et AMD, 100 millions d'heures GPU publiques par an pendant cinq ans \u2014, Emmanuel Macron annonce huit nouveaux r\u00e9acteurs nucl\u00e9aires pour l'\u00e9lectricit\u00e9 de l'IA, huit g\u00e9ants industriels s'engagent \u00e0 coop\u00e9rer, le d\u00e9lai de gr\u00e2ce de l'article 50 de l'AI Act expire et Nvidia s'associe \u00e0 SpaceX pour un supercalculateur orbital (S2)(S3)(S5)(S9)(S1)."
+    },
+    {
+      "id": "spatial",
+      "emoji": "\ud83d\ude80",
+      "nom": "Spatial",
+      "resume": "L'ESA publie Gaia DR4, la quatri\u00e8me livraison de donn\u00e9es de la mission : cinq ans et demi d'observations, soit la totalit\u00e9 des donn\u00e9es de la mission nominale, avec les nouveaux produits de spectroscopie, la premi\u00e8re cartographie 3D du Grand Nuage de Magellan, des lentilles gravitationnelles et de nouvelles mesures de masses ; la Chine place en orbite le complexe d'exp\u00e9rimentation spatiale DEAR-6/DEAR-11 via une Kuaizhou-11 tir\u00e9e de Jiuquan, et un Falcon 9 devait lancer la mission confidentielle am\u00e9ricaine NROL-132 (S13)(S11)(S12)(S14)."
+    },
+    {
+      "id": "economie-pour-les-nuls",
+      "emoji": "\ud83d\udcb0",
+      "nom": "L'\u00c9conomie pour les nuls",
+      "resume": "Le monde de la finance perd sa plus grande figure : Warren Buffett est mort \u00e0 96 ans \u00e0 Omaha, \u00ab s'\u00e9tant \u00e9teint paisiblement \u00bb selon Berkshire Hathaway, laissant six d\u00e9cennies de lettres et de le\u00e7ons d'investissement ; en France, le d\u00e9ficit du budget de l'\u00c9tat atteint 134,2 milliards d'euros \u00e0 fin octobre (contre 136,2 milliards un an plus t\u00f4t) et le taux d'emprunt \u00e0 dix ans recule \u00e0 4,59 %, son plus bas depuis d\u00e9but septembre \u2014 l'occasion de comprendre d\u00e9ficit, dette, obligations et taux d'int\u00e9r\u00eat (S1)(S6)(S8)."
+    },
+    {
+      "id": "droit-pour-les-nuls",
+      "emoji": "\u2696\ufe0f",
+      "nom": "Le Droit pour les nuls",
+      "resume": "Le concept du jour est offert par l'actualit\u00e9 : l'article 49 alin\u00e9a 3 de la Constitution, dont le gouvernement a demand\u00e9 mercredi au Conseil des ministres l'autorisation de se servir pour faire passer les budgets 2027 de l'\u00c9tat et de la S\u00e9curit\u00e9 sociale. Comment une loi peut-elle \u00eatre \u00ab adopt\u00e9e \u00bb sans un seul vote de d\u00e9put\u00e9s ? Qui peut renverser le gouvernement, dans quels d\u00e9lais, et avec quelles cons\u00e9quences ? Le mode d'emploi, article par article (S1)(S7)(S30)(S38)(S39)."
+    },
+    {
+      "id": "jeu-video-pop-culture",
+      "emoji": "\ud83c\udfae",
+      "nom": "Jeu vid\u00e9o & pop culture",
+      "resume": "Mercredi calme c\u00f4t\u00e9 grands studios \u2014 pas d'annonce majeure v\u00e9rifiable dans la fen\u00eatre \u2014 mais une actualit\u00e9 de sorties : le jeu d'aventure Hela: of Mice & Magic arrive sur PC, Switch 2 et Xbox Series, l'INDIE Live Expo 2026 mettait la sc\u00e8ne ind\u00e9pendante \u00e0 l'honneur et Emery Hearts sortait sur PC ; d\u00e9cembre s'annonce charg\u00e9 avec Path of Exile 2, Professor Layton and The New World of Steam et un calendrier bien rempli sur Switch 2, PS5, Xbox et PC (S28)(S29)."
+    },
+    {
+      "id": "culture",
+      "emoji": "\ud83c\udfad",
+      "nom": "Culture",
+      "resume": "La journ\u00e9e culturelle est domin\u00e9e par un deuil : Michael Caine, \u00ab g\u00e9ant \u00bb et \u00ab titan \u00bb du cin\u00e9ma britannique, est mort mardi soir \u00e0 Londres \u00e0 93 ans, suscitant une pluie d'hommages ; au cin\u00e9ma, la semaine s'ouvre mercredi avec 26 films en France, dont Ast\u00e9rix : Le Royaume de Nubie, Violent Night 2, Behemoth et la com\u00e9die 27 ans et demi (S1)(S23)."
+    },
+    {
+      "id": "sciences",
+      "emoji": "\ud83d\udd2c",
+      "nom": "Sciences",
+      "resume": "La France referme une saison 2026 \u00ab largement record \u00bb pour le virus du Nil occidental : 237 cas autochtones fin novembre (pr\u00e8s de quatre fois le record 2025 et ses 62 cas), 201 patients symptomatiques, 89 formes neurologiques s\u00e9v\u00e8res et six d\u00e9c\u00e8s, 16 d\u00e9partements touch\u00e9s pour la premi\u00e8re fois ; en Europe, plus de 2 050 cas dans vingt pays, et les donn\u00e9es in\u00e9dites de Gaia DR4 ouvrent un nouveau chapitre pour l'astrophysique (S35)(S13)."
+    },
+    {
+      "id": "climat",
+      "emoji": "\ud83c\udf0d",
+      "nom": "Climat",
+      "resume": "Une premi\u00e8re depuis le d\u00e9but des relev\u00e9s : novembre 2026 s'est affich\u00e9 \u00e0 +2,05 \u00b0C au-dessus de l'\u00e8re pr\u00e9industrielle (1850-1900), premier mois civil au-del\u00e0 de la limite haute de l'accord de Paris, avec douze journ\u00e9es record d'affil\u00e9e en seconde quinzaine \u2014 tandis que les nations butent sur l'impasse du calendrier des rapports du Giec, deux semaines apr\u00e8s une COP31 close sans accord final sur les \u00e9nergies fossiles (S34)(S33)(S32)."
+    },
+    {
+      "id": "politique-francaise",
+      "emoji": "\ud83c\uddeb\ud83c\uddf7",
+      "nom": "Politique fran\u00e7aise",
+      "resume": "S\u00e9bastien Lecornu a demand\u00e9 mercredi au Conseil des ministres l'autorisation de recourir \u00e9ventuellement au 49.3 pour faire passer les budgets 2027 de l'\u00c9tat et de la S\u00e9curit\u00e9 sociale \u00ab avant No\u00ebl \u00bb, avec une cible de d\u00e9ficit \u00e0 5 % en 2027 et une \u00ab stabilit\u00e9 fiscale \u00bb, sans exclure totalement les ordonnances ; un premier sondage donne David Lisnard au second tour de la pr\u00e9sidentielle, et Emmanuel Macron ne ferme pas la porte \u00e0 un retour (S1)(S7)(S30)(S31)."
+    },
+    {
+      "id": "etats-unis",
+      "emoji": "\ud83c\uddfa\ud83c\uddf8",
+      "nom": "\u00c9tats-Unis",
+      "resume": "Le pays perd Warren Buffett, mort \u00e0 96 ans \u2014 \u00ab le monde de la finance en deuil \u00bb \u2014 tandis que l'affaire Nvidia continue de secouer Washington : apr\u00e8s une audition-marathon \u00e0 huis clos, des \u00e9lus ont accus\u00e9 Jensen Huang d'\u00ab aveuglement \u00bb et de \u00ab na\u00efvet\u00e9 \u00bb face au Parti communiste chinois, le patron de Nvidia niant avoir r\u00e9v\u00e9l\u00e9 des informations sensibles ; la temp\u00eate a sem\u00e9 le chaos en Californie, la Cour supr\u00eame a les interdictions de fusils d'assaut AR-15 dans son viseur, et une cour d'appel a autoris\u00e9 l'ex\u00e9cution de Nidal Hasan (S1)(S22)."
+    },
+    {
+      "id": "chine",
+      "emoji": "\ud83c\udde8\ud83c\uddf3",
+      "nom": "Chine",
+      "resume": "Kim Jong-un en visite d'\u00c9tat \u00e0 P\u00e9kin \u2014 la premi\u00e8re de ce rang \u2014, Xi Jinping dit \u00eatre parvenu \u00e0 d'\u00ab importants accords \u00bb avec le leader nord-cor\u00e9en, lui assurant le \u00ab soutien ind\u00e9fectible \u00bb de la Chine ; la fus\u00e9e Kuaizhou-11 place en orbite un complexe d'exp\u00e9rimentation spatiale, les g\u00e9ants du num\u00e9rique chinois r\u00e9orientent leurs budgets de puces IA vers les fournisseurs nationaux, et deux nouveaux pandas arriveront en France en janvier 2027 (S18)(S11)(S4)."
+    },
+    {
+      "id": "russie",
+      "emoji": "\ud83c\uddf7\ud83c\uddfa",
+      "nom": "Russie",
+      "resume": "Journ\u00e9e sanglante en Ukraine : les frappes russes ont tu\u00e9 au moins 24 personnes et bless\u00e9 plus de 90, dont six morts dans une frappe sur une gare routi\u00e8re de Kharkiv \u00ab quand de nombreuses personnes attendaient le d\u00e9part de leur bus \u00bb, et l'ambassade d'Allemagne \u00e0 Kiev a \u00e9t\u00e9 endommag\u00e9e ; Tcherniguiv a \u00e9t\u00e9 \u00ab compl\u00e8tement priv\u00e9e \u00bb d'\u00e9lectricit\u00e9 par \u22126 \u00b0C, Moscou affirme avoir abattu 852 drones ukrainiens en une nuit, et Marco Rubio met l'Otan en garde contre la propagation du conflit (S15)(S16)(S17)."
+    },
+    {
+      "id": "geopolitique",
+      "emoji": "\ud83e\udded",
+      "nom": "G\u00e9opolitique mondiale",
+      "resume": "Outre l'Ukraine, la journ\u00e9e voit la Chine et la Cor\u00e9e du Nord c\u00e9l\u00e9brer une amiti\u00e9 d'\u00c9tat \u2014 Xi Jinping annon\u00e7ant des \u00ab accords importants \u00bb avec Kim Jong-un, re\u00e7u avec le faste d'une visite d'\u00c9tat \u2014, Isra\u00ebl se rapprocher d'un changement de majorit\u00e9 : Gadi Eisenkot affirme \u00eatre en passe de former un gouvernement apr\u00e8s des accords de coalition ; l'Otan r\u00e9unissait ses chefs de la diplomatie \u00e0 Bruxelles sur le risque de propagation du conflit ukrainien, et au Venezuela la pr\u00e9sidente par int\u00e9rim a annonc\u00e9 des gr\u00e2ces de prisonniers politiques pour d\u00e9cembre (S18)(S1)(S17)."
+    },
+    {
+      "id": "grande-info-semaine",
+      "emoji": "\ud83d\udcc5",
+      "nom": "Grande information de la semaine",
+      "resume": "Au-del\u00e0 des 24 heures : une France en impasse budg\u00e9taire au bord du 49.3 avec un d\u00e9ficit vis\u00e9 \u00e0 5 % du PIB en 2027, une plan\u00e8te qui franchit pour la premi\u00e8re fois les +2 \u00b0C sur un mois civil deux semaines apr\u00e8s une COP31 close sans accord, l'Europe qui se dote d'EFAI apr\u00e8s une semaine de technologies souveraines franco-allemandes, Nicolas Sarkozy condamn\u00e9 \u00e0 cinq ans de prison ferme dans l'affaire libyenne, et les disparitions de Warren Buffett et Michael Caine (S36)(S37)(S2)(S32)(S34)."
+    }
+  ],
+  "hors_chapitres": [
+    "Mobilisation sociale : les salari\u00e9s et \u00e9tudiants fran\u00e7ais maintiennent la pression malgr\u00e9 une mobilisation en recul, \u00e0 l'appel de la CGT, de la FSU et de Solidaires \u2014 la journ\u00e9e du 2 d\u00e9cembre, deuxi\u00e8me journ\u00e9e nationale interprofessionnelle en trois jours, visait de meilleurs salaires et l'abandon des coupes budg\u00e9taires, avec des perturbations locales confirm\u00e9es par les communes (S19).",
+    "Ports : la gr\u00e8ve du remorquage maritime s'est install\u00e9e \u00e0 partir du mercredi 2 d\u00e9cembre sur les ports fran\u00e7ais, dont Marseille-Fos \u2014 les remorqueurs \u00e9tant en gr\u00e8ve reconductivable, les man\u0153uvres d'entr\u00e9e et de sortie des navires sont perturb\u00e9es (S45).",
+    "D\u00e9fense : la Marine nationale a inaugur\u00e9 \u00e0 Brest sa premi\u00e8re flottille de drones navals, au sein du programme SLAM-F de guerre des mines ; le chef d'\u00e9tat-major de la Marine a appel\u00e9 \u00e0 un \u00ab choc de dronisation \u00bb, la flottille Atlantique \u00e9tant la premi\u00e8re unit\u00e9 du genre (S20)(S21).",
+    "Bio\u00e9thique : au terme de la s\u00e9ance de mercredi, dans la nuit du 2 au 3 d\u00e9cembre, l'Assembl\u00e9e nationale a adopt\u00e9 une proposition de loi autorisant, dans certains cas, des tests d'anomalies chromosomiques sur les embryons avant leur implantation dans le cadre d'une PMA \u2014 pour \u00e9viter certaines fausses couches (S42).",
+    "M\u00e9decine : hommages au professeur Alain Carpentier, chirurgien cardiaque \u00e0 l'origine du c\u0153ur artificiel de la soci\u00e9t\u00e9 Carmat, d\u00e9c\u00e9d\u00e9 mardi \u00e0 93 ans \u2014 l'AFP retra\u00e7ait mercredi les grandes dates du pionnier de la chirurgie valvulaire (S24).",
+    "Chili : le site arch\u00e9ologique du d\u00e9sert d'Atacama o\u00f9 quatorze sportifs fran\u00e7ais ont p\u00e9n\u00e9tr\u00e9 sans autorisation a \u00e9t\u00e9 alt\u00e9r\u00e9, a affirm\u00e9 le ministre de la Culture Francisco Undurraga \u2014 l'affaire fait toujours les gros titres au Chili (S1).",
+    "Insolite s\u00e9rieux : la police suisse a lanc\u00e9 un appel \u00e0 t\u00e9moins apr\u00e8s la d\u00e9couverte sur un glacier du corps d'un homme mort depuis plusieurs d\u00e9cennies (S1).",
+    "Football africain : la C\u00e9r\u00e9monie des CAF Awards 2026, organis\u00e9e ce 2 d\u00e9cembre, a d\u00e9voil\u00e9 son palmar\u00e8s complet \u2014 les r\u00e9compenses annuelles du football africain (S27).",
+    "Faits divers animaliers : le touriste ontarien qui avait captur\u00e9 un flamant rose aux \u00c9tats-Unis a \u00e9vit\u00e9 la prison, ont indiqu\u00e9 mercredi les m\u00e9dias nord-am\u00e9ricains (S22).",
+    "Sport : la 3e \u00e9dition des Trail Running Awards se tenait mercredi \u00e0 Annecy, c\u00e9r\u00e9monie annuelle des acteurs fran\u00e7ais du trail (S41).",
+    "Communication politique : l'ours en peluche \u00ab Grogneur \u00bb, qui cumule les centaines de milliers de vues depuis la mi-novembre en affirmant \u00ab recadrer \u00bb des responsables politiques et en utilisant l'IA pour d\u00e9tourner de v\u00e9ritables interviews, interroge sur des bots favorables \u00e0 David Lisnard \u2014 une enqu\u00eate de France 24 publi\u00e9e en fin de journ\u00e9e (S50)."
+  ],
+  "questions_ouvertes": [
+    "Le gouvernement engagera-t-il r\u00e9ellement sa responsabilit\u00e9 sur les budgets, et une motion de censure r\u00e9unira-t-elle les 289 voix n\u00e9cessaires \u00e0 sa chute ?",
+    "Apr\u00e8s le record de novembre (+2,05 \u00b0C), d'autres mois civils franchiront-ils les 2 \u00b0C, et le Giec d\u00e9bloquera-t-il cette semaine son calendrier de rapports ?",
+    "L'\u00e9dition dat\u00e9e du 03/12, g\u00e9n\u00e9r\u00e9e apr\u00e8s minuit par la t\u00e2che de 23h59, couvre la m\u00eame fen\u00eatre que la pr\u00e9sente \u00e9dition : Maxime souhaitera-t-il la re-dater (comme lors de l'incident du 04/10) pour rendre au d\u00e9p\u00f4t une chronologie propre ?",
+    "L'hypoth\u00e8se d'un second tour Le Pen/Lisnard, esquiss\u00e9e par le premier sondage \u00e0 la placer, r\u00e9sistera-t-elle \u00e0 la consolidation de la primaire de la droite et du centre ?",
+    "Les \u00ab accords importants \u00bb Xi-Kim seront-ils pr\u00e9cis\u00e9s avant le sommet Trump-Xi du G20, dans deux semaines ?",
+    "Que r\u00e9v\u00e9lera l'exploitation scientifique de Gaia DR4 sur les trous noirs dormants et la structure 3D du Grand Nuage de Magellan, dans les semaines qui viennent ?"
+  ],
+  "sources": [
+    {
+      "label": "S1 \u2014 AFP \u2014 d\u00e9p\u00eache quotidienne \u00ab Actualit\u00e9s du mercredi 2 d\u00e9cembre 2026 \u00bb (r\u00e9f. interne news-afp-20261202-2a5cc51c, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S2 \u2014 \u00c9lys\u00e9e \u2014 \u00ab L'Europe lance EFAI : une initiative public-priv\u00e9 historique \u00bb",
+      "ref": "https://www.elysee.fr/emmanuel-macron/2026/12/02/leurope-lance-efai-une-initiative-public-prive-historique-pour-faire-progresser-la-recherche-europeenne-en-ia-souveraine",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S3 \u2014 France 24 \u2014 \u00ab Huit g\u00e9ants industriels europ\u00e9ens s'engagent sur des projets pour gagner la course \u00e0 l'IA \u00bb",
+      "ref": "https://www.france24.com/fr/info-en-continu/20261202-huit-g%C3%A9ants-industriels-europ%C3%A9ens-s-engagent-sur-des-projets-pour-gagner-la-course-%C3%A0-l-ia",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S4 \u2014 ActuIA \u2014 \u00ab Veille IA du 2 d\u00e9cembre 2026 : 54 br\u00e8ves \u00bb",
+      "ref": "https://www.actuia.com/veille/2026-12-02/",
+      "fiabilite": 4,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S5 \u2014 The Neuron \u2014 \u00ab Everything That Happened in AI Today (Wednesday, December 2, 2026) \u00bb",
+      "ref": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-2-2026/",
+      "fiabilite": 3,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S6 \u2014 Reuters (via Boursorama) \u2014 \u00ab Le d\u00e9ficit budg\u00e9taire s'\u00e9l\u00e8ve \u00e0 134,2 milliards \u00e0 fin octobre \u00bb",
+      "ref": "https://www.boursorama.com/actualite-economique/actualites/france-le-deficit-budgetaire-s-eleve-a-134-2-milliards-a-fin-octobre-e71f3de8b474049de018c1c589a96399",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S7 \u2014 AFP (via Boursorama) \u2014 \u00ab Face \u00e0 l'impasse budg\u00e9taire, Lecornu n'\u00e9carte plus un 49.3 et le risque d'une censure \u00bb",
+      "ref": "https://www.boursorama.com/impots/actualites/face-a-l-impasse-budgetaire-lecornu-n-ecarte-plus-un-49-3-et-le-risque-d-une-censure-f2ece02247375a587faad79686dba39c",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S8 \u2014 AFP \u2014 \u00ab Dette : le taux d'emprunt de la France recule nettement \u00bb (r\u00e9f. interne news-afp-20261202-c5ee1eb8, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S9 \u2014 Regulation AI \u2014 \u00ab AI Act, 2 d\u00e9cembre 2026 : ce qui change pour votre m\u00e9tier \u00bb",
+      "ref": "https://www.regulation-ai.eu/fr/blog/ai-act-2-decembre-2026-obligations-par-metier/",
+      "fiabilite": 4,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S10 \u2014 economie.gouv.fr \u2014 \u00ab Les Rencontres IA de Bercy : discours de Roland Lescure \u00bb",
+      "ref": "https://www.economie.gouv.fr/actualites/direct-video-les-rencontres-ia-de-bercy-discours-de-roland-lescure",
+      "fiabilite": 4,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S11 \u2014 Xinhua \u2014 \u00ab La fus\u00e9e chinoise Kuaizhou-11 met en orbite un complexe d'exp\u00e9rimentation spatiale \u00bb",
+      "ref": "https://french.news.cn/20261202/437b557f49f7442982eeda0854913014/c.html",
+      "fiabilite": 4,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S12 \u2014 Earth Departures \u2014 \u00ab DEAR-6 & DEAR-11 launched 2 Dec 2026 \u00bb",
+      "ref": "https://earthdepartures.com/launch/kuaizhou-11-dear-6-dear-11",
+      "fiabilite": 3,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S13 \u2014 Gaia / Observatoire de Paris \u2014 \u00ab 2 d\u00e9cembre 2026 : Journ\u00e9e sp\u00e9ciale Gaia DR4 \u00bb",
+      "ref": "https://gaia.obspm.fr/la-mission/les-resultats/article/2-decembre-2026-journee-speciale-gaia-dr4",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S14 \u2014 Space Launch Hub \u2014 \u00ab Falcon 9 Block 5 | NROL-132 \u00bb",
+      "ref": "https://spacelaunchhub.com/launches/falcon-9-block-5-nrol-132-2026-12-02",
+      "fiabilite": 3,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S15 \u2014 France 24 \u2014 \u00ab Ukraine : 24 personnes tu\u00e9es dans des frappes russes, l'ambassade d'Allemagne endommag\u00e9e \u00bb",
+      "ref": "https://www.france24.com/fr/europe/20261202-ukraine-17-personnes-tu%C3%A9es-dans-des-frappes-russes-l-ambassade-d-allemagne-endommag%C3%A9e",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S16 \u2014 AFP \u2014 \u00ab Ukraine : 24 morts dans des frappes russes, l'ambassade allemande endommag\u00e9e \u00e0 Kiev \u00bb (r\u00e9f. interne news-afp-20261202-021664d1, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S17 \u2014 Ukrinform (\u00e9d. fran\u00e7aise) \u2014 \u00ab les frappes russes du 2 d\u00e9cembre ont fait 24 morts et plus de 90 bless\u00e9s \u00bb",
+      "ref": "https://www.ukrinform.fr/rubric-ato/4191085-en-ukraine-les-frappes-russes-du-2-decembre-ont-fait-24-morts-et-plus-de-90-blesses.html",
+      "fiabilite": 4,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S18 \u2014 Journal de Montr\u00e9al (AFP) \u2014 \u00ab Xi dit \u00eatre parvenu \u00e0 d'importants accords avec Kim lors d'une visite historique \u00bb",
+      "ref": "https://www.journaldemontreal.com/2026/12/02/xi-dit-etre-parvenu-a-dimportants-accords-avec-kim-lors-dune-visite-historique",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S19 \u2014 Euronews \u2014 \u00ab Les salari\u00e9s et \u00e9tudiants fran\u00e7ais maintiennent la pression malgr\u00e9 une mobilisation en recul \u00bb",
+      "ref": "https://fr.euronews.com/2026/12/02/les-salaries-et-etudiants-francais-maintiennent-la-pression-malgre-une-mobilisation-en-rec",
+      "fiabilite": 4,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S20 \u2014 AFP \u2014 \u00ab La Marine nationale fran\u00e7aise pour un choc de dronisation \u00bb (r\u00e9f. interne news-afp-20261202-2be093fb, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S21 \u2014 CNEWS \u2014 \u00ab Guerre des mines : la Marine nationale inaugure sa premi\u00e8re flottille de drones navals ce mercredi \u00bb",
+      "ref": "https://www.cnews.fr/france/2026-12-02/guerre-des-mines-la-marine-nationale-inaugure-sa-premiere-flottille-de-drones",
+      "fiabilite": 4,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S22 \u2014 Journal de Montr\u00e9al \u2014 \u00ab Archives \u00c9tats-Unis, 2 d\u00e9cembre 2026 \u00bb",
+      "ref": "https://www.journaldemontreal.com/monde/etats-unis/archives/2026/12/02",
+      "fiabilite": 4,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S23 \u2014 Cinefil \u2014 \u00ab Sorties cin\u00e9ma de la semaine du 2 d\u00e9cembre 2026 : 26 films \u00bb",
+      "ref": "https://www.cinefil.com/sorties-cinema-de-la-semaine/jour-02-12-2026",
+      "fiabilite": 4,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S24 \u2014 AFP \u2014 \u00ab Alain Carpentier en quelques dates \u00bb (r\u00e9f. interne news-afp-20261202-cc6cee8a, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S25 \u2014 CNRS \u2014 \u00ab M\u00e9dailles de la m\u00e9diation scientifique : le CNRS et France Universit\u00e9s annoncent les laur\u00e9ats 2026 \u00bb",
+      "ref": "https://www.cnrs.fr/fr/presse/medailles-de-la-mediation-scientifique-le-cnrs-et-france-universites-annoncent-les-laureats",
+      "fiabilite": 4,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S26 \u2014 Sorbonne Universit\u00e9 \u2014 \u00ab Sorbonne Universit\u00e9 accueille la c\u00e9r\u00e9monie de remise des M\u00e9dailles de la m\u00e9diation scientifique 2026 \u00bb",
+      "ref": "https://www.sorbonne-universite.fr/actualites/sorbonne-universite-accueille-la-ceremonie-de-remise-des-medailles-de-la-mediation",
+      "fiabilite": 4,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S27 \u2014 France 24 \u2014 \u00ab CAF Awards 2026 : d\u00e9couvrez le palmar\u00e8s complet de cette nouvelle \u00e9dition \u00bb",
+      "ref": "https://www.france24.com/fr/sports/20261202-caf-awards-2026-palmares-complet",
+      "fiabilite": 4,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S28 \u2014 Releases.com \u2014 \u00ab Upcoming Games December 2, 2026 - Release Calendar \u00bb",
+      "ref": "https://www.releases.com/calendar/games/2026-dec-2",
+      "fiabilite": 3,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S29 \u2014 UM Gamer \u2014 \u00ab D\u00e9cembre 2026 : les principales sorties de jeux vid\u00e9o \u00bb",
+      "ref": "https://umgamer.com/fr-fr/articles/decembre-2026-les-principales-sorties-de-jeux-video",
+      "fiabilite": 3,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S30 \u2014 info.gouv.fr \u2014 \u00ab Compte rendu du Conseil des ministres du 02 d\u00e9cembre 2026 \u00bb",
+      "ref": "https://www.info.gouv.fr/conseil-des-ministres/compte-rendu-du-conseil-des-ministres-du-02-12-2026",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S31 \u2014 La Petite Boussole \u2014 \u00ab Sondage Ifop-Fiducial pour LCI, Le Figaro et Sud Radio \u2014 pr\u00e9sidentielle 2027 (notice n\u00b0 10405, terrain 27-30 novembre) \u00bb",
+      "ref": "https://www.lapetiteboussole.com/sondages/ifop-lci-figaro-2026-12-01",
+      "fiabilite": 4,
+      "maj": "01/12/2026"
+    },
+    {
+      "label": "S32 \u2014 ONU Info \u2014 \u00ab La COP31 s'ach\u00e8ve sans accord final, les \u00e9nergies fossiles au c\u0153ur des divergences entre \u00c9tats \u00bb",
+      "ref": "https://news.un.org/fr/story/2026/11/1159887",
+      "fiabilite": 4,
+      "maj": "20/11/2026"
+    },
+    {
+      "label": "S33 \u2014 AFP \u2014 \u00ab Climat : des scientifiques appellent \u00e0 sortir de l'impasse sur les rapports du Giec \u00bb (r\u00e9f. interne news-afp-20261202-2a98a61d, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S34 \u2014 AFP \u2014 \u00ab Climat : le monde s'est r\u00e9chauff\u00e9 de plus de 2\u00b0C en novembre par rapport \u00e0 l'\u00e8re pr\u00e9industrielle, une premi\u00e8re \u00bb (r\u00e9f. interne news-afp-20261202-0ffd9469, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S35 \u2014 AFP \u2014 \u00ab Virus du Nil occidental : une ann\u00e9e 2026 largement record en France \u00bb (r\u00e9f. interne news-afp-20261202-e381ef3c, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S36 \u2014 DiY/H24 (diyeah24.fr) \u2014 \u00e9dition du lundi 30 novembre 2026 (faits de semaine repris comme contexte)",
+      "ref": "https://diyeah24.fr/editions/2026-11-30.html",
+      "fiabilite": 4,
+      "maj": "30/11/2026"
+    },
+    {
+      "label": "S37 \u2014 DiY/H24 (diyeah24.fr) \u2014 \u00e9dition du mardi 1er d\u00e9cembre 2026 (faits de semaine repris comme contexte)",
+      "ref": "https://diyeah24.fr/editions/2026-12-01.html",
+      "fiabilite": 4,
+      "maj": "01/12/2026"
+    },
+    {
+      "label": "S38 \u2014 L\u00e9gifrance \u2014 Constitution du 4 octobre 1958 (articles 49 et 50, texte consolid\u00e9)",
+      "ref": "https://www.legifrance.gouv.fr/",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S39 \u2014 Conseil constitutionnel \u2014 notices et d\u00e9cisions relatives \u00e0 l'article 49.3",
+      "ref": "https://www.conseil-constitutionnel.fr/",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S40 \u2014 \u00c9lys\u00e9e \u2014 \u00ab Sommet des Tech Creators \u00bb (copr\u00e9sidence Macron-Jetten, 2 d\u00e9cembre 2026)",
+      "ref": "https://www.elysee.fr/emmanuel-macron/2026/12/02/sommet-des-tech-creators",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S41 \u2014 Trails de France \u2014 \u00ab Trail Running Awards 2026 : le programme de la c\u00e9r\u00e9monie du 2 d\u00e9cembre \u00e0 Annecy \u00bb",
+      "ref": "https://www.trails-de-france.fr/trail-running-awards-2026-annecy-programme-ceremonie-2-decembre/",
+      "fiabilite": 3,
+      "maj": "01/12/2026"
+    },
+    {
+      "label": "S42 \u2014 AFP \u2014 \u00ab PMA : pour \u00e9viter des fausses couches, l'Assembl\u00e9e autorise des tests sur les embryons \u00bb (d\u00e9p\u00eache du 03/12 \u00e0 00h42, s\u00e9ance du mercredi 2 d\u00e9cembre \u2014 r\u00e9f. interne, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "03/12/2026"
+    },
+    {
+      "label": "S44 \u2014 SpaceNexus \u2014 \u00ab Rocket Launches in December 2026: Every Launch Worldwide \u00bb",
+      "ref": "https://spacenexus.us/launches/worldwide/2026-12",
+      "fiabilite": 3,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S45 \u2014 Maritima \u2014 \u00ab Port de Marseille-Fos : gr\u00e8ve nationale du remorquage d\u00e8s le 2 d\u00e9cembre \u00bb",
+      "ref": "https://maritima.fr/actualite/social/fos-sur-mer/16996/port-de-marseille-fos-louverture-a-tout-et-nimporte-quoi-greve-nationale-du-remorquage-des-le-2-decembre",
+      "fiabilite": 3,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S46 \u2014 AFP \u2014 \u00ab Le gouverneur de la Banque de France plaide pour la cr\u00e9ation d'un Tr\u00e9sor europ\u00e9en \u00bb (d\u00e9p\u00eache du 02/12, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S47 \u2014 AFP \u2014 \u00ab La population am\u00e9ricaine vers un recul exceptionnel en 2026, projette un rapport \u00bb (d\u00e9p\u00eache du 01/12 \u2014 r\u00e9f. interne news-afp-20261201-71c12ada, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "01/12/2026"
+    },
+    {
+      "label": "S48 \u2014 AFP \u2014 \u00ab Deux nouveaux pandas chinois arriveront en France en janvier 2027 \u00bb (r\u00e9f. interne news-afp-20261201-5ad6cfbd, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "01/12/2026"
+    },
+    {
+      "label": "S49 \u2014 AFP \u2014 \u00ab Venezuela : la pr\u00e9sidente annonce qu'elle va gracier des prisonniers politiques en d\u00e9cembre \u00bb (r\u00e9f. interne news-afp-20261201-688d0173, sans URL publique)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "01/12/2026"
+    },
+    {
+      "label": "S50 \u2014 France 24 \u2014 \u00ab Bots et ours lib\u00e9ral Grogneur : David Lisnard manipule-t-il les r\u00e9seaux sociaux ? \u00bb (d\u00e9p\u00eache du 02/12 \u00e0 23h15, sans URL publique r\u00e9cup\u00e9r\u00e9e)",
+      "ref": "",
+      "fiabilite": 4,
+      "maj": "02/12/2026"
+    }
+  ]
+}
