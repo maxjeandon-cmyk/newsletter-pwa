@@ -1081,16 +1081,6 @@
       "ligne": "communiqués officiels de la NASA"
     },
     {
-      "id": "les-inrocks-culture",
-      "nom": "Les Inrockuptibles",
-      "emoji": "🎭",
-      "categorie": "Culture & idées 🎭",
-      "flux": [
-        "https://www.lesinrocks.com/feed/"
-      ],
-      "ligne": "musique, cinéma et idées par Les Inrocks"
-    },
-    {
       "id": "france-24-culture",
       "nom": "France 24 — Culture",
       "emoji": "🎨",

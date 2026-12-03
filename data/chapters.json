@@ -109,7 +109,7 @@
     "fenetreHeures": 48,
     "flux": [
       "https://www.lemonde.fr/culture/rss_full.xml",
-      "https://www.lesinrocks.com/feed/",
+      "https://www.france24.com/fr/culture/rss",
       "https://radiofrance.fr/franceinfo/rss"
     ],
     "motsCles": [
