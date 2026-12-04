@@ -99,7 +99,7 @@
       "periode": "Chronique transverse — la répression et ses visages",
       "titre": "La répression et ses visages",
       "paragraphes": 24,
-      "octets": 23864
+      "octets": 23991
     },
     {
       "id": "c13",
@@ -395,7 +395,7 @@
       "periode": "4 décembre 2026 — suivi de la journée",
       "titre": "Le fil continue — 4 décembre 2026",
       "paragraphes": 1,
-      "octets": 1121
+      "octets": 1173
     }
   ],
   "releveSigs": [
@@ -742,7 +742,7 @@
           "periode": "4 décembre 2026 — suivi de la journée",
           "titre": "Le fil continue — 4 décembre 2026",
           "paragraphes": 1,
-          "octets": 1121
+          "octets": 1173
         },
         {
           "id": "c10",
@@ -766,7 +766,7 @@
           "periode": "Chronique transverse — la répression et ses visages",
           "titre": "La répression et ses visages",
           "paragraphes": 24,
-          "octets": 23864
+          "octets": 23991
         },
         {
           "id": "c13",

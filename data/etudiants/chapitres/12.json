@@ -183,11 +183,10 @@
     },
     {
       "id": "c12p24",
-      "texte": "Côté répression, la liste des visages s'allonge : Blocus lycéen : Quand l’académie de Normandie se fait auxiliaire de justice (1 media : Blast — non corrobore) — détail : Quatre jours après la manifestation du samedi 17 octobre contre la vie chère, à Caen, le rectorat de Normandie a écrit à tous les proviseur… (Volet automatique du 4 décembre 2026 à 18:55, chapitre « La répression et ses visages » — faits repris de la presse, des fils Reddit et des serveurs Discord, non reformulés.)",
+      "texte": "Et au soir du 4 décembre, la galerie franchit un nouveau seuil : « Quand l’académie de Normandie se fait auxiliaire de justice », titre Blast — quatre jours après la manifestation du samedi 17 octobre contre la vie chère, à Caen, le rectorat de Normandie a écrit à tous les proviseurs et principaux du département du Calvados. Une seule voix pour ce fait, que la chronique enregistre telle quelle — mais le visage change de nature : après la police, après la justice, après le conseil de discipline, c’est la hiérarchie de l’Éducation nationale elle-même qui se fait auxiliaire. L’école ne prolonge plus la peine : elle la précède.",
       "sources": [
         "Blast"
-      ],
-      "auto": true
+      ]
     }
   ]
 }

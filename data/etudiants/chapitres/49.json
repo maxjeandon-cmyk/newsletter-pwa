@@ -5,12 +5,11 @@
   "paragraphes": [
     {
       "id": "c49p1",
-      "texte": "Plusieurs jours ont passé depuis le relevé précédent ; la chronique reprend son fil. Au soir du 4 décembre 2026, le mouvement poursuit sa route. Sur le terrain, la mobilisation tient : Blocus lycéen : Quand l’académie de Normandie se fait auxiliaire de justice (1 media : Blast — non corrobore) ; «On n’a pas d’autre moyen d’action que le blocus»: à Paris, la mobilisation lycéenne s’enlise (1 media : Mediapart — non corrobore) — detail : Quatre jours après la manifestation du samedi 17 octobre contre la vie chère, à Caen, le rectorat de Normandie a écrit à tous les proviseurs et principaux du département du Calvad…. Le prochain relevé reprendra le fil. (Relevé automatique du 4 décembre 2026 à 18:55 — faits repris de la presse, des fils Reddit et des serveurs Discord, non reformulés.)",
+      "texte": "Plusieurs jours ont passé depuis le dernier relevé, et la chronique reprend son fil. Au soir du 4 décembre, le mouvement poursuit sa route sur deux terrains. En Normandie, Blast raconte une école qui prête la main à la justice : « Quand l’académie de Normandie se fait auxiliaire de justice », titre le média — quatre jours après la manifestation du samedi 17 octobre contre la vie chère, à Caen, le rectorat de Normandie a écrit à tous les proviseurs et principaux du département du Calvados. À Paris, Mediapart retrouve la même ténacité qui s’essouffle sans céder : « On n’a pas d’autre moyen d’action que le blocus », dit le titre d’une mobilisation lycéenne qui « s’enlise ». Une seule voix pour chacun de ces deux faits, que la chronique enregistre telle quelle — mais le fil tient : les grilles aussi. Le prochain relevé dira ce que la nuit en aura gardé.",
       "sources": [
         "Blast",
         "Mediapart"
-      ],
-      "auto": true
+      ]
     }
   ]
 }
