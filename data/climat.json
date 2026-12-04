@@ -1,19 +1,17 @@
 {
-  "maj": "2026-11-07",
+  "maj": "2026-12-04",
   "source": "Copernicus Climate Change Service (C3S · ECMWF)",
-  "titre": "Octobre 2026, le mois d’octobre le plus chaud jamais enregistré",
-  "periode": "Bulletin du mois d’octobre 2026 (données publiées le 06/11/2026)",
-  "resume": "Octobre 2026 a été le mois d’octobre le plus chaud jamais enregistré à l’échelle mondiale, à +1,75 °C au-dessus de la moyenne pré-industrielle (1850-1900) — le troisième mois consécutif au-dessus de 1,5 °C. La température moyenne des océans extra-polaires a atteint un record pour un mois d’octobre (20,95 °C) sous un épisode El Niño exceptionnellement fort ; C3S estime à plus de 99 % la probabilité que l’année 2026 dépasse elle aussi 1,5 °C.",
+  "titre": "Novembre 2026 : premier mois jamais enregistré au-dessus de +2 °C",
+  "periode": "Bulletin du mois de novembre 2026 (données préliminaires ERA5 publiées le 02/12/2026)",
+  "resume": "Novembre 2026 est devenu le premier mois calendaire au-dessus de +2 °C par rapport à l’époque pré-industrielle (1850-1900) : +2,05 °C, la plus forte anomalie mensuelle de tout le jeu de données ERA5 (le précédent record était décembre 2023 à +1,78 °C). Ce bond historique, plus tôt que ne le projetaient la plupart des modèles climatiques, combine le réchauffement d’origine humaine et un épisode El Niño le plus puissant jamais mesuré ; l’année 2026 reste en trajectoire pour dépasser 1,5 °C sur l’ensemble du calendrier.",
   "points": [
-    "Température moyenne de l’air à la surface du globe : 15,35 °C, soit +0,90 °C au-dessus de la moyenne 1991-2020 — mois d’octobre le plus chaud du jeu de données ERA5, devant le précédent record d’octobre 2023 (+0,85 °C).",
-    "+1,75 °C au-dessus de l’ère pré-industrielle (1850-1900) : troisième mois consécutif au-dessus de 1,5 °C ; avant août 2026, le dernier mois au-dessus de ce seuil était novembre 2025.",
-    "Année 2026 : avec dix mois écoulés, deuxième année la plus chaude jamais enregistrée (+0,64 °C au-dessus de la moyenne 1991-2020) ; le modèle statistique de C3S prédit qu’elle dépassera 1,5 °C avec plus de 99 % de probabilité (intervalle prédit : 1,56–1,61 °C), devenant la deuxième année civile après 2024, et sera très probablement (≈ 80 %) la deuxième plus chaude jamais enregistrée.",
-    "Température des océans extra-polaires (60°S–60°N) : 20,95 °C en moyenne, record pour un mois d’octobre — quatrième mois consécutif à établir un record pour le mois considéré.",
-    "El Niño : la température de surface de la mer dans la région Niño 3.4 atteint un record absolu de 29,94 °C ; anomalies supérieures à 3 °C sur une grande partie du Pacifique équatorial central, jusqu’à 6–7 °C au large de la côte péruvienne et des Galápagos — un épisode bien plus fort que celui d’octobre 2023.",
-    "Terres émergées du globe : 10,82 °C, troisième valeur la plus haute pour un mois d’octobre, à égalité avec octobre 2025 et derrière celles d’octobre 2023 et 2024.",
-    "Europe : 11,08 °C sur les terres européennes (+1,49 °C), deuxième mois d’octobre le plus chaud, 0,43 °C derrière celui de 2022.",
-    "Antarctique de l’Ouest : anomalies positives les plus fortes du globe, supérieures à 7 °C au-dessus de la moyenne (jusqu’à 11 °C par endroits), associées à un schéma atmosphérique typique d’El Niño ; anomalies froides marquées sur le sud de l’Amérique du Sud, le Groenland et l’Afrique du Nord."
+    "Température moyenne de l’air à la surface du globe : 14,53 °C, soit environ +1,17 °C au-dessus de la moyenne 1991-2020 — le novembre le plus chaud du jeu de données ERA5.",
+    "+2,05 °C au-dessus de l’ère pré-industrielle (1850-1900) : premier mois au-dessus du seuil de 2 °C depuis le début des relevés en 1940, devant le précédent record de décembre 2023 (+1,78 °C) et octobre 2026 (+1,75 °C).",
+    "Série journalière (Climate Pulse) : 15 jours de novembre au-dessus de 2 °C — seulement 5 jours dépassaient ce seuil avant novembre 2026 (hiver 2023-2024) ; les 12 jours du 19 au 30 novembre forment la plus longue chaîne d’anomalies quotidiennes records, avec un maximum de +2,30 °C le 28 novembre.",
+    "El Niño le plus puissant depuis le début des mesures modernes en 1950 selon l’OMM : anomalies de température de surface de la mer supérieures à 3 °C sur le Pacifique équatorial central, prévues à +3,7 °C en décembre et +3,8 °C en janvier ; Samantha Burgess (C3S) estime que cet épisode pourrait ajouter environ le double du réchauffement habituel d’un El Niño (~0,4 °C au lieu de 0,2 °C).",
+    "Arctique : températures d’automne aberrantes, 12 à 16 °C au-dessus de la normale, selon les scientifiques de Copernicus.",
+    "Année 2026 : après onze mois, environ +1,57 °C au-dessus de l’ère pré-industrielle, deuxième année la plus chaude à ce stade derrière 2024 (+1,60 °C au total) ; les scientifiques estiment que 2027 pourrait battre le record annuel, l’effet d’El Niño sur la température mondiale se faisant sentir avec un décalage."
   ],
-  "lien": "https://climate.copernicus.eu/surface-air-temperature-october-2026",
+  "lien": "https://climate.copernicus.eu/surface-air-temperature-november-2026",
   "lien_rapport": "https://climate.copernicus.eu/climate-bulletins"
 }
