@@ -1,0 +1,520 @@
+{
+ "date": "2026-12-04",
+ "genere_le": "2026-12-04T23:45:39Z",
+ "html": "editions/2026-12-04.html",
+ "resume_executif": [
+  "IA : l'Europe veut \u00ab gagner la course \u00bb \u2014 huit g\u00e9ants industriels (Airbus, ASML, BMW, Ericsson, Mistral AI, Nokia, SAP, Siemens) se sont engag\u00e9s \u00e0 l'\u00c9lys\u00e9e sur des projets d'IA europ\u00e9ens pouvant g\u00e9n\u00e9rer jusqu'\u00e0 150 milliards d'euros de PIB par an \u00e0 l'horizon 2030-2035 ; aux \u00c9tats-Unis, le patron de Nvidia Jensen Huang a reconnu devant le S\u00e9nat que des ordinateurs \u00e9quip\u00e9s de ses puces passent en contrebande vers la Chine (S1)(S2)(S3).",
+  "Spatial : le t\u00e9lescope Roman de la NASA, auquel l'ESA a contribu\u00e9, ach\u00e8ve sa mise en service et publiera ses premi\u00e8res images lundi 7 d\u00e9cembre ; l'astronaute grec Adrianos Golemis s'entra\u00eene pour la premi\u00e8re mission spatiale hell\u00e8ne (PAM-6, \u00e9t\u00e9 2027, avec Thomas Pesquet) ; la moisson scientifique continue avec BepiColombo au-dessus de Mercure (S7)(S8)(S10).",
+  "\u00c9conomie : la BCE s'achemine vers une hausse de taux le 17 d\u00e9cembre (d\u00e9p\u00f4t de 2,50 % \u00e0 2,75 % attendus, \u00ab prudent \u00bb selon son chef \u00e9conomiste Philip Lane), l'inflation de la zone euro ayant ralenti \u00e0 3,7 % sur un an ; en France, la croissance plie sans rompre (0,5 % attendu en 2026) et l'\u00c9tat lance PrevAction, 50 millions d'euros pour la recherche en pr\u00e9vention (S25)(S26)(S27)(S28)(S29).",
+  "Politique fran\u00e7aise : hommage national aux Invalides aux victimes de l'attentat raciste de Trappes et La Verri\u00e8re \u2014 \u00ab Aimer la France oblige \u00e0 regarder en face le racisme qui tue en France \u00bb (S\u00e9bastien Lecornu) ; l'Assembl\u00e9e a unanimement appel\u00e9 le gouvernement \u00e0 reconna\u00eetre l'origine professionnelle du cancer du sein ; \u00e0 127 jours du premier tour, la moyenne des sondages donne Le Pen \u00e0 32 %, M\u00e9lenchon \u00e0 18 %, Lisnard \u00e0 12 % (S16)(S17)(S18)(S21)(S23).",
+  "G\u00e9opolitique : la Russie a frapp\u00e9 de nouveau Kiev jeudi (centre commercial, au moins quatre morts, apr\u00e8s 24 morts la veille), tandis que 40 pays se r\u00e9unissent \u00e0 Paris contre la \u00ab flotte fant\u00f4me \u00bb russe ; le Mercosur traverse une crise ouverte entre Lula et Milei (S34)(S37)(S39)(S44)."
+ ],
+ "chapitres": [
+  {
+   "id": "intelligence-artificielle",
+   "emoji": "\ud83e\udd16",
+   "nom": "Intelligence artificielle",
+   "resume": "Deux mouvements de fond en sens inverse : l'Europe choisit la coalition industrielle pour \u00ab gagner la course \u00bb \u00e0 l'IA, tandis que Washington d\u00e9couvre \u00e0 quel point la technologie la plus strat\u00e9gique du moment lui \u00e9chappe par les fuites."
+  },
+  {
+   "id": "spatial",
+   "emoji": "\ud83d\ude80",
+   "nom": "Spatial",
+   "resume": "Une semaine d'astronomie et d'humains : un t\u00e9lescope va montrer ses premi\u00e8res images, un astronaute grec pr\u00e9pare une premi\u00e8re nationale, et les sondes d\u00e9j\u00e0 en route continuent de nourrir la science."
+  },
+  {
+   "id": "economie-pour-les-nuls",
+   "emoji": "\ud83d\udcb0",
+   "nom": "L\u2019\u00c9conomie pour les nuls",
+   "resume": "La BCE \u00e0 douze jours de sa derni\u00e8re r\u00e9union de l'ann\u00e9e, une France qui fr\u00f4le la r\u00e9cession mais investit dans la pr\u00e9vention : deux occasions de comprendre, pas \u00e0 pas, ce que sont une banque centrale, un taux directeur, l'inflation \u2014 et pourquoi ils gouvernent votre quotidien."
+  },
+  {
+   "id": "droit-pour-les-nuls",
+   "emoji": "\u2696\ufe0f",
+   "nom": "Le Droit pour les nuls",
+   "resume": "Le concept du jour tombe \u00e0 pic : jeudi, l'Assembl\u00e9e nationale a appel\u00e9 \u00e0 l'unanimit\u00e9 le gouvernement \u00e0 faciliter la reconnaissance du cancer du sein comme maladie professionnelle. Mais au fait, qu'est-ce qu'une maladie professionnelle, comment la fait-on reconna\u00eetre, et pourquoi le syst\u00e8me des \u00ab tableaux \u00bb change tout ? Mode d'emploi, textes \u00e0 l'appui (S21)(S66)(S67)."
+  },
+  {
+   "id": "jeu-video-pop-culture",
+   "emoji": "\ud83c\udfae",
+   "nom": "Jeu vid\u00e9o & pop culture",
+   "resume": "GTA 6 continue de broyer les records \u2014 et de nourrir les d\u00e9bats \u2014 pendant que l'industrie r\u00e9tr\u00e9cit physiquement et que les industriels soignent leur calendrier de No\u00ebl (S49)(S50)(S51)."
+  },
+  {
+   "id": "culture",
+   "emoji": "\ud83c\udfad",
+   "nom": "Culture",
+   "resume": "Un mois de d\u00e9cembre apoth\u00e9ose au cin\u00e9ma fran\u00e7ais, une rentr\u00e9e litt\u00e9raire qui s'installe dans les librairies, et la sc\u00e8ne parisienne qui garde l'agenda plein \u2014 le tout majoritairement francophone (S52)(S53)(S55)."
+  },
+  {
+   "id": "sciences",
+   "emoji": "\ud83d\udd2c",
+   "nom": "Sciences",
+   "resume": "Pr\u00e9vention en sant\u00e9, cannabis et testicules, rougeole et d\u00e9sinformation : la science quotidienne croise cette semaine la sant\u00e9 publique, et la France y occupe une place inattendue (S25)(S61)(S62)."
+  },
+  {
+   "id": "climat",
+   "emoji": "\ud83c\udf0d",
+   "nom": "Climat",
+   "resume": "Le Giec a failli ne pas avoir de budget : sauv\u00e9 in extremis dans la nuit de jeudi \u00e0 vendredi, il repart avec 10 millions d'euros \u2014 mais toujours pas de calendrier pour ses prochains rapports. Le contraste entre l'urgence scientifique et la lenteur politique n'a jamais \u00e9t\u00e9 aussi net (S12)(S13)(S14)."
+  },
+  {
+   "id": "politique-francaise",
+   "emoji": "\ud83c\uddeb\ud83c\uddf7",
+   "nom": "Politique fran\u00e7aise",
+   "resume": "Une journ\u00e9e d'\u00c9tat en deuil, un h\u00e9micycle unanimement humain, et une pr\u00e9sidentielle qui se resserre \u00e0 127 jours du premier tour : la politique fran\u00e7aise vit une de ces journ\u00e9es o\u00f9 le symbole et le calendrier se croisent (S16)(S17)(S20)(S23)."
+  },
+  {
+   "id": "etats-unis",
+   "emoji": "\ud83c\uddfa\ud83c\uddf8",
+   "nom": "\u00c9tats-Unis",
+   "resume": "Washington vit au rythme de l'affaire Nvidia : l'audition publique de jeudi a montr\u00e9 un Congr\u00e8s uni contre le patron du champion national des puces, une sc\u00e8ne politique rare en cette p\u00e9riode de divisions (S2)(S3)(S4)."
+  },
+  {
+   "id": "chine",
+   "emoji": "\ud83c\udde8\ud83c\uddf3",
+   "nom": "Chine",
+   "resume": "Un test d'arme en orbite confirm\u00e9 par Washington, une \u00e9conomie toujours \u00e0 deux vitesses, et l'Europe qui cite explicitement P\u00e9kin comme raison d'acc\u00e9l\u00e9rer : la Chine structure le jeu g\u00e9opolitique de la semaine (S30)(S32)(S33)."
+  },
+  {
+   "id": "russie",
+   "emoji": "\ud83c\uddf7\ud83c\uddfa",
+   "nom": "Russie",
+   "resume": "L'Occident se serre autour de Paris pour frapper le portefeuille p\u00e9trolier de Moscou, pendant que la conf\u00e9rence des donn\u00e9es confirme l'\u00e9rosion de la machine de guerre russe (S34)(S35)(S36)."
+  },
+  {
+   "id": "geopolitique",
+   "emoji": "\ud83c\udf10",
+   "nom": "G\u00e9opolitique",
+   "resume": "Ukraine frapp\u00e9e trois jours de suite, un prix Nobel de la paix en crise institutionnelle, un bloc sud-am\u00e9ricain au bord de l'\u00e9clatement : la carte du monde bouge de partout cette semaine (S37)(S42)(S44)."
+  },
+  {
+   "id": "grande-info-semaine",
+   "emoji": "\ud83d\udcf0",
+   "nom": "Grande information de la semaine",
+   "resume": "Au-del\u00e0 des 24 heures, cinq jours qui ont dessin\u00e9 la semaine : un budget jou\u00e9 au 49.3, une Europe qui passe \u00e0 l'offensive industrielle, un climat qui passe un cap symbolique, et une capitale des sanctions \u00e0 Paris (S16)(S20)(S34)."
+  }
+ ],
+ "sources": [
+  {
+   "label": "S1 \u2014 AFP \u2014 \u00ab Huit g\u00e9ants industriels europ\u00e9ens s'engagent sur des projets \"pour gagner la course \u00e0 l'IA\" \u00bb (d\u00e9p\u00eache)",
+   "ref": "news-afp-20261202-e4e11090",
+   "fiabilite": "5/5",
+   "maj": "02/12/2026"
+  },
+  {
+   "label": "S2 \u2014 Al Jazeera \u2014 \u00ab Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways \u00bb (aljazeera.com)",
+   "ref": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways",
+   "fiabilite": "4/5",
+   "maj": "03/12/2026"
+  },
+  {
+   "label": "S3 \u2014 AFP \u2014 \u00ab Jensen Huang reconna\u00eet que des puces Nvidia font l'objet d'une contrebande vers l'\u00e9tranger \u00bb (d\u00e9p\u00eache)",
+   "ref": "news-afp-20261203-6312b4e8",
+   "fiabilite": "5/5",
+   "maj": "03/12/2026"
+  },
+  {
+   "label": "S4 \u2014 AP \u2014 \u00ab Jensen Huang concedes that computers with Nvidia's chips have been improperly diverted \u00bb (d\u00e9p\u00eache)",
+   "ref": "news-ap-20261203-7752fd7a",
+   "fiabilite": "5/5",
+   "maj": "03/12/2026"
+  },
+  {
+   "label": "S5 \u2014 D\u00e9cision IA \u2014 \u00ab OpenAI, Anthropic, Google, Mistral : qui fait quoi dans la course \u00e0 l'IA en 2026 \u00bb (decisionia.com)",
+   "ref": "https://decisionia.com/openai-anthropic-google-mistral-course-ia-2026/",
+   "fiabilite": "3/5",
+   "maj": "10/04/2026"
+  },
+  {
+   "label": "S6 \u2014 IA Actualit\u00e9 \u2014 \u00ab Mod\u00e8les d'IA : sorties, benchmarks et comparatifs \u00bb (ia-actualite.fr)",
+   "ref": "https://ia-actualite.fr/rubrique/modeles/",
+   "fiabilite": "3/5",
+   "maj": "02/11/2026"
+  },
+  {
+   "label": "S7 \u2014 NASA/ScienceNow \u2014 \u00ab APOD : 4 d\u00e9cembre 2026 \u2013 Le nord de Mercure vu par BepiColombo \u00bb (sciencenow.fr)",
+   "ref": "https://sciencenow.fr/espace-live",
+   "fiabilite": "4/5",
+   "maj": "04/12/2026"
+  },
+  {
+   "label": "S8 \u2014 ESA \u2014 \u00ab Roman lifts off on a mission to survey the infrared sky \u00bb (esa.int)",
+   "ref": "https://www.esa.int/fr/media/roman-lifts-off-on-a-mission-to-survey-the-infrared-sky",
+   "fiabilite": "5/5",
+   "maj": "31/08/2026"
+  },
+  {
+   "label": "S9 \u2014 ScienceNow \u2014 \u00ab Espace Live : l'agenda des lancements (premi\u00e8res images de Roman le 7 d\u00e9cembre ; retrait de Lori Glaze) \u00bb (sciencenow.fr)",
+   "ref": "https://sciencenow.fr/espace-live",
+   "fiabilite": "4/5",
+   "maj": "04/12/2026"
+  },
+  {
+   "label": "S10 \u2014 AFP \u2014 \u00ab L'astronaute grec Adrianos Golemis se pr\u00e9pare pour une mission dans l'espace, une premi\u00e8re pour son pays \u00bb (d\u00e9p\u00eache)",
+   "ref": "news-afp-20261203-b3808762",
+   "fiabilite": "5/5",
+   "maj": "03/12/2026"
+  },
+  {
+   "label": "S11 \u2014 AFP \u2014 \u00ab La sonde Gaia d\u00e9voile une carte de deux milliards d'\u00e9toiles \u00bb (d\u00e9p\u00eache)",
+   "ref": "news-afp-20261202-91a71114",
+   "fiabilite": "5/5",
+   "maj": "02/12/2026"
+  },
+  {
+   "label": "S12 \u2014 AFP \u2014 \u00ab Climat : un budget pour le Giec mais toujours pas d'accord sur le calendrier des prochains rapports \u00bb (d\u00e9p\u00eache)",
+   "ref": "news-afp-20261204-a368dbf5",
+   "fiabilite": "5/5",
+   "maj": "04/12/2026"
+  },
+  {
+   "label": "S13 \u2014 Infomatin \u2014 \u00ab Climat : un budget pour le Giec mais toujours pas d'accord sur le calendrier des prochains rapports \u00bb (infomatin.fr)",
+   "ref": "https://infomatin.fr/climat-un-budget-pour-le-giec-mais-toujours-pas-daccord-sur-le-calendrier-des-prochains-rapports/",
+   "fiabilite": "3/5",
+   "maj": "04/12/2026"
+  },
+  {
+   "label": "S14 \u2014 ONU Info \u2014 \u00ab La COP31 s'ach\u00e8ve sans accord final, les \u00e9nergies fossiles au c\u0153ur des divergences entre \u00c9tats \u00bb (news.un.org)",
+   "ref": "https://news.un.org/fr/story/2026/11/1159887",
+   "fiabilite": "5/5",
+   "maj": "20/11/2026"
+  },
+  {
+   "label": "S15 \u2014 Euronews \u2014 \u00ab COP31 : malgr\u00e9 les tensions, 23 avanc\u00e9es pour l'action climatique \u00bb (fr.euronews.com)",
+   "ref": "https://fr.euronews.com/2026/11/20/cop31-malgre-les-tensions-23-avancees-pour-laction-climatique",
+   "fiabilite": "4/5",
+   "maj": "20/11/2026"
+  },
+  {
+   "label": "S16 \u2014 AFP \u2014 \u00ab Actualit\u00e9s du vendredi 4 d\u00e9cembre 2026 \u00bb (d\u00e9p\u00eache)",
+   "ref": "news-afp-20261204-4d7e1e18",
+   "fiabilite": "5/5",
+   "maj": "04/12/2026"
+  },
+  {
+   "label": "S17 \u2014 info.gouv.fr \u2014 \u00ab Hommage national aux victimes de l'attentat de Trappes et La Verri\u00e8re \u00bb (info.gouv.fr)",
+   "ref": "https://www.info.gouv.fr/actualite/hommage-national-aux-victimes-de-l-attentat-de-trappes-et-la-verriere",
+   "fiabilite": "5/5",
+   "maj": "04/12/2026"
+  },
+  {
+   "label": "S18 \u2014 France 3 R\u00e9gions (Franceinfo) \u2014 \u00ab \u00catre fran\u00e7ais, ce n'est pas \u00eatre Blanc \u00bb : le discours de la m\u00e8re de Pengo Bossio Wangi (franceinfo.fr)",
+   "ref": "https://france3-regions.franceinfo.fr/paris-ile-de-france/hommage-national-aux-victimes-de-l-attentat-de-trappes-et-la-verriere-un-cri-de-douleur-la-terre-n-appartient-a-personne-le-discours-puissant-de-la-mere-de-pengo-bossio-wangi-3460724.html",
+   "fiabilite": "4/5",
+   "maj": "04/12/2026"
+  },
+  {
+   "label": "S19 \u2014 Euronews \u2014 \u00ab L'hommage national aux victimes de l'attentat raciste de Trappes rendu avec \u00e9motion aux Invalides \u00bb (fr.euronews.com)",
+   "ref": "https://fr.euronews.com/2026/12/04/lhommage-national-aux-victimes-de-lattentat-raciste-de-trappes-rendu-avec-emotion-aux-inva",
+   "fiabilite": "4/5",
+   "maj": "04/12/2026"
+  },
+  {
+   "label": "S20 \u2014 Assembl\u00e9e nationale \u2014 \u00ab Semaine de l'Assembl\u00e9e : adoption de plusieurs propositions de loi \u00bb (assemblee-nationale.fr)",
+   "ref": "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/semaine-de-l-assemblee-adoption-de-plusieurs-propositions-de-loi",
+   "fiabilite": "5/5",
+   "maj": "04/12/2026"
+  },
+  {
+   "label": "S21 \u2014 AFP \u2014 \u00ab Cancer du sein : l'Assembl\u00e9e unanime pour faciliter sa reconnaissance comme maladie professionnelle \u00bb (d\u00e9p\u00eache)",
+   "ref": "news-afp-20261203-9f087eb4",
+   "fiabilite": "5/5",
+   "maj": "03/12/2026"
+  },
+  {
+   "label": "S22 \u2014 AFP \u2014 \u00ab Essais nucl\u00e9aires fran\u00e7ais : le Parlement \u00e9largit l'indemnisation des victimes \u00bb (d\u00e9p\u00eache)",
+   "ref": "news-afp-20261202-dce1ee68",
+   "fiabilite": "5/5",
+   "maj": "02/12/2026"
+  },
+  {
+   "label": "S23 \u2014 Sondax (jeu de donn\u00e9es public, data.gouv.fr) \u2014 \u00ab Tous les sondages d'intentions de vote \u2014 \u00e9lection pr\u00e9sidentielle 2027 \u00bb (moyenne au 4 d\u00e9cembre 2026 : Le Pen 32 %, M\u00e9lenchon 18 %, Lisnard 12 %) (data.gouv.fr)",
+   "ref": "https://www.data.gouv.fr/datasets/sondax-tous-les-sondages-dintentions-de-vote-election-presidentielle-2027",
+   "fiabilite": "4/5",
+   "maj": "04/12/2026"
+  },
+  {
+   "label": "S24 \u2014 AFP \u2014 \u00ab Petites maternit\u00e9s : une question sensible et clivante pour la pr\u00e9sidentielle \u00bb (d\u00e9p\u00eache)",
+   "ref": "news-afp-20261203-176e2c1b",
+   "fiabilite": "5/5",
+   "maj": "03/12/2026"
+  },
+  {
+   "label": "S25 \u2014 AFP \u2014 \u00ab Sant\u00e9 : lancement d'un programme national de recherche consacr\u00e9 \u00e0 la pr\u00e9vention \u00bb (d\u00e9p\u00eache)",
+   "ref": "news-afp-20261204-8c1c49f5",
+   "fiabilite": "5/5",
+   "maj": "04/12/2026"
+  },
+  {
+   "label": "S26 \u2014 Boursier.com (Reuters) \u2014 \u00ab BCE : une derni\u00e8re hausse des taux pr\u00e9vue en d\u00e9cembre, mais les risques pour l'avenir s'accumulent, selon des \u00e9conomistes \u00bb (boursier.com)",
+   "ref": "https://www.boursier.com/actualites/reuters/bce-une-derniere-hausse-des-taux-prevue-en-decembre-mais-les-risques-pour-l-avenir-s-accumulent-selon-des-economistes-430116.html",
+   "fiabilite": "4/5",
+   "maj": "12/11/2026"
+  },
+  {
+   "label": "S27 \u2014 AFP \u2014 \u00ab Zone euro : l'inflation ralentit en novembre, \u00e0 3,7 % sur un an \u00bb (d\u00e9p\u00eache)",
+   "ref": "news-afp-20261201-2915d009",
+   "fiabilite": "5/5",
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S28 \u2014 AFP \u2014 \u00ab Les Bourses mondiales dispers\u00e9es, la prudence revient sur l'IA \u00bb (Philip Lane \u00e0 Die Zeit ; Brent \u00e0 94,85 dollars) (d\u00e9p\u00eache)",
+   "ref": "news-afp-20261202-85931a93",
+   "fiabilite": "5/5",
+   "maj": "02/12/2026"
+  },
+  {
+   "label": "S29 \u2014 BNP Paribas, \u00c9tudes \u00e9conomiques \u2014 \u00ab France | La croissance plie, mais ne rompt pas \u00bb (economic-research.bnpparibas.com)",
+   "ref": "https://economic-research.bnpparibas.com/html/en-US/France-croissance-plie-mais-rompt-9/23/2026,53760",
+   "fiabilite": "4/5",
+   "maj": "23/09/2026"
+  },
+  {
+   "label": "S30 \u2014 BNP Paribas, \u00c9tudes \u00e9conomiques \u2014 \u00ab Chine | Une \u00e9conomie \u00e0 deux vitesses \u00bb (economic-research.bnpparibas.com)",
+   "ref": "https://economic-research.bnpparibas.com/html/fr-FR/Chine-economie-vitesses-19/11/2026,53955",
+   "fiabilite": "4/5",
+   "maj": "24/11/2026"
+  },
+  {
+   "label": "S31 \u2014 Direction g\u00e9n\u00e9rale du Tr\u00e9sor \u2014 \u00ab Br\u00e8ves hebdomadaires du SER de P\u00e9kin \u2014 Semaine du 19 octobre 2026 \u00bb (tresor.economie.gouv.fr)",
+   "ref": "https://www.tresor.economie.gouv.fr/Articles/2026/10/23/breves-hebdomadaires-du-ser-de-pekin-semaine-du-19-octobre-2026",
+   "fiabilite": "5/5",
+   "maj": "23/10/2026"
+  },
+  {
+   "label": "S32 \u2014 RFI \u2014 \u00ab La Chine \"a test\u00e9 une nouvelle arme dans l'espace\", selon un responsable du Pentagone \u00bb (rfi.fr)",
+   "ref": "https://www.rfi.fr/fr/asie-pacifique/20261202-la-chine-a-test%C3%A9-une-nouvelle-arme-dans-l-espace-selon-un-responsable-du-pentagone",
+   "fiabilite": "4/5",
+   "maj": "02/12/2026"
+  },
+  {
+   "label": "S33 \u2014 France 24 \u2014 \u00ab Pentagon accuses China of testing a space-based weapon \u00bb (france24.com)",
+   "ref": "https://www.france24.com/en/americas/20261202-pentagon-accuses-china-of-testing-a-space-based-weapon",
+   "fiabilite": "4/5",
+   "maj": "02/12/2026"
+  },
+  {
+   "label": "S34 \u2014 AFP \u2014 \u00ab Conf\u00e9rence internationale \u00e0 Paris pour muscler la lutte contre la flotte fant\u00f4me russe \u00bb (d\u00e9p\u00eache)",
+   "ref": "news-afp-20261202-ea0983c1",
+   "fiabilite": "5/5",
+   "maj": "02/12/2026"
+  },
+  {
+   "label": "S35 \u2014 Euronews \u2014 \u00ab Flotte fant\u00f4me russe : 40 pays veulent accentuer la pression sur Moscou \u00bb (page d'accueil, article du jour) (fr.euronews.com)",
+   "ref": "https://fr.euronews.com/",
+   "fiabilite": "4/5",
+   "maj": "04/12/2026"
+  },
+  {
+   "label": "S36 \u2014 Institut de sciences strat\u00e9giques \u2014 \u00ab Guerre en Ukraine : le prix pay\u00e9 par la Russie \u00bb (institut-sciences-strategiques.org)",
+   "ref": "https://www.institut-sciences-strategiques.org/etats/russie/les-consequences-politiques-et-economiques-de-la-guerre-en-ukraine-pour-la-russie/",
+   "fiabilite": "4/5",
+   "maj": "f\u00e9vrier 2026"
+  },
+  {
+   "label": "S37 \u2014 Al Jazeera \u2014 \u00ab Russian attacks across Ukraine kill at least 24 \u00bb (aljazeera.com)",
+   "ref": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack",
+   "fiabilite": "4/5",
+   "maj": "03/12/2026"
+  },
+  {
+   "label": "S38 \u2014 La Presse (AFP) \u2014 \u00ab Guerre en Ukraine | Des frappes russes font 24 morts \u00bb (lapresse.ca)",
+   "ref": "https://www.lapresse.ca/international/europe/2026-12-02/guerre-en-ukraine/des-frappes-russes-font-24-morts.php",
+   "fiabilite": "4/5",
+   "maj": "02/12/2026"
+  },
+  {
+   "label": "S39 \u2014 Euronews \u2014 \u00ab Kyiv \u00e0 nouveau frapp\u00e9e apr\u00e8s les attaques meurtri\u00e8res de la veille \u00bb (fr.euronews.com)",
+   "ref": "https://fr.euronews.com/2026/12/03/kyiv-a-nouveau-frappee-apres-les-attaques-meurtrieres-de-la-veille",
+   "fiabilite": "4/5",
+   "maj": "03/12/2026"
+  },
+  {
+   "label": "S40 \u2014 AFP \u2014 \u00ab Ukraine : de nouvelles frappes russes en journ\u00e9e font cinq morts \u00e0 Kiev \u00bb (d\u00e9p\u00eache)",
+   "ref": "news-afp-20261203-a4b45a36",
+   "fiabilite": "5/5",
+   "maj": "03/12/2026"
+  },
+  {
+   "label": "S41 \u2014 AFP \u2014 \u00ab Ukraine : 24 morts dans des frappes russes, l'ambassade allemande endommag\u00e9e \u00e0 Kiev \u00bb (d\u00e9p\u00eache)",
+   "ref": "news-afp-20261202-021664d1",
+   "fiabilite": "5/5",
+   "maj": "02/12/2026"
+  },
+  {
+   "label": "S42 \u2014 Radio-Canada (La Presse canadienne) \u2014 \u00ab Dans une d\u00e9cision rare, le pr\u00e9sident du comit\u00e9 du prix Nobel de la paix est destitu\u00e9 \u00bb (ici.radio-canada.ca)",
+   "ref": "https://ici.radio-canada.ca/article/info/2304943/president-comite-prix-nobel-paix-destitue",
+   "fiabilite": "4/5",
+   "maj": "03/12/2026"
+  },
+  {
+   "label": "S43 \u2014 AFP \u2014 \u00ab Norv\u00e8ge : le pr\u00e9sident du comit\u00e9 Nobel pouss\u00e9 vers la sortie \u00bb (d\u00e9p\u00eache)",
+   "ref": "news-afp-20261202-022623b2",
+   "fiabilite": "5/5",
+   "maj": "02/12/2026"
+  },
+  {
+   "label": "S44 \u2014 AFP \u2014 \u00ab Brazil's Lula accuses Mercosur allies of breaching 'red line' on joint negotiations \u00bb (d\u00e9p\u00eache)",
+   "ref": "news-afp-20261204-75f4280b",
+   "fiabilite": "5/5",
+   "maj": "04/12/2026"
+  },
+  {
+   "label": "S45 \u2014 AP \u2014 \u00ab Brazil's Lula breaks with Mercosur rules, warning South America's trade bloc is unraveling \u00bb (d\u00e9p\u00eache)",
+   "ref": "news-ap-20261204-179a1875",
+   "fiabilite": "5/5",
+   "maj": "04/12/2026"
+  },
+  {
+   "label": "S46 \u2014 G1 (Globo) \u2014 \u00ab Mercosul termina c\u00fapula sem acordo sobre negocia\u00e7\u00f5es individuais \u00bb (g1.globo.com)",
+   "ref": "https://g1.globo.com/mundo/noticia/2026/12/04/comunicado-conjunto-do-mercosul-deixa-de-fora-divergencia-entre-lula-e-milei-sobre-negociacoes-fora-do-bloco.ghtml",
+   "fiabilite": "4/5",
+   "maj": "04/12/2026"
+  },
+  {
+   "label": "S47 \u2014 RFI \u2014 rubrique G\u00e9opolitique (fil du 4 d\u00e9cembre : Guin\u00e9e-Bissau, S-400, Le Pen-Meloni) (rfi.fr)",
+   "ref": "https://www.rfi.fr/fr/tag/g%C3%A9opolitique/",
+   "fiabilite": "4/5",
+   "maj": "04/12/2026"
+  },
+  {
+   "label": "S48 \u2014 L'\u00c9claireur Fnac \u2014 \u00ab Les sorties jeux vid\u00e9o les plus attendues du mois de d\u00e9cembre 2026 \u00bb (leclaireur.fnac.com)",
+   "ref": "https://leclaireur.fnac.com/selection/cp50160-les-sorties-jeux-video-les-plus-attendues-du-mois-de-decembre-2026/",
+   "fiabilite": "3/5",
+   "maj": "02/12/2026"
+  },
+  {
+   "label": "S49 \u2014 Numerama \u2014 rubrique Jeux vid\u00e9o (fil du 3 d\u00e9cembre : GTA 6 record physique, Nintendo et le jeu physique, Rockstar, GameStop/eBay, Marvel's Iron Man) (numerama.com)",
+   "ref": "https://www.numerama.com/pop-culture/jeux-video/",
+   "fiabilite": "3/5",
+   "maj": "03/12/2026"
+  },
+  {
+   "label": "S50 \u2014 RTS \u2014 rubrique Jeux vid\u00e9o (\u00ab GTA VI pulv\u00e9rise le record de ventes pour un premier jour : 3,79 milliards de dollars \u00bb, 21 novembre) (rts.ch)",
+   "ref": "https://www.rts.ch/info/culture/jeux-video/",
+   "fiabilite": "4/5",
+   "maj": "21/11/2026"
+  },
+  {
+   "label": "S51 \u2014 Radio-Canada \u2014 rubrique Jeux vid\u00e9o (fil du 4 d\u00e9cembre : Lucia, 80 000 ados et le jeu d'argent) (ici.radio-canada.ca)",
+   "ref": "https://ici.radio-canada.ca/info/techno/jeux-video",
+   "fiabilite": "4/5",
+   "maj": "04/12/2026"
+  },
+  {
+   "label": "S52 \u2014 CANAL+ \u2014 \u00ab Calendrier des sorties films d\u00e9cembre 2026 \u00bb (canalplus.com)",
+   "ref": "https://www.canalplus.com/articles/cinema/calendrier-des-sorties-films-decembre-2026",
+   "fiabilite": "3/5",
+   "maj": "02/12/2026"
+  },
+  {
+   "label": "S53 \u2014 Path\u00e9 \u2014 \u00ab Les films de d\u00e9cembre 2026 \u00e0 voir au cin\u00e9ma \u00bb (pathe.fr)",
+   "ref": "https://www.pathe.fr/actualites/les-films-de-decembre-2026-a-voir-au-cinema",
+   "fiabilite": "3/5",
+   "maj": "10/11/2026"
+  },
+  {
+   "label": "S54 \u2014 JustWatch \u2014 \u00ab 15 films incontournables \u00e0 voir en d\u00e9cembre 2026 \u00bb (guides.justwatch.com)",
+   "ref": "https://guides.justwatch.com/fr/sorties-cin%C3%A9ma-streaming-films-d%C3%A9cembre-2026",
+   "fiabilite": "3/5",
+   "maj": "02/12/2026"
+  },
+  {
+   "label": "S55 \u2014 Movie in the Air \u2014 \u00ab Films et s\u00e9ries de d\u00e9cembre 2026 : le meilleur des salles \u00bb (movieintheair.com)",
+   "ref": "https://movieintheair.com/2026/11/films-series-decembre-2026/",
+   "fiabilite": "3/5",
+   "maj": "11/2026"
+  },
+  {
+   "label": "S56 \u2014 Lexu \u2014 \u00ab Sorties livres d\u00e9cembre 2026 : les nouveaut\u00e9s \u00bb (lexu.fr)",
+   "ref": "https://lexu.fr/sorties/2026-12.html",
+   "fiabilite": "3/5",
+   "maj": "12/2026"
+  },
+  {
+   "label": "S57 \u2014 Babelio \u2014 \u00ab 20 livres de litt\u00e9rature fran\u00e7aise \u00e0 offrir pour No\u00ebl 2026 \u00bb (babelio.com)",
+   "ref": "https://www.babelio.com/liste/96028/20-livres-de-litterature-francaise-a-offrir-pour-N",
+   "fiabilite": "3/5",
+   "maj": "19/11/2026"
+  },
+  {
+   "label": "S58 \u2014 SFL \u2014 \u00ab Les incontournables en poche, novembre et d\u00e9cembre 2026 \u00bb (sfl.com)",
+   "ref": "https://www.sfl.com/l-essentiel-sfl/les-incontournables-en-poche-novembre-et-decembre-2026",
+   "fiabilite": "3/5",
+   "maj": "12/2026"
+  },
+  {
+   "label": "S59 \u2014 CNRS \u2014 \u00ab T\u00e9lescope spatial Euclid : premi\u00e8re publication majeure de donn\u00e9es \u00bb (cnrs.fr)",
+   "ref": "https://www.in2p3.cnrs.fr/fr/cnrsinfo/telescope-spatial-euclid-premiere-publication-majeure-de-donnees",
+   "fiabilite": "5/5",
+   "maj": "12/11/2026"
+  },
+  {
+   "label": "S60 \u2014 The Conversation \u2014 \u00ab D'une algue au cerveau : l'\u00e9tonnante histoire du Nobel de m\u00e9decine 2026 \u00bb (theconversation.com)",
+   "ref": "https://theconversation.com/dune-algue-au-cerveau-letonnante-histoire-du-nobel-de-medicine-2026-293723",
+   "fiabilite": "4/5",
+   "maj": "06/10/2026"
+  },
+  {
+   "label": "S61 \u2014 VIDAL \u2014 \u00ab Actualit\u00e9s sant\u00e9 et soci\u00e9t\u00e9 \u00bb (OMS rougeole, 27 novembre ; appel alimentation, 1er d\u00e9cembre) (vidal.fr)",
+   "ref": "https://www.vidal.fr/actualites/sante-et-societe.html",
+   "fiabilite": "4/5",
+   "maj": "01/12/2026"
+  },
+  {
+   "label": "S62 \u2014 ONU Info \u2014 page d'accueil (fil du 4 d\u00e9cembre : cannabis et testicule, Y\u00e9men/Ta\u00ebz, Libye/prix Nansen, engrais et El Ni\u00f1o, Abou Dhabi, Bahre\u00efn, Gaza) (news.un.org)",
+   "ref": "https://news.un.org/fr/",
+   "fiabilite": "5/5",
+   "maj": "04/12/2026"
+  },
+  {
+   "label": "S63 \u2014 FFF \u2014 \u00ab Derni\u00e8res actualit\u00e9s \u00bb (U17 en quarts \u00e0 Doha, Futsal U19) (fff.fr)",
+   "ref": "https://www.fff.fr/voir_plus/dernieres_actualites.html",
+   "fiabilite": "4/5",
+   "maj": "04/12/2026"
+  },
+  {
+   "label": "S64 \u2014 Sport.fr \u2014 \u00ab R\u00e9sultats \u00bb (NBA : Essengu\u00e9/Sarr ; PSG Handball \u00e0 Berlin) (sport.fr)",
+   "ref": "https://www.sport.fr/en/prod2/resultats",
+   "fiabilite": "3/5",
+   "maj": "04/12/2026"
+  },
+  {
+   "label": "S65 \u2014 AFP \u2014 \u00ab La F1, un sport d'\"enfants traumatis\u00e9s\" et \"individualistes\" (patrons de Mercedes et Ferrari) \u00bb (d\u00e9p\u00eache)",
+   "ref": "news-afp-20261204-247a4a68",
+   "fiabilite": "5/5",
+   "maj": "04/12/2026"
+  },
+  {
+   "label": "S66 \u2014 L\u00e9gifrance \u2014 Code de la s\u00e9curit\u00e9 sociale (texte consolid\u00e9, articles L. 461-1 et L. 461-2) (legifrance.gouv.fr)",
+   "ref": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006073189/",
+   "fiabilite": "5/5",
+   "maj": "10/10/2026"
+  },
+  {
+   "label": "S67 \u2014 service-public.fr \u2014 fiche \u00ab Maladies professionnelles \u00bb (service-public.fr)",
+   "ref": "https://www.service-public.fr/particuliers/vosdroits/F31760",
+   "fiabilite": "5/5",
+   "maj": "2026"
+  },
+  {
+   "label": "S68 \u2014 AFP \u2014 \u00ab Cancer du sein : l'Assembl\u00e9e s'appr\u00eate \u00e0 examiner une r\u00e9solution pour reconna\u00eetre l'origine professionnelle \u00bb (d\u00e9p\u00eache)",
+   "ref": "news-afp-20261202-7d6d81a8",
+   "fiabilite": "5/5",
+   "maj": "02/12/2026"
+  }
+ ],
+ "hors_chapitres": [
+  "Football, Coupe du monde U17 (Doha) : les Bleuets se sont qualifi\u00e9s pour les quarts de finale au forceps, vendredi 4 d\u00e9cembre, en battant la Serbie dans les derniers instants en huiti\u00e8mes de finale (S63).",
+  "Futsal, U19 : trois victoires en trois matchs pour les Tricolores \u00e0 la Futsal Love Serbia 2026 \u2014 les Bleuets sont venus \u00e0 bout des Pays-Bas (4-3) dans un match \u00e0 suspense, vendredi (S63).",
+  "Handball, Ligue des champions : le PSG s'est impos\u00e9 sur le parquet des F\u00fcchse Berlin (38-34), double finaliste en titre, jeudi soir, apr\u00e8s sa contre-performance face \u00e0 Plock ; Elohim Prandi a inscrit dix buts et le club francilien vise les quarts de finale (S64).",
+  "NBA : ailier des Bulls, le Fran\u00e7ais Noa Essengu\u00e9 a battu son record personnel de temps de jeu (25 minutes d\u00e9livr\u00e9es par Tiago Splitter) malgr\u00e9 la d\u00e9faite face \u00e0 Cleveland ; soir noir en revanche pour Alexandre Sarr, dont les Wizards n'ont tent\u00e9 que trois tirs (S64).",
+  "Formule 1 : Toto Wolff (Mercedes) et Fr\u00e9d\u00e9ric Vasseur (Ferrari) ont bross\u00e9, lors d'une conf\u00e9rence commune, le portrait d'un sport \u00ab d'enfants traumatis\u00e9s \u00bb et \u00ab le plus individualiste au monde \u00bb, o\u00f9 les pilotes arrivent adolescents apr\u00e8s avoir gravi tous les \u00e9chelons (S65).",
+  "Jeu d'argent : environ 80 000 adolescents canadiens auraient des probl\u00e8mes de jeu d'argent, selon une \u00e9tude relay\u00e9e jeudi par Radio-Canada \u2014 la pression sur les paris en ligne en ligne de mire des autorit\u00e9s provinciales (S51).",
+  "Y\u00e9men : un premier convoi humanitaire de l'ONU se dirige vers Ta\u00ebz, ville encercl\u00e9e, a annonc\u00e9 l'agence des Nations unies (S62).",
+  "Libye : le prix Nansen, distinction des Nations unies pour les personnes d\u00e9plac\u00e9es, r\u00e9compense cette ann\u00e9e un \u00ab combat \u00e0 haut risque \u00bb sur la route m\u00e9diterran\u00e9enne (S62).",
+  "S\u00e9curit\u00e9 alimentaire : engrais co\u00fbteux, carburants chers et \u00e9pisode El Ni\u00f1o \u2014 les menaces s'accumulent sur les r\u00e9coltes de 2027, pr\u00e9vient l'ONU (S62).",
+  "Eau : \u00e0 la conf\u00e9rence d'Abou Dhabi sur l'eau, l'ONU mart\u00e8le que \u00ab ce qui compte, c'est ce que nous ferons apr\u00e8s \u00bb les promesses (S62)."
+ ]
+}
