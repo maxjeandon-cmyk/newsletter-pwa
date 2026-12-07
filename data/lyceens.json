@@ -1,5 +1,5 @@
 {
-  "maj": "06/12/2026 12:47",
+  "maj": "07/12/2026 14:12",
   "titre": "Révolte lycéenne — France 2026",
   "intro": "Mouvement lycéen et étudiant : blocus des lycées, revendications sur les moyens de l'éducation, réponse du gouvernement. Quatre lectures ici : la chronique « Version des Lycéens » (le fil jour après jour, écrit du point de vue des élèves, chapitres transverses en fin de fil), la « Version du gouvernement », les « Faits multisources » (les seules informations corroborées par plusieurs médias indépendants) et la « Chronologie résumée » des jalons.",
   "note": "Badge ✅ vérifié : information corroborée par au moins deux médias indépendants. Badge ⚠️ non vérifié : une seule source à ce stade — une piste, pas un fait. Les déclarations sont attribuées à leurs auteurs, jamais reformulées.",
@@ -24,13 +24,14 @@
       "date": "04/12/2026",
       "titre": "Colère des lycéens et des étudiants : le Premier ministre Sébastien Lecornu fera des « annonces importantes » lundi 7 d…",
       "texte": "Le Premier ministre Sébastien Lecornu tiendra une conférence de presse le lundi 7 décembre pour « faire des annonces importantes concernant les lycéens et les étudiants », annonce son entourage, ce v…",
-      "source": "Europe 1 / Le Figaro / BFMTV / Ouest-France / 20 minutes",
+      "source": "Europe 1 / Le Figaro / BFMTV / Ouest-France / 20 minutes / Libération",
       "sources": [
         "Europe 1",
         "Le Figaro",
         "BFMTV",
         "Ouest-France",
-        "20 minutes"
+        "20 minutes",
+        "Libération"
       ],
       "url": "https://www.ouest-france.fr/education/ecole/colere-des-lyceens-et-des-etudiants-le-premier-ministre-sebastien-lecornu-fera-des-annonces-importantes-lundi-220af716-efb5-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "verifie": true
@@ -308,20 +309,6 @@
         "Libération"
       ],
       "url": "https://www.franceinfo.fr/france/ile-de-france/seine-saint-denis/le-lyceen-de-la-courneuve-soupconne-d-avoir-poignarde-son-camarade-a-ete-mis-en-examen-et-place-sous-controle-judiciaire_8273318.html#xtor=RSS-3-%5Bgeneral%5D",
-      "verifie": true
-    },
-    {
-      "id": "amw68fu49-fz4s",
-      "date": "07/11/2026",
-      "titre": "Acte IV des gilets jaunes, manifestation des syndicats et des lycéens… Une nouvelle journée de mobilisation sous haute …",
-      "texte": "Après la mobilisation massive des jeunes, le mouvement ne devrait pas faiblir. 70.000 policiers et gendarmes sont mobilisés ce samedi 7 novembre et espèrent contenir de nouveaux débordements.",
-      "source": "Le Figaro / Ouest-France / Europe 1",
-      "sources": [
-        "Le Figaro",
-        "Ouest-France",
-        "Europe 1"
-      ],
-      "url": "https://www.lefigaro.fr/actualite-france/en-direct-acte-iv-des-gilets-jaunes-syndicats-mouvement-social-contre-la-vie-chere-casseurs-blacks-blocs-crs-manifestation-paris-place-de-la-concorde-20261107",
       "verifie": true
     }
   ],
