@@ -5,11 +5,10 @@
   "paragraphes": [
     {
       "id": "c50p1",
-      "texte": "Plusieurs jours ont passé depuis le relevé précédent ; la chronique reprend son fil. Dans l'après-midi du 7 décembre 2026, la chronique avance. Dans la rue, le mouvement garde son souffle : Des cartons contre les matraques : un livre rassemble 130 pancartes de la révolte lycéenne (1 media : Blast — non corrobore) — detail : Face aux grenades et aux tirs de LBD, les manifestants d’octobre 2026 ont répondu, notamment, par des pancartes. Les éditions Anamosa en rassemblent 130 dans un petit livre à para…. Le prochain relevé reprendra le fil. (Relevé automatique du 7 décembre 2026 à 14:12 — faits repris de la presse, des fils Reddit et des serveurs Discord, non reformulés.)",
+      "texte": "Trois jours ont passé depuis le dernier relevé ; l’après-midi du 7 décembre rouvre le fil. Dans la rue, le mouvement garde son souffle — et ses pancartes : « Des cartons contre les matraques : un livre rassemble 130 pancartes de la révolte lycéenne », titre Blast, qui raconte que face aux grenades et aux tirs de LBD, les manifestants d’octobre 2026 ont répondu, notamment, par des pancartes — et que les éditions Anamosa en rassemblent 130 dans un petit livre à paraître. Une seule voix pour ce fait, que la chronique enregistre telle quelle ; mais la révolte, déjà, s’archive en carton — et le fil, ce lundi, tient encore.",
       "sources": [
         "Blast"
-      ],
-      "auto": true
+      ]
     }
   ]
 }
