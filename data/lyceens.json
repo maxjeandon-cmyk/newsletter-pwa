@@ -1,5 +1,5 @@
 {
-  "maj": "07/12/2026 14:12",
+  "maj": "08/12/2026 05:20",
   "titre": "Révolte lycéenne — France 2026",
   "intro": "Mouvement lycéen et étudiant : blocus des lycées, revendications sur les moyens de l'éducation, réponse du gouvernement. Quatre lectures ici : la chronique « Version des Lycéens » (le fil jour après jour, écrit du point de vue des élèves, chapitres transverses en fin de fil), la « Version du gouvernement », les « Faits multisources » (les seules informations corroborées par plusieurs médias indépendants) et la « Chronologie résumée » des jalons.",
   "note": "Badge ✅ vérifié : information corroborée par au moins deux médias indépendants. Badge ⚠️ non vérifié : une seule source à ce stade — une piste, pas un fait. Les déclarations sont attribuées à leurs auteurs, jamais reformulées.",
@@ -19,6 +19,24 @@
     "Mercredi 7 octobre (lendemain de l'acte III) : cours perturbés dans 459 lycées ; usage des grenades assourdissantes suspendu ; le policier auteur du tir tendu au visage d un élève est mis en examen ; à Lens, la mère du lycéen amputé annonce porter plainte ; Laurent Nuñez juge « excessif » de parler de répression policière."
   ],
   "version_gouvernement": [
+    {
+      "id": "amxe6xygz-b5hg",
+      "date": "07/12/2026",
+      "titre": "Augmentation « inédite » du nombre de boursiers, réforme de Parcoursup… Ce qu’il faut retenir des annonces de Sébastien…",
+      "texte": "Le premier ministre veut essayer de faire retomber la pression en présentant ce 7 décembre plusieurs mesures, dont certaines ont été étudiées avec les organisations lycéennes et étudiantes et à parti…",
+      "source": "20 minutes / Europe 1 / Public Sénat / Le Figaro / RFI / L'Humanité / Libération",
+      "sources": [
+        "20 minutes",
+        "Europe 1",
+        "Public Sénat",
+        "Le Figaro",
+        "RFI",
+        "L'Humanité",
+        "Libération"
+      ],
+      "url": "https://www.humanite.fr/societe/mouvement-lyceen/augmentation-inedite-du-nombre-de-boursiers-reforme-de-parcoursup-ce-quil-faut-retenir-des-annonces-de-sebastien-lecornu-aux-lyceens-et-etudiants",
+      "verifie": true
+    },
     {
       "id": "amx8qm0zj-gp6m",
       "date": "04/12/2026",
@@ -178,20 +196,6 @@
       ],
       "url": "https://www.europe1.fr/societe/mobilisation-lyceenne-les-proviseurs-appeles-a-se-rassembler-pour-dire-non-a-la-violence-1228739?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
       "verifie": true
-    },
-    {
-      "id": "amwg96an6-eim9",
-      "date": "13/11/2026",
-      "titre": "Colère lycéenne : Des consignes pour systématiser les sanctions disciplinaires contre les bloqueurs",
-      "texte": "Parmi les actes susceptibles de sanctions disciplinaires, figurent les appels « à la violence, dégradation des biens, blocage de l’accès à des espaces intérieurs de l’établissement, violence physique…",
-      "source": "20 minutes / La Croix / Europe 1",
-      "sources": [
-        "20 minutes",
-        "La Croix",
-        "Europe 1"
-      ],
-      "url": "https://www.20minutes.fr/societe/4262773-20261113-colere-lyceenne-consignes-systematiser-sanctions-disciplinaires-bloqueurs?at_medium=display&at_campaign=149",
-      "verifie": true
     }
   ],
   "faits": [
@@ -296,19 +300,6 @@
         "Libération"
       ],
       "url": "https://www.liberation.fr/societe/police-justice/en-marge-dun-blocus-a-aulnay-sous-bois-un-lyceen-denude-pendant-son-interpellation-20261110_WQMYZB2Q3RDUVEZ7G6CIVV4IBE/",
-      "verifie": true
-    },
-    {
-      "id": "amw88kbhj-4l7q",
-      "date": "08/11/2026",
-      "titre": "Le lycéen de La Courneuve soupçonné d'avoir poignardé son camarade a été mis en examen et placé sous contrôle judiciaire",
-      "texte": "Son contrôle judiciaire comporte \"notamment une interdiction de paraître en Seine-Saint-Denis\", a fait savoir dimanche le procureur de Bobigny.",
-      "source": "franceinfo / Libération",
-      "sources": [
-        "franceinfo",
-        "Libération"
-      ],
-      "url": "https://www.franceinfo.fr/france/ile-de-france/seine-saint-denis/le-lyceen-de-la-courneuve-soupconne-d-avoir-poignarde-son-camarade-a-ete-mis-en-examen-et-place-sous-controle-judiciaire_8273318.html#xtor=RSS-3-%5Bgeneral%5D",
       "verifie": true
     }
   ],
