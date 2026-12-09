@@ -1,0 +1,688 @@
+{
+  "date": "2026-12-08",
+  "genere_le": "2026-12-09T00:02:30.679Z",
+  "html": "editions/2026-12-08.html",
+  "resume_executif": [
+    "IA : publier ses compteurs de vitesse : OpenAI et Anthropic d\u00e9battent d\u00e9sormais publiquement d\u2019une mesure commune pour d\u00e9cider quand ralentir l\u2019IA, Anthropic ayant d\u00e9voil\u00e9 la courbe de perte d\u2019entra\u00eenement de Claude et son patron Dario Amodei plaidant pour une pause \u00ab v\u00e9ritablement mondiale, v\u00e9rifiable et incluant la Chine \u00bb, jug\u00e9e peu probable ; la Californie d\u00e9pose des projets de loi pour plafonner la puissance de calcul, et la France pr\u00e9sente les premiers travaux de son institut d\u2019\u00e9valuation de s\u00e9curit\u00e9 de l\u2019IA (S1)(S2)(S3)(S4)(S10).",
+    "Budget : le 49.3 a parl\u00e9 : S\u00e9bastien Lecornu a engag\u00e9 mardi la responsabilit\u00e9 du gouvernement sur l\u2019article liminaire du budget de la S\u00e9curit\u00e9 sociale pour 2027, la gauche d\u00e9posant deux motions de censure et le RN ne montrant pas d\u2019app\u00e9tit pour faire tomber le gouvernement \u00e0 cinq mois de la pr\u00e9sidentielle (S29)(S30)(S32)(S66).",
+    "Nucl\u00e9aire fran\u00e7ais : le \u00ab chantier du si\u00e8cle \u00bb : \u00e0 l\u2019issue d\u2019un conseil de politique nucl\u00e9aire \u00e0 l\u2019\u00c9lys\u00e9e, Emmanuel Macron a lanc\u00e9 un programme d\u2019ampleur de \u00ab jusqu\u2019\u00e0 20 r\u00e9acteurs \u00bb de nouvelle g\u00e9n\u00e9ration dont six EPR2 d\u00e9j\u00e0 act\u00e9s, Nogent-sur-Seine (Aube) \u00e9tant retenue pour accueillir deux EPR2, avec le feu vert de la Commission europ\u00e9enne sur le financement (S59)(S60)(S61)(S63).",
+    "\u00c9conomie : la Fed au milieu du doute : la R\u00e9serve f\u00e9d\u00e9rale rend sa derni\u00e8re d\u00e9cision de l\u2019ann\u00e9e mercredi \u00e0 20 h (heure de Paris), un relev\u00e9 d\u2019un quart de point vers 4,00-4,25 % \u00e9tant largement anticip\u00e9 malgr\u00e9 un emploi affaibli, tandis que la tech de l\u2019IA d\u00e9prime Wall Street (Nvidia -5,7 % lundi) et que les exportations chinoises bondissent de 30,2 % sur un an (S21)(S23)(S25)(S73).",
+    "G\u00e9opolitique : frappes \u00e0 la cha\u00eene : une frappe russe a fait au moins trois morts et treize bless\u00e9s dans le centre de l\u2019Ukraine au 1749e jour de l\u2019invasion, Volodymyr Zelensky estimant que Washington peut \u00ab arr\u00eater cette guerre \u00bb au moment o\u00f9 Donald Trump menace de couper l\u2019aide \u00e0 Kiev, et le Pakistan a bombard\u00e9 de nuit la province afghane du Nimroz, tuant trois membres des forces de s\u00e9curit\u00e9 afghanes selon Kaboul (S81)(S82)(S85)."
+  ],
+  "chapitres": [
+    {
+      "id": "intelligence-artificielle",
+      "emoji": "\ud83e\udd16",
+      "nom": "Intelligence artificielle",
+      "resume": "OpenAI et Anthropic publient leurs \u00ab compteurs de vitesse \u00bb sans avoir trouv\u00e9 la p\u00e9dale de frein : les deux laboratoires d\u00e9battent d\u00e9sormais publiquement d\u2019une m\u00e9trique commune pour d\u00e9cider quand ralentir, la Californie veut plafonner la puissance de calcul, et la France avance ses pions dans l\u2019\u00e9valuation de s\u00e9curit\u00e9 de l\u2019IA."
+    },
+    {
+      "id": "spatial",
+      "emoji": "\ud83d\ude80",
+      "nom": "Spatial",
+      "resume": "L\u2019Europe spatiale entre dans sa semaine d\u00e9cisive : les ministres des \u00c9tats membres de l\u2019ESA se r\u00e9unissent le 15 d\u00e9cembre \u00e0 Rome pour voter le premier programme de vol habit\u00e9 ind\u00e9pendant du continent, tandis qu\u2019Ariane 6 pr\u00e9pare le lancement du satellite m\u00e9t\u00e9orologique Metop-SGB1 le 17 d\u00e9cembre et que la NASA continue de d\u00e9voiler les images du t\u00e9lescope Roman."
+    },
+    {
+      "id": "economie-pour-les-nuls",
+      "emoji": "\ud83d\udcb0",
+      "nom": "L\u2019\u00c9conomie pour les nuls",
+      "resume": "La Banque centrale am\u00e9ricaine s\u2019appr\u00eate \u00e0 rendre sa derni\u00e8re d\u00e9cision de l\u2019ann\u00e9e et la tech de l\u2019IA fait tr\u00e9bucher Wall Street, tandis qu\u2019en France le budget de la S\u00e9curit\u00e9 sociale passe par le 49.3 et que le S\u00e9nat taille dans France 2030."
+    },
+    {
+      "id": "droit-pour-les-nuls",
+      "emoji": "\u2696\ufe0f",
+      "nom": "Le Droit pour les nuls",
+      "resume": "Piqu\u00e9 au fil de l\u2019actualit\u00e9 : le 49.3, le fameux article 49 alin\u00e9a 3 de la Constitution que le Premier ministre a utilis\u00e9 mardi sur le budget de la S\u00e9curit\u00e9 sociale \u2014 ce qu\u2019il permet, comment le contrer, et pourquoi il est r\u00e9serv\u00e9 aux lois de finances depuis 2008."
+    },
+    {
+      "id": "jeu-video-pop-culture",
+      "emoji": "\ud83c\udfae",
+      "nom": "Jeu vid\u00e9o & pop culture",
+      "resume": "\u00ab GTA VI \u00bb part favori des Game Awards jeudi avec neuf nominations apr\u00e8s un lancement record \u00e0 47 millions d\u2019exemplaires, le jeu d\u2019escalade fran\u00e7ais \u00ab Cairn \u00bb porte les couleurs tricolores, et le mois de d\u00e9cembre aligne ses sorties attendues."
+    },
+    {
+      "id": "culture",
+      "emoji": "\ud83c\udfad",
+      "nom": "Culture",
+      "resume": "Mercredi apporte sa moisson : Jean-Pierre Jeunet adapte Val\u00e9rie Perrin dans \u00ab Changer l\u2019eau des fleurs \u00bb, le studio Laika revient avec \u00ab Wildwood \u00bb, et le diptyque De Gaulle s\u2019exporte en Chine d\u00e8s le 11 d\u00e9cembre."
+    },
+    {
+      "id": "sciences",
+      "emoji": "\ud83d\udd2c",
+      "nom": "Sciences",
+      "resume": "Le rapport Arctique 2026 publie ses records les plus sombres : verdure jamais atteinte de la toundra et premier bassin oc\u00e9anique \u00ab \u00e9tendument corrosif \u00bb, tandis que la recherche contre le cancer avance sur la radio-r\u00e9sistance de la prostate."
+    },
+    {
+      "id": "climat",
+      "emoji": "\ud83c\udf0d",
+      "nom": "Climat",
+      "resume": "Apr\u00e8s l\u2019\u00e9chec du pacte final de la COP31, l\u2019ONU veut r\u00e9former le fonctionnement des n\u00e9gociations climatiques : cinq chantiers annonc\u00e9s par Simon Stiell, alors que les donn\u00e9es mesur\u00e9es \u2014 records arctiques en t\u00eate \u2014 continuent de courir plus vite que les d\u00e9clarations."
+    },
+    {
+      "id": "politique-francaise",
+      "emoji": "\ud83c\uddeb\ud83c\uddf7",
+      "nom": "Politique fran\u00e7aise",
+      "resume": "Le gouvernement a mis\u00e9 sa survie budg\u00e9taire sur le 49.3, le pr\u00e9sident a lanc\u00e9 un programme nucl\u00e9aire d\u2019ampleur avec le feu vert europ\u00e9en, et la pr\u00e9sidentielle 2027 irrigue chaque d\u00e9placement, \u00e0 cinq mois du scrutin."
+    },
+    {
+      "id": "etats-unis",
+      "emoji": "\ud83c\uddfa\ud83c\uddf8",
+      "nom": "\u00c9tats-Unis",
+      "resume": "Washington retient son souffle entre la menace d\u2019une nouvelle paralysie budg\u00e9taire, l\u2019annonce inattendue d\u2019Alexandria Ocasio-Cortez au S\u00e9nat et les d\u00e9bats \u00e0 la Cour supr\u00eame sur les preuves de citoyennet\u00e9."
+    },
+    {
+      "id": "chine",
+      "emoji": "\ud83c\udde8\ud83c\uddf3",
+      "nom": "Chine",
+      "resume": "Les exportations chinoises bondissent de 30,2 % sur un an et l\u2019exc\u00e9dent record en vue crispent l\u2019Europe, tandis que Xi Jinping promet des divergences \u00ab temporaires \u00bb et que P\u00e9kin mise sur la demande int\u00e9rieure pour 2027."
+    },
+    {
+      "id": "russie",
+      "emoji": "\ud83c\uddf7\ud83c\uddfa",
+      "nom": "Russie",
+      "resume": "Vladimir Poutine tiendra jeudi sa grande conf\u00e9rence de presse annuelle doubl\u00e9e de la \u00ab Ligne directe \u00bb, sur fond de guerre en Ukraine, de tensions avec Washington et d\u2019incendie nucl\u00e9aire \u00e0 Sarov."
+    },
+    {
+      "id": "geopolitique",
+      "emoji": "\ud83c\udf10",
+      "nom": "G\u00e9opolitique mondiale",
+      "resume": "La guerre en Ukraine est entr\u00e9e dans son 1749e jour avec une frappe russe meurtri\u00e8re dans le centre du pays, le Pakistan a bombard\u00e9 l\u2019Afghanistan de nuit, et l\u2019ONU a exig\u00e9 la fin des attaques contre les h\u00f4pitaux en guerre."
+    },
+    {
+      "id": "grande-info-semaine",
+      "emoji": "\ud83d\udcf0",
+      "nom": "Grande information de la semaine",
+      "resume": "Au-del\u00e0 des 24 heures : une semaine fran\u00e7aise \u00e0 haut risque politique, un oc\u00e9an Arctique qui passe un cap, un t\u00e9lescope qui change d\u2019\u00e9chelle et un jeu vid\u00e9o qui pulverise les records."
+    }
+  ],
+  "sources": [
+    {
+      "label": "S1 \u2014 Euronews (AFP) \u2014 \u00ab OpenAI et Anthropic d\u00e9battent des m\u00e9triques pour d\u00e9cider d\u2019un ralentissement de l\u2019IA \u00bb \u2014 fr.euronews.com",
+      "ref": "https://fr.euronews.com/2026/12/08/openai-et-anthropic-debattent-des-metriques-pour-decider-dun-ralentissement-de-lia",
+      "fiabilite": 4,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S2 \u2014 Euronews \u2014 \u00ab Who decides when AI should slow down? OpenAI and Anthropic agree on measuring, not on the limit \u00bb \u2014 euronews.com",
+      "ref": "https://www.euronews.com/2026/12/08/who-decides-when-ai-should-slow-down-openai-and-anthropic-agree-on-measuring-not-on-the-li",
+      "fiabilite": 4,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S3 \u2014 France 24 (AFP) \u2014 \u00ab IA : le patron d\u2019Anthropic pour une pause \u201cv\u00e9rifiable et incluant la Chine\u201d \u00bb \u2014 france24.com",
+      "ref": "https://www.france24.com/fr/info-en-continu/20261207-ia-le-patron-d-anthropic-pour-une-pause-v%C3%A9rifiable-et-incluant-la-chine",
+      "fiabilite": 4,
+      "maj": "07/12/2026"
+    },
+    {
+      "label": "S4 \u2014 SWI swissinfo.ch (Keystone-SDA) \u2014 \u00ab Frein \u00e0 l\u2019IA : la Californie multiplie les propositions de loi \u00bb \u2014 swissinfo.ch",
+      "ref": "https://www.swissinfo.ch/fre/frein-%c3%a0-l%27ia%3a-la-californie-multiplie-les-propositions-de-loi/92503670",
+      "fiabilite": 4,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S5 \u2014 Fondation pour l\u2019Enfance \u2014 \u00ab Nouveau rapport sur l\u2019IA g\u00e9n\u00e9rative et la p\u00e9docriminalit\u00e9 \u00bb \u2014 fondation-enfance.org",
+      "ref": "https://www.fondation-enfance.org/2026/12/08/rapport-ia-pedocriminalite_2026/",
+      "fiabilite": 4,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S6 \u2014 Fondation pour l\u2019Enfance (rapport PDF) \u2014 \u00ab L\u2019IA et la p\u00e9docriminalit\u00e9, nouvelle \u00e9dition \u00bb \u2014 fondation-enfance.org",
+      "ref": "https://www.fondation-enfance.org/wp-content/uploads/2026/11/Version-Web_FPE_IA-et-pedocriminalite_2026.pdf",
+      "fiabilite": 4,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S7 \u2014 DataAIHub \u2014 \u00ab AI News Daily, December 08, 2026 \u00bb \u2014 dataaihub.co",
+      "ref": "https://www.dataaihub.co/daily/2026-12-08",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S8 \u2014 MacGeneration \u2014 \u00ab S\u00e9curit\u00e9 des IA : Anthropic retarde un entra\u00eenement, OpenAI limite certains calculs \u00bb \u2014 macg.co",
+      "ref": "https://www.macg.co/intelligence-artificielle/2026/12/securite-des-ia-anthropic-retarde-un-entrainement-openai-limite-certains-calculs-312769",
+      "fiabilite": 3,
+      "maj": "01/12/2026"
+    },
+    {
+      "label": "S9 \u2014 NeurIPS Blog \u2014 \u00ab NeurIPS 2026 Best Paper Awards \u00bb \u2014 blog.neurips.cc",
+      "ref": "https://blog.neurips.cc/category/2026-conference/",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S10 \u2014 Inria \u2014 \u00ab L\u2019INESIA pr\u00e9sente ses premiers rapports d\u2019\u00e9valuation des risques de l\u2019IA pour la s\u00e9curit\u00e9 nationale \u00bb \u2014 inria.fr",
+      "ref": "https://www.inria.fr/fr/inesia-resultats-travaux-evaluation-securite-ia",
+      "fiabilite": 4,
+      "maj": "07/12/2026"
+    },
+    {
+      "label": "S11 \u2014 ANSSI \u2014 \u00ab Retour sur la journ\u00e9e sur l\u2019\u00e9valuation et la s\u00e9curit\u00e9 de l\u2019IA de l\u2019INESIA \u00bb \u2014 cyber.gouv.fr",
+      "ref": "https://cyber.gouv.fr/actualites/retour-sur-la-journee-evaluation-securite-ia-de-linesia/",
+      "fiabilite": 4,
+      "maj": "07/12/2026"
+    },
+    {
+      "label": "S12 \u2014 SGDSN \u2014 Communiqu\u00e9 de presse INESIA (PDF) \u2014 sgdsn.gouv.fr",
+      "ref": "https://www.sgdsn.gouv.fr/files/files/Publications/20261204_CP%20INESIA_FR.pdf",
+      "fiabilite": 4,
+      "maj": "07/12/2026"
+    },
+    {
+      "label": "S13 \u2014 Minist\u00e8re de l\u2019\u00c9conomie (presse) \u2014 \u00ab Plan \u201cNotre IA\u201d, six mois apr\u00e8s : l\u2019\u00c9tat tient le cap et acc\u00e9l\u00e8re \u00bb \u2014 presse.economie.gouv.fr",
+      "ref": "https://presse.economie.gouv.fr/plan-notre-ia-six-mois-apres-letat-tient-le-cap-et-accelere/",
+      "fiabilite": 4,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S14 \u2014 Penchan \u2014 \u00ab Anthropic Publishes Its Claude Pretraining Loss Curve \u00bb \u2014 penchan.co",
+      "ref": "https://penchan.co/en/ai/anthropic-pacing-frontier/",
+      "fiabilite": 2,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S15 \u2014 Euronews \u2014 \u00ab L\u2019ESA veut lancer ses astronautes depuis l\u2019Europe et affirmer son autonomie lunaire et martienne \u00bb \u2014 fr.euronews.com",
+      "ref": "https://fr.euronews.com/2026/12/08/esa-veut-lancer-ses-astronautes-de-leurope-et-affirmer-son-autonomie-lunaire-et-martie",
+      "fiabilite": 4,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S16 \u2014 ESA \u2014 \u00ab ESA Intermediate Ministerial Meeting 2026 \u00bb \u2014 esa.int",
+      "ref": "https://www.esa.int/events/esa-intermediate-ministerial-meeting-2026",
+      "fiabilite": 5,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S17 \u2014 ScienceNow \u2014 \u00ab Vol habit\u00e9 europ\u00e9en : l\u2019Europe tranche \u00e0 Rome le 15 d\u00e9cembre \u00bb \u2014 sciencenow.fr",
+      "ref": "https://sciencenow.fr/articles-sciencenow/exploration-spatiale/vol-habite-europeen-rome-15-decembre",
+      "fiabilite": 3,
+      "maj": "06/12/2026"
+    },
+    {
+      "label": "S18 \u2014 ArianeGroup \u2014 \u00ab Arianespace lancera le satellite m\u00e9t\u00e9orologique europ\u00e9en Metop-SGB1 le 17 d\u00e9cembre 2026 \u00e0 bord d\u2019Ariane 6 \u00bb \u2014 ariane.group",
+      "ref": "https://www.ariane.group/actualite/arianespace-lancera-le-satellite-meteorologique-europeen-metop-sgb1-le-17-decembre-2026-a-bord-dariane-6/",
+      "fiabilite": 4,
+      "maj": "25/11/2026"
+    },
+    {
+      "label": "S19 \u2014 Euronews \u2014 \u00ab La NASA d\u00e9voile de nouvelles images spectaculaires de l\u2019univers (t\u00e9lescope Roman) \u00bb \u2014 fr.euronews.com",
+      "ref": "https://fr.euronews.com/2026/12/08/nasa-devoile-les-premieres-images-du-telescope-spatial-roman-fenetre-geante-sur-le-cosmos",
+      "fiabilite": 4,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S20 \u2014 Futura Sciences \u2014 \u00ab Artemis, Gateway, exploration : l\u2019ESA reporte ses d\u00e9cisions \u00e0 d\u00e9cembre 2026 \u00bb \u2014 futura-sciences.com",
+      "ref": "https://www.futura-sciences.com/sciences/actualites/exploration-artemis-gateway-exploration-esa-reporte-decisions-decembre-2026-135446/",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S21 \u2014 Bourse24 \u2014 \u00ab Fed du 9 d\u00e9cembre : une hausse de 25 points de base attendue \u00bb \u2014 bourse24.tv",
+      "ref": "https://www.bourse24.tv/reunion-fed-decembre-perspectives-marches/",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S22 \u2014 La Fran\u00e7aise \u2014 \u00ab Prochaine r\u00e9union de la Fed : maintien d\u2019un biais restrictif \u00bb \u2014 la-francaise.com",
+      "ref": "https://www.la-francaise.com/fr-fr/investisseur/actualites-publications/fed-decembre-2026-maintien-biais-restrictif.html",
+      "fiabilite": 3,
+      "maj": "07/12/2026"
+    },
+    {
+      "label": "S23 \u2014 YX Insights \u2014 \u00ab FOMC December 2026: Date, Time and the Dot Plot \u00bb \u2014 yxinsights.com",
+      "ref": "https://www.yxinsights.com/p/fomc-december-2026",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S24 \u2014 Saxo Bank \u2014 \u00ab Morning Brew December 8 2026 \u00bb \u2014 home.saxo",
+      "ref": "https://www.home.saxo/en-ch/content/articles/morning-brew/morning-brew-december-8-2026-08122026",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S25 \u2014 Goodman Macro \u2014 \u00ab December 8 : Global Markets Daily \u00bb \u2014 goodman-macro.com",
+      "ref": "https://www.goodman-macro.com/en/articles/20261208-main/",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S26 \u2014 Westpac IQ \u2014 \u00ab 8 December 2026 Morning Report \u00bb (PDF) \u2014 library.westpaciq.com.au",
+      "ref": "https://library.westpaciq.com.au/content/dam/public/westpaciq/secure/economics/documents/aus/2026/12/WBC_MorningReport8Dec2026.pdf",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S27 \u2014 FXTrustScore \u2014 \u00ab Perspectives du march\u00e9 : actions, forex, or et risques li\u00e9s \u00e0 la Fed \u00bb \u2014 fxtrustscore.com",
+      "ref": "https://www.fxtrustscore.com/fr/market-outlook-stocks-forex-gold-8-december-2026/",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S28 \u2014 InvestingPro \u2014 \u00ab Brief march\u00e9s du 8 d\u00e9cembre 2026 \u00bb \u2014 investingpro.fr",
+      "ref": "https://investingpro.fr/actualites/brief-marches-2026-12-08",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S29 \u2014 PRODPRESS \u2014 \u00ab PLFSS 2027 : Lecornu engage le 49.3, deux motions annonc\u00e9es \u00bb \u2014 prodpress.eu",
+      "ref": "https://www.prodpress.eu/plfss-2027-assemblee-8-decembre-2026/",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S30 \u2014 France 24 (AFP) \u2014 \u00ab Le gouvernement risque la censure pour le budget de la S\u00e9curit\u00e9 sociale \u00bb \u2014 france24.com",
+      "ref": "https://www.france24.com/fr/france/20261208-france-premier-49-3-attendu-assemblee-nationale-sur-budget-securite-sociale",
+      "fiabilite": 4,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S31 \u2014 TPE Actu \u2014 \u00ab PLFSS 2027 : prime Macron, cotisations, arr\u00eats maladie, les nouvelles propositions du 8 d\u00e9cembre \u00bb \u2014 tpeactu.fr",
+      "ref": "https://tpeactu.fr/2026/12/08/plfss-2027-8-decembre-mesures-entreprises/",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S32 \u2014 RFI \u2014 \u00ab Budget de la S\u00e9cu : S\u00e9bastien Lecornu d\u00e9gaine le 49.3, la gauche d\u00e9pose deux motions de censure \u00bb \u2014 rfi.fr",
+      "ref": "https://www.rfi.fr/fr/france/20261208-budget-de-la-s%C3%A9cu-s%C3%A9bastien-lecornu-d%C3%A9gaine-le-49-3-la-gauche-d%C3%A9pose-deux-motions-de-censure",
+      "fiabilite": 4,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S33 \u2014 L\u00e9gifrance \u2014 Constitution du 4 octobre 1958 (texte consolid\u00e9), articles 49 et 50 \u2014 legifrance.gouv.fr",
+      "ref": "https://www.legifrance.gouv.fr/contenu/constitution",
+      "fiabilite": 5,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S34 \u2014 Assembl\u00e9e nationale \u2014 \u00ab Compte rendu de la deuxi\u00e8me s\u00e9ance du mardi 08 d\u00e9cembre 2026 \u00bb \u2014 assemblee-nationale.fr",
+      "ref": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-mardi-08-decembre-2026",
+      "fiabilite": 5,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S35 \u2014 Vie-publique.fr \u2014 \u00ab L\u2019actualit\u00e9 des lois \u00bb (textes en discussion, 8 d\u00e9cembre 2026) \u2014 vie-publique.fr",
+      "ref": "https://www.vie-publique.fr/loi",
+      "fiabilite": 4,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S36 \u2014 France 24 (AFP) \u2014 \u00ab Jeu vid\u00e9o : avec 9 nominations, \u201cGTA VI\u201d vise un braquage aux Game Awards \u00bb \u2014 france24.com",
+      "ref": "https://www.france24.com/fr/info-en-continu/20261208-jeu-vid%C3%A9o-avec-9-nominations-gta-vi-vise-un-braquage-aux-game-awards",
+      "fiabilite": 4,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S37 \u2014 Wikip\u00e9dia (en) \u2014 \u00ab The Game Awards 2026 \u00bb \u2014 en.wikipedia.org",
+      "ref": "https://en.wikipedia.org/wiki/The_Game_Awards_2026",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S38 \u2014 IGN France \u2014 \u00ab Les nominations des Game Awards 2026 d\u00e9voil\u00e9es : GTA 6 en t\u00eate \u00bb \u2014 fr.ign.com",
+      "ref": "https://fr.ign.com/project-007/94022/les-nominations-des-game-awards-2026-devoilees-gta-6-en-tete",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S39 \u2014 L\u2019\u00c9claireur Fnac \u2014 \u00ab Les sorties jeux vid\u00e9o les plus attendues du mois de d\u00e9cembre 2026 \u00bb \u2014 leclaireur.fnac.com",
+      "ref": "https://leclaireur.fnac.com/selection/cp50160-les-sorties-jeux-video-les-plus-attendues-du-mois-de-decembre-2026/",
+      "fiabilite": 3,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S40 \u2014 UMGamer \u2014 \u00ab D\u00e9cembre 2026 : les principales sorties de jeux vid\u00e9o \u00bb \u2014 umgamer.com",
+      "ref": "https://umgamer.com/fr-fr/articles/decembre-2026-les-principales-sorties-de-jeux-video",
+      "fiabilite": 3,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S41 \u2014 AlloCin\u00e9 \u2014 \u00ab Au cin\u00e9ma le 9 d\u00e9cembre, ce sont les films \u00e0 voir \u00bb \u2014 allocine.fr",
+      "ref": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000234777.html",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S42 \u2014 Cinefil \u2014 \u00ab Sorties cin\u00e9ma de la semaine du 9 d\u00e9cembre 2026 : 18 films \u00bb \u2014 cinefil.com",
+      "ref": "https://www.cinefil.com/sorties-cinema-de-la-semaine/jour-09-12-2026",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S43 \u2014 NRmagazine \u2014 \u00ab Sorties cin\u00e9ma du 9 d\u00e9cembre : Jeunet, Honor\u00e9 et Laika \u00bb \u2014 nrmagazine.com",
+      "ref": "https://www.nrmagazine.com/sorties-cinema-du-9-decembre-jeunet-honore-et-laika-notre-selection/",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S44 \u2014 SensCritique \u2014 \u00ab Sorties du mercredi 9/12/2026 \u00bb (Wildwood) \u2014 senscritique.com",
+      "ref": "https://www.senscritique.com/films/sorties-cinema/2026/semaine/49",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S45 \u2014 20 minutes (Suisse) \u2014 \u00ab De Gaulle \u00e0 P\u00e9kin : le film fran\u00e7ais conquiert le public chinois \u00bb \u2014 20min.ch",
+      "ref": "https://www.20min.ch/fr/story/cinema-le-film-sur-le-general-de-gaulle-arrive-au-pays-de-mao-103681619",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S46 \u2014 Institut fran\u00e7ais de Chine \u2014 \u00ab La Bataille de Gaulle : l\u2019\u00c2ge de fer, en Chine \u00bb \u2014 faguowenhua.com",
+      "ref": "https://faguowenhua.com/event/la-bataille-de-gaulle-lage-de-fer-en-chine/",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S47 \u2014 Nature \u2014 \u00ab Fast-warming Arctic sets record for greenness in 2026 \u00bb \u2014 nature.com",
+      "ref": "https://www.nature.com/articles/d41586-026-04018-7",
+      "fiabilite": 5,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S48 \u2014 CIRES \u2014 \u00ab The Arctic is becoming greener and more fire-prone while its ocean waters are increasingly acidic \u00bb \u2014 cires.colorado.edu",
+      "ref": "https://cires.colorado.edu/news/arctic-becoming-greener-and-more-fire-prone-while-its-ocean-waters-are-increasingly-acidic",
+      "fiabilite": 4,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S49 \u2014 The Conversation \u2014 \u00ab Arctic saw record greening, worsening ocean acidification in 2026, including first extensively corrosive ocean basin \u00bb \u2014 theconversation.com",
+      "ref": "https://theconversation.com/arctic-saw-record-greening-worsening-ocean-acidification-in-2026-including-first-extensively-corrosive-ocean-basin-295593",
+      "fiabilite": 4,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S50 \u2014 Eos \u2014 \u00ab The 2026 Arctic Report Card Shows Regional Contrasts and Grim Milestones \u00bb \u2014 eos.org",
+      "ref": "https://eos.org/articles/the-2026-arctic-report-card-shows-regional-contrasts-and-grim-milestones",
+      "fiabilite": 4,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S51 \u2014 Business News Tunisie \u2014 \u00ab La NASA d\u00e9voile des images spectaculaires de l\u2019Univers (t\u00e9lescope Roman) \u00bb \u2014 businessnews.com.tn",
+      "ref": "https://businessnews.com.tn/2026/12/08/la-nasa-devoile-des-images-spectaculaires-de-lunivers-et-ouvre-une-fenetre-sur-ses-plus-grands-mysteres/1432746/",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S52 \u2014 BrightSurf \u2014 \u00ab Prostate cancer : targeting a stress adaptation pathway counteracts radiation resistance \u00bb \u2014 brightsurf.com",
+      "ref": "https://www.brightsurf.com/archive/2026/december",
+      "fiabilite": 2,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S53 \u2014 Climate Bonds \u2014 \u00ab Policy Watch, December 2026 \u00bb (\u00e9chec du Pacte d\u2019Antalya) \u2014 climatebonds.net",
+      "ref": "https://www.climatebonds.net/policy-watch-december-2026",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S54 \u2014 IRIS \u2014 \u00ab COP31 : un revers pour le climat, une victoire pour les \u00e9nergies fossiles \u00bb \u2014 iris-france.org",
+      "ref": "https://www.iris-france.org/cop31-un-revers-pour-le-climat-une-victoire-pour-les-energies-fossiles/",
+      "fiabilite": 4,
+      "maj": "01/12/2026"
+    },
+    {
+      "label": "S55 \u2014 LeGuideinfo \u2014 \u00ab Climat : l\u2019ONU veut des COP moins ponctuelles et plus efficaces \u00bb \u2014 leguideinfo.net",
+      "ref": "https://www.leguideinfo.net/2026/12/03/climat-lonu-veut-des-cop-moins-ponctuelles-et-plus-efficaces/",
+      "fiabilite": 3,
+      "maj": "03/12/2026"
+    },
+    {
+      "label": "S56 \u2014 CCNUCC (UNFCCC) \u2014 \u00ab Strengthening climate multilateralism for a new era of delivery \u00bb (d\u00e9claration S. Stiell) \u2014 unfccc.int",
+      "ref": "https://unfccc.int/news/strengthening-climate-multilateralism-for-a-new-era-of-delivery-statement-from-un-climate-change",
+      "fiabilite": 5,
+      "maj": "03/12/2026"
+    },
+    {
+      "label": "S57 \u2014 Weathernews \u2014 \u00ab COP31 : qu\u2019a-t-on d\u00e9cid\u00e9 et que reste-t-il en suspens ? \u00bb \u2014 weathernews.com",
+      "ref": "https://weathernews.com/news/fr/global/2026/12/03/climate-885/",
+      "fiabilite": 3,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S58 \u2014 Techniques de l\u2019Ing\u00e9nieur \u2014 \u00ab \u00c0 la COP31, les efforts climatiques plient face au lobby du p\u00e9trole \u00bb \u2014 techniques-ingenieur.fr",
+      "ref": "https://www.techniques-ingenieur.fr/actualite/articles/a-la-cop-31-les-efforts-climatiques-plient-face-au-lobby-du-petrole-166747/",
+      "fiabilite": 3,
+      "maj": "01/12/2026"
+    },
+    {
+      "label": "S59 \u2014 France 24 (AFP) \u2014 \u00ab Macron veut doter la France d\u2019un nouveau programme nucl\u00e9aire d\u2019ampleur \u00bb \u2014 france24.com",
+      "ref": "https://www.france24.com/fr/info-en-continu/20261208-macron-va-donner-le-coup-d-envoi-du-nouveau-programme-nucl%C3%A9aire-en-france",
+      "fiabilite": 4,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S60 \u2014 France 24 \u2014 \u00ab La France obtient de la Commission europ\u00e9enne le financement de son programme nucl\u00e9aire \u00bb \u2014 france24.com",
+      "ref": "https://www.france24.com/fr/france/20261208-co%C3%BBt-financement-prix-ce-que-contient-nouveau-programme-nucl%C3%A9aire-epr2-france",
+      "fiabilite": 4,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S61 \u2014 France 3 R\u00e9gions \u2014 \u00ab La centrale nucl\u00e9aire de Nogent-sur-Seine officiellement retenue par l\u2019\u00c9lys\u00e9e pour deux EPR2 \u00bb \u2014 france3-regions.franceinfo.fr",
+      "ref": "https://france3-regions.franceinfo.fr/grand-est/aube/la-centrale-nucleaire-de-nogent-sur-seine-officiellement-retenue-par-l-elysee-pour-accueillir-deux-nouveaux-reacteurs-epr2-3462632.html",
+      "fiabilite": 4,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S62 \u2014 Ville de Nogent-sur-Seine \u2014 \u00ab Deux nouveaux r\u00e9acteurs EPR2 \u00e0 Nogent-sur-Seine \u00bb \u2014 nogentsurseine.fr",
+      "ref": "https://www.nogentsurseine.fr/actualites/deux-nouveaux-reacteurs-epr2-nogent-sur-seine",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S63 \u2014 R\u00e9gion Grand Est \u2014 Communiqu\u00e9 de presse \u00ab Le chantier du si\u00e8cle \u00bb (PDF) \u2014 grandest.fr",
+      "ref": "https://www.grandest.fr/wp-content/uploads/2026/12/cp-epr2-08122026.pdf",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S64 \u2014 France-Vote \u2014 \u00ab Sondages pr\u00e9sidentielle 2027 \u2014 d\u00e9cembre 2026 \u00bb \u2014 france-vote.fr",
+      "ref": "https://www.france-vote.fr/sondages",
+      "fiabilite": 3,
+      "maj": "03/12/2026"
+    },
+    {
+      "label": "S65 \u2014 Observatoire 2027 \u2014 \u00ab Sondages de la pr\u00e9sidentielle 2027 \u00bb (moyenne 30 jours) \u2014 observatoire2027.fr",
+      "ref": "https://observatoire2027.fr/sondages/",
+      "fiabilite": 3,
+      "maj": "03/12/2026"
+    },
+    {
+      "label": "S66 \u2014 France Inter \u2014 \u00ab Budget, le RN pr\u00e9pare d\u00e9j\u00e0 l\u2019alternance \u00bb (\u00e9dito de Patrick Cohen) \u2014 radiofrance.fr",
+      "ref": "https://www.radiofrance.fr/franceinter/podcasts/l-edito-politique/l-edito-politique-du-mardi-08-decembre-2026-4665153",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S67 \u2014 Boursorama (AFP) \u2014 \u00ab La paralysie budg\u00e9taire guette \u00e0 nouveau les \u00c9tats-Unis \u00bb \u2014 boursorama.com",
+      "ref": "https://www.boursorama.com/actualite-economique/actualites/la-paralysie-budgetaire-guette-a-nouveau-les-etats-unis-95459687a38353131ab4a9a5ea8c7a28",
+      "fiabilite": 4,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S68 \u2014 AP \u2014 \u00ab Rep. Ocasio-Cortez announces 2028 campaign to replace Sen. Schumer \u00bb \u2014 apnews.com",
+      "ref": "https://apnews.com/article/alexandria-ocasiocortez-schumer-progressive-2028-senate-aoc-0f3eb6e13ac03d44ccf60da3d29a751c",
+      "fiabilite": 5,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S69 \u2014 AP \u2014 \u00ab The Latest: AOC\u2019s Senate run creates void in 2028 presidential race \u00bb \u2014 apnews.com",
+      "ref": "https://apnews.com/article/president-donald-trump-congress-democrats-c8614fe35c78ba7f54b6bd28c1cd306c",
+      "fiabilite": 5,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S70 \u2014 Journal de Montr\u00e9al \u2014 \u00ab \u00c9tats-Unis : faille de cybers\u00e9curit\u00e9 dans un outil de paiement \u00bb \u2014 journaldemontreal.com",
+      "ref": "https://www.journaldemontreal.com/monde/etats-unis/archives/2026/12/08",
+      "fiabilite": 2,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S71 \u2014 Axios \u2014 \u00ab Supreme Court grapples with proof-of-citizenship laws, voter purges \u00bb \u2014 axios.com",
+      "ref": "https://www.axios.com/top/2026/12/08",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S72 \u2014 UPI \u2014 \u00ab Ocasio-Cortez announces bid to succeed Schumer in Senate \u00bb \u2014 upi.com",
+      "ref": "https://www.upi.com/Top_News/US/2026/12/08/ocasio-cortez-announces-senate-campaign-schumer/9601796741227/",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S73 \u2014 Euronews (AP) \u2014 \u00ab Le boom des exportations chinoises soutient l\u2019\u00e9conomie malgr\u00e9 la demande int\u00e9rieure en berne \u00bb \u2014 fr.euronews.com",
+      "ref": "https://fr.euronews.com/2026/12/08/le-boom-des-exportations-chinois-soutient-leconomie-malgre-la-demande-interieure-en-berne",
+      "fiabilite": 4,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S74 \u2014 RFI \u2014 \u00ab Xi Jinping dit au Premier ministre polonais que les diff\u00e9rends entre Chine et Europe sont \u201ctemporaires\u201d \u00bb \u2014 rfi.fr",
+      "ref": "https://www.rfi.fr/fr/en-bref/20261208-xi-jinping-dit-au-premier-ministre-polonais-que-les-diff%C3%A9rends-entre-chine-et-europe-sont-temporaires",
+      "fiabilite": 4,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S75 \u2014 China Daily Brief \u2014 \u00ab Daily Brief, Tuesday, December 8, 2026 \u00bb (offensive antitrust SAMR) \u2014 chinadailybrief.com",
+      "ref": "https://chinadailybrief.com/daily-brief/2026-12-08",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S76 \u2014 City News Service \u2014 \u00ab Daily Buzz: 8 December 2026 \u00bb (agenda 2027 : demande int\u00e9rieure et emploi) \u2014 citynewsservice.cn",
+      "ref": "https://www.citynewsservice.cn/articles/china-biz-buzz/daily-buzz/daily-buzz-8-december-2026-xm5goxrk",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S77 \u2014 Kremlin \u2014 \u00ab Meeting on preparations for the Results of the Year with Vladimir Putin programme \u00bb \u2014 en.kremlin.ru",
+      "ref": "http://en.kremlin.ru/events/president/news/81481",
+      "fiabilite": 5,
+      "maj": "07/12/2026"
+    },
+    {
+      "label": "S78 \u2014 La Presse \u2014 \u00ab Cinq sujets \u00e0 suivre lors de la conf\u00e9rence de presse annuelle de Vladimir Poutine \u00bb \u2014 lapresse.ca",
+      "ref": "https://www.lapresse.ca/international/europe/2026-12-08/cinq-sujets-a-suivre-lors-de-la-conference-de-presse-annuelle-de-vladimir-poutine.php",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S79 \u2014 Boursorama (AFP) \u2014 \u00ab Russie : Ukraine, Donald Trump, inflation... les points \u00e0 surveiller lors de la conf\u00e9rence de presse annuelle de Vladimir Poutine \u00bb \u2014 boursorama.com",
+      "ref": "https://www.boursorama.com/actualite-economique/actualites/russie-ukraine-donald-trump-inflation-les-points-a-surveiller-lors-de-la-conference-de-presse-annuelle-de-vladimir-poutine-5266ebfa43e4775ed63ab3ee23d80b93",
+      "fiabilite": 4,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S80 \u2014 TV5MONDE \u2014 \u00ab \u201cPas de menace pour la population\u201d : tout savoir sur l\u2019incendie sur un site nucl\u00e9aire en Russie \u00bb \u2014 information.tv5monde.com",
+      "ref": "https://information.tv5monde.com/pays/russie-federation-de",
+      "fiabilite": 3,
+      "maj": "04/12/2026"
+    },
+    {
+      "label": "S81 \u2014 Euronews \u2014 \u00ab Au moins trois morts et treize bless\u00e9s apr\u00e8s une frappe russe dans le centre de l\u2019Ukraine \u00bb \u2014 fr.euronews.com",
+      "ref": "https://fr.euronews.com/2026/12/08/frappe-russe-au-moins-trois-morts-et-13-blesses-dans-le-centre-de-lukraine",
+      "fiabilite": 4,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S82 \u2014 \u00c9tat-major des Forces de d\u00e9fense ukrainiennes \u2014 \u00ab Situation update as of 8 a.m., December 8, 2026 \u00bb \u2014 zsu.gov.ua",
+      "ref": "https://www.zsu.gov.ua/en/news/situation-update-as-of-8-am-december-8-2026",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S83 \u2014 20 Minutes \u2014 \u00ab Guerre en Ukraine : offensives, frappes en profondeur... Kiev reprend des couleurs face \u00e0 la Russie sur le front \u00bb \u2014 20minutes.fr",
+      "ref": "https://www.20minutes.fr/monde/ukraine/4268478-20261208-guerre-ukraine-offensives-frappes-profondeur-kiev-reprend-couleurs-face-russie-front",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S84 \u2014 20 Minutes (direct) \u2014 \u00ab Guerre en Ukraine : des militaires am\u00e9ricains, ukrainiens et europ\u00e9ens r\u00e9unis \u00e0 Bruxelles \u201cdans les prochains jours\u201d \u00bb \u2014 20minutes.fr",
+      "ref": "https://www.20minutes.fr/monde/ukraine/4268559-20261208-direct-guerre-ukraine-zelensky-juge-washington-peut-obtenir-russie-fin-conflit",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S85 \u2014 RFI (AFP) \u2014 \u00ab L\u2019Afghanistan accuse le Pakistan d\u2019avoir tu\u00e9 trois membres de ses forces de s\u00e9curit\u00e9 dans un bombardement \u00bb \u2014 rfi.fr",
+      "ref": "https://www.rfi.fr/fr/asie-pacifique/20261208-afghanistan-kaboul-accuse-le-pakistan-d-avoir-tu%C3%A9-trois-membres-de-ses-forces-de-s%C3%A9curit%C3%A9-dans-une-frappe",
+      "fiabilite": 4,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S86 \u2014 NewsCura (Al Jazeera) \u2014 \u00ab UN Security Council demands end to attacks on hospitals in war \u00bb \u2014 newscura.com",
+      "ref": "https://newscura.com/us/timeline/2026-12-08",
+      "fiabilite": 2,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S87 \u2014 RTS \u2014 \u00ab Ligue des champions : tous les r\u00e9sum\u00e9s du mardi 8 d\u00e9cembre \u00bb \u2014 rts.ch",
+      "ref": "https://www.rts.ch/sport/football/2026/article/ligue-des-champions-tous-les-resumes-du-mardi-8-decembre-29441839.html",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S88 \u2014 Sport News Africa \u2014 \u00ab En direct : le fil du sport africain, mardi 8 d\u00e9cembre 2026 \u00bb \u2014 sportnewsafrica.com",
+      "ref": "https://sportnewsafrica.com/actualites/en-direct-fil-sport-africain-8-decembre-2026/",
+      "fiabilite": 2,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S89 \u2014 F\u00e9d\u00e9ration europ\u00e9enne de handball \u2014 \u00ab France \u2013 Pologne 30:17 \u00bb (Women\u2019s EHF EURO 2026) \u2014 history.eurohandball.com",
+      "ref": "https://history.eurohandball.com/ech/women/2026/match/1/026/France+-+Poland",
+      "fiabilite": 4,
+      "maj": "05/12/2026"
+    },
+    {
+      "label": "S90 \u2014 FF Handball \u2014 \u00ab EdFF : les Bleues rentrent parfaitement dans leur Euro ! \u00bb \u2014 ffhandball.fr",
+      "ref": "https://www.ffhandball.fr/actualite/equipe-de-france/edff-les-bleues-rentrent-parfaitement-dans-leur-euro/",
+      "fiabilite": 4,
+      "maj": "05/12/2026"
+    },
+    {
+      "label": "S91 \u2014 SBS Fran\u00e7ais \u2014 \u00ab Journal des sports du 08/12/2026 : Manchester gagne enfin ! \u00bb \u2014 sbs.com.au",
+      "ref": "https://www.sbs.com.au/language/french/fr/podcast-episode/journal-des-sports-du-08-12-2026-manchester-gagne-enfin/tmijs0ic3",
+      "fiabilite": 2,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S92 \u2014 Mediaterran\u00e9e \u2014 \u00ab L\u2019incendie d\u2019une r\u00e9sidence seniors \u00e0 Perpignan fait un mort et 85 \u00e9vacu\u00e9s \u00bb \u2014 mediaterranee.com",
+      "ref": "https://www.mediaterranee.com/0822026-lincendie-dune-residence-seniors-perpignan-fait-un-mort-et-85-evacues.html",
+      "fiabilite": 2,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S93 \u2014 Hospimedia \u2014 \u00ab \u00c9dition du 2026-12-08 \u00bb \u2014 hospimedia.fr",
+      "ref": "https://www.hospimedia.fr/edition-quotidienne/2026-12-08",
+      "fiabilite": 3,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S94 \u2014 Site-Meteo.fr \u2014 \u00ab Bulletin m\u00e9t\u00e9o du mardi 8 d\u00e9cembre 2026 : froid hivernal et grisaille g\u00e9n\u00e9ralis\u00e9e \u00bb \u2014 site-meteo.fr",
+      "ref": "https://www.site-meteo.fr/bulletin",
+      "fiabilite": 2,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S95 \u2014 Pluviometrie.com \u2014 \u00ab Bulletin pluviom\u00e9trie du 08/12/2026 \u00e0 16h00 : un pic local est rep\u00e9r\u00e9 en Occitanie \u00bb \u2014 pluviometrie.com",
+      "ref": "https://pluviometrie.com/bulletins-pluviometrie/2026-12-08-16h00-un-pic-local-est-repere-en-occitanie-b20261208t150000z",
+      "fiabilite": 2,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S96 \u2014 Path\u00e9 \u2014 \u00ab Les films de d\u00e9cembre 2026 \u00e0 voir au cin\u00e9ma \u00bb (Ast\u00e9rix \u2013 Le Royaume de Nubie, sorti le 2 d\u00e9cembre) \u2014 pathe.fr",
+      "ref": "https://www.pathe.fr/actualites/les-films-de-decembre-2026-a-voir-au-cinema",
+      "fiabilite": 3,
+      "maj": "10/11/2026"
+    }
+  ],
+  "hors_chapitres": [
+    "1. Ligue des champions : le PSG a \u00e9t\u00e9 tenu en \u00e9chec 1-1 \u00e0 Aston Villa, tandis que le FC Barcelone a battu Manchester City gr\u00e2ce \u00e0 un but de Raphinha (S87).",
+    "2. Toujours en C1 : Kevin De Bruyne a offert la victoire de Naples contre Bruges (2-1), la Roma et le Sporting CP se sont neutralis\u00e9s (0-0), et Zini a sign\u00e9 un doubl\u00e9 pour arracher le nul de l\u2019AEK face \u00e0 Galatasaray (S88).",
+    "3. Euro f\u00e9minin de handball : les Bleues ont domin\u00e9 la Pologne 30-17 samedi \u00e0 Katowice pour leur entr\u00e9e en lice, avant de retrouver les \u00eeles F\u00e9ro\u00e9 lundi soir au programme du groupe E (S89)(S90).",
+    "4. Football anglais : \u00ab Manchester gagne enfin \u00bb, titre le journal de SBS, dont l\u2019entra\u00eeneur de Manchester United Mauricio Pochettino accuse la Premier League de traiter les joueurs comme des \u00ab robots \u00bb apr\u00e8s les reproches du d\u00e9fenseur Leny Yoro sur un \u00e9chauffement raccourci (S91).",
+    "5. Perpignan : un incendie dans une r\u00e9sidence seniors a fait un mort et 85 \u00e9vacu\u00e9s mardi matin (S92).",
+    "6. Ordre national du M\u00e9rite : de nombreux acteurs sanitaires et sociaux se sont distingu\u00e9s dans la promotion publi\u00e9e mardi (S93).",
+    "7. Aide \u00e0 mourir : une s\u00e9rie de propositions vise \u00e0 pr\u00e9server les droits des infirmiers dans le dispositif fran\u00e7ais (S93).",
+    "8. Ehpad : le concept de \u00ab r\u00e9versibilit\u00e9 \u00bb d\u00e9fend l\u2019id\u00e9e d\u2019un h\u00e9bergement temporaire en \u00e9tablissement pour tous, \u00e0 charge r\u00e9versible (S93).",
+    "9. M\u00e9t\u00e9o : la France vit un froid hivernal avec une grisaille g\u00e9n\u00e9ralis\u00e9e, et un pic pluviom\u00e9trique local a \u00e9t\u00e9 rep\u00e9r\u00e9 en Occitanie (S94)(S95).",
+    "10. \u00c0 l\u2019Assembl\u00e9e nationale, l\u2019examen des propositions de loi du jour a port\u00e9 notamment sur les moyens de l\u2019Agence de gestion et de recouvrement des avoirs saisis et confisqu\u00e9s, avec la destruction ou la revente anticip\u00e9e des biens saisis, v\u00e9hicules et crypto-actifs compris (S35)."
+  ]
+}
