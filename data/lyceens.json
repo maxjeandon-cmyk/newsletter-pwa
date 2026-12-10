@@ -1,5 +1,5 @@
 {
-  "maj": "08/12/2026 05:20",
+  "maj": "10/12/2026 10:31",
   "titre": "Révolte lycéenne — France 2026",
   "intro": "Mouvement lycéen et étudiant : blocus des lycées, revendications sur les moyens de l'éducation, réponse du gouvernement. Quatre lectures ici : la chronique « Version des Lycéens » (le fil jour après jour, écrit du point de vue des élèves, chapitres transverses en fin de fil), la « Version du gouvernement », les « Faits multisources » (les seules informations corroborées par plusieurs médias indépendants) et la « Chronologie résumée » des jalons.",
   "note": "Badge ✅ vérifié : information corroborée par au moins deux médias indépendants. Badge ⚠️ non vérifié : une seule source à ce stade — une piste, pas un fait. Les déclarations sont attribuées à leurs auteurs, jamais reformulées.",
@@ -19,6 +19,21 @@
     "Mercredi 7 octobre (lendemain de l'acte III) : cours perturbés dans 459 lycées ; usage des grenades assourdissantes suspendu ; le policier auteur du tir tendu au visage d un élève est mis en examen ; à Lens, la mère du lycéen amputé annonce porter plainte ; Laurent Nuñez juge « excessif » de parler de répression policière."
   ],
   "version_gouvernement": [
+    {
+      "id": "amxhcxqoz-d62c",
+      "date": "09/12/2026",
+      "titre": "Colère lycéenne et étudiante : plus de 1 000 élèves ont été exclus définitivement de leur établissement depuis le début…",
+      "texte": "Plus de 1 000 élèves ont été exclus de leur établissement d’étude depuis le début du mouvement lycéen et étudiant, a annoncé le ministre de l’Éducation nationale Édouard Geffray mercredi 9 décembre. …",
+      "source": "20 minutes / Europe 1 / Ouest-France / La Croix",
+      "sources": [
+        "20 minutes",
+        "Europe 1",
+        "Ouest-France",
+        "La Croix"
+      ],
+      "url": "https://www.ouest-france.fr/education/colere-lyceenne-et-etudiante-plus-de-1-000-eleves-ont-ete-exclus-definitivement-de-leur-etablissement-depuis-le-debut-du-mouvement-3c892422-f3f3-11f1-9da8-b471bf7a4477?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "verifie": true
+    },
     {
       "id": "amxe6xygz-b5hg",
       "date": "07/12/2026",
@@ -181,21 +196,6 @@
       ],
       "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-mobilisation-lyceenne-ce-que-je-refuse-dans-la-reponse-apportee-par-le-gouvernement-c-est-le-mensonge-declare-laurence-garnier-senatrice-lr-et-porte-parole-de-bruno-retailleau_VN-202611150439.html",
       "verifie": true
-    },
-    {
-      "id": "amweuzxhb-8nuk",
-      "date": "13/11/2026",
-      "titre": "Mobilisation lycéenne : les proviseurs appelés à se rassembler pour dire non à la violence",
-      "texte": "Appelés à se réunir devant leur établissement, ce vendredi 13 novembre, certains proviseurs se rendront devant les rectorats. Entre menaces et dégradations, le syndicat des proviseurs SNPDEN veut tir…",
-      "source": "Europe 1 / France 24 / Libération / Le Figaro",
-      "sources": [
-        "Europe 1",
-        "France 24",
-        "Libération",
-        "Le Figaro"
-      ],
-      "url": "https://www.europe1.fr/societe/mobilisation-lyceenne-les-proviseurs-appeles-a-se-rassembler-pour-dire-non-a-la-violence-1228739?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-      "verifie": true
     }
   ],
   "faits": [
@@ -271,35 +271,6 @@
         "franceinfo"
       ],
       "url": "https://www.europe1.fr/societe/blocus-des-lycees-a-chelles-une-situation-chaotique-les-parents-desempares-face-a-une-telle-violence-1224452?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-      "verifie": true
-    },
-    {
-      "id": "amw9wtzu0-5l6m",
-      "date": "10/11/2026",
-      "titre": "\"On ne rentrera jamais dans une salle avec l'extrême droite\": la première réunion du comité de réforme Parcoursup tourn…",
-      "texte": "Les responsables syndicaux ont quitté ce lundi 9 novembre la première réunion du comité de réforme de Parcoursup, dénonçant notamment la présence du syndicat étudiant UNI, qui se présente comme le \"p…",
-      "source": "20 minutes / BFMTV / Libération / La Croix / Mediapart",
-      "sources": [
-        "20 minutes",
-        "BFMTV",
-        "Libération",
-        "La Croix",
-        "Mediapart"
-      ],
-      "url": "https://www.bfmtv.com/societe/education/on-ne-rentrera-jamais-dans-une-salle-avec-l-extreme-droite-la-premiere-reunion-du-comite-de-reforme-parcoursup-tourne-court_AD-202611091008.html",
-      "verifie": true
-    },
-    {
-      "id": "amwb6xs0r-a7i1",
-      "date": "10/11/2026",
-      "titre": "En marge d’un blocus à Aulnay-sous-Bois, un lycéen dénudé pendant son interpellation",
-      "texte": "Jeudi 5 novembre, en Seine-Saint-Denis, un élève de 15 ans a été embarqué au commissariat sans chaussures ni pantalon.",
-      "source": "franceinfo / Libération",
-      "sources": [
-        "franceinfo",
-        "Libération"
-      ],
-      "url": "https://www.liberation.fr/societe/police-justice/en-marge-dun-blocus-a-aulnay-sous-bois-un-lyceen-denude-pendant-son-interpellation-20261110_WQMYZB2Q3RDUVEZ7G6CIVV4IBE/",
       "verifie": true
     }
   ],
