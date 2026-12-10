@@ -2,8 +2,8 @@
   "titre": "La version des lycéens — chronique de la révolte lycéenne 2026",
   "intro": "Chronique narrative du mouvement lycéen et étudiant de l'automne 2026, écrite du point de vue des élèves : de l'amorce de Créteil au dernier acte en date, le fil s'allonge d'un relevé automatique toutes les six heures, et les chapitres transverses — la voix de l'intérieur, les revendications mot à mot, la répression, la machine gouvernementale, la longue durée, le lexique, les figures — viennent fermer le fil. Sources : la presse au plus près du mouvement — Le Média, Blast, L'Humanité, Mediapart — et la voix des réseaux en direct : les fils Reddit (r/etudiants, r/enseignants, r/france), les serveurs Discord du mouvement ; les fils TikTok, Snapchat et Instagram restent en vitrine, repris dès qu'un post ou un commentaire y est cité ; Wikipédia en colonne vertébrale factuelle.",
   "note": "Méthode : chaque paragraphe cite ses sources. Les paragraphes marqués « auto » sont des relevés bruts ajoutés par le pipeline toutes les 6 h (faits sourcés, sans réécriture) ; la rédaction narrative approfondie est assurée lors des éditions de la newsletter. Badge ✅ (corroboré par au moins deux médias distincts) et ⚠️ (une seule source) : ces distinctions s'appliquent aux relevés automatiques.",
-  "maj": "07/12/2026",
-  "totalParagraphes": 216,
+  "maj": "10/12/2026",
+  "totalParagraphes": 217,
   "chapitres": [
     {
       "id": "c1",
@@ -404,10 +404,18 @@
       "titre": "Le fil continue — 7 décembre 2026",
       "paragraphes": 1,
       "octets": 898
+    },
+    {
+      "id": "c51",
+      "fichier": "chapitres/51.json",
+      "periode": "10 décembre 2026 — suivi de la journée",
+      "titre": "Le fil continue — 10 décembre 2026",
+      "paragraphes": 1,
+      "octets": 962
     }
   ],
   "releveSigs": [
-    "cartons|livre|matraqu|rassemb#130"
+    "enseign|mayotte|suspend#"
   ],
   "sections": [
     {
@@ -760,6 +768,14 @@
           "octets": 898
         },
         {
+          "id": "c51",
+          "fichier": "chapitres/51.json",
+          "periode": "10 décembre 2026 — suivi de la journée",
+          "titre": "Le fil continue — 10 décembre 2026",
+          "paragraphes": 1,
+          "octets": 962
+        },
+        {
           "id": "c10",
           "fichier": "chapitres/10.json",
           "periode": "Chronique transverse — réseaux, voix et ressentis",
@@ -818,12 +834,12 @@
       ]
     }
   ],
-  "releveDate": "2026-12-07T13:12:47.277Z",
-  "releveCompteur": 66,
+  "releveDate": "2026-12-10T09:31:37.134Z",
+  "releveCompteur": 67,
   "chapitreJour": {
-    "id": "c50",
-    "fichier": "chapitres/50.json",
-    "date": "07/12/2026"
+    "id": "c51",
+    "fichier": "chapitres/51.json",
+    "date": "10/12/2026"
   },
   "discordInvites": {}
 }
