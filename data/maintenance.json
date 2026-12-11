@@ -1,6 +1,6 @@
 {
-  "date": "10/12/2026",
-  "heure": "09:31",
+  "date": "11/12/2026",
+  "heure": "07:35",
   "relevesOng": {
     "rafraichis": 9,
     "echecs": 1,
@@ -9,14 +9,14 @@
   "lyceens": {
     "nouvelles": 1,
     "fusionnees": 0,
-    "moissonnes": 8,
+    "moissonnes": 6,
     "total": 17,
     "publie": true
   },
   "etudiants": {
     "items": 1,
     "ajoutes": 1,
-    "chapitre": "c51",
+    "chapitre": "c52",
     "nouveauChapitre": true,
     "publie": true
   },
@@ -24,12 +24,12 @@
     {
       "nom": "validate-latest.js",
       "ok": true,
-      "detail": "\n[Cohérence]\n  ✅ date dans le HTML — recherche de « 07/12/2026 »\n\n48/48 contrôles passés (format 14 chapitres)\nÉdition conforme — publication validée. 🌱\n\nToutes les éditions récentes sont conformes. 🌱"
+      "detail": "\n[Cohérence]\n  ✅ date dans le HTML — recherche de « 08/12/2026 »\n\n48/48 contrôles passés (format 14 chapitres)\nÉdition conforme — publication validée. 🌱\n\nToutes les éditions récentes sont conformes. 🌱"
     },
     {
       "nom": "check-site.js",
       "ok": true,
-      "detail": "=== check-site ===\nℹ️  latest.json : 74 édition(s), plus récente 2026-12-09\nℹ️  édition 2026-12-09 : JSON OK, HTML 96956 octets, structure OK\nℹ️  site public joignable (1461 octets)\n\nSite et édition conformes. 🌱"
+      "detail": "=== check-site ===\nℹ️  latest.json : 75 édition(s), plus récente 2026-12-10\nℹ️  édition 2026-12-10 : JSON OK, HTML 70384 octets, structure OK\nℹ️  site public joignable (1461 octets)\n\nSite et édition conformes. 🌱"
     },
     {
       "nom": "sonde notifications",
@@ -44,7 +44,7 @@
     {
       "nom": "lyceens.js",
       "ok": true,
-      "detail": "1 nouvelle(s) info, 0 fusionnée(s) sur 8 moissonnée(s) — 17 au total"
+      "detail": "1 nouvelle(s) info, 0 fusionnée(s) sur 6 moissonnée(s) — 17 au total"
     },
     {
       "nom": "etudiants.js",
