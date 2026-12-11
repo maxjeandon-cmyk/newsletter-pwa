@@ -1,5 +1,5 @@
 {
-  "maj": "10/12/2026 10:31",
+  "maj": "11/12/2026 08:36",
   "titre": "Révolte lycéenne — France 2026",
   "intro": "Mouvement lycéen et étudiant : blocus des lycées, revendications sur les moyens de l'éducation, réponse du gouvernement. Quatre lectures ici : la chronique « Version des Lycéens » (le fil jour après jour, écrit du point de vue des élèves, chapitres transverses en fin de fil), la « Version du gouvernement », les « Faits multisources » (les seules informations corroborées par plusieurs médias indépendants) et la « Chronologie résumée » des jalons.",
   "note": "Badge ✅ vérifié : information corroborée par au moins deux médias indépendants. Badge ⚠️ non vérifié : une seule source à ce stade — une piste, pas un fait. Les déclarations sont attribuées à leurs auteurs, jamais reformulées.",
@@ -200,6 +200,19 @@
   ],
   "faits": [
     {
+      "id": "amxio9cjy-25z6",
+      "date": "10/12/2026",
+      "titre": "«Non, je ne vais pas arrêter de me mobiliser» : à Marseille, la journée en garde à vue d’Eustache, figure du mouvement …",
+      "texte": "Cet élève du lycée Montgrand, qui avait déjà été exclu définitivement de son établissement mardi, a été arrêté chez ses parents ce jeudi matin. Un rassemblement a eu lieu devant le commissariat, d’où…",
+      "source": "Mediapart / Libération",
+      "sources": [
+        "Mediapart",
+        "Libération"
+      ],
+      "url": "https://www.liberation.fr/societe/education/mobilisation-de-la-jeunesse-eustache-lune-des-figures-du-mouvement-lyceen-a-marseille-place-en-garde-a-vue-20261210_XFGGB2SAHFFM5DU2OXC6JMK7PM/",
+      "verifie": true
+    },
+    {
       "id": "amwxivyf5-7ntm",
       "date": "26/11/2026",
       "titre": "Prix Goncourt des lycéens 2026 : Lilia Hassaine récompensée pour « JE », Charlotte Brontë revisitée après #MeToo",
@@ -258,19 +271,6 @@
         "La Croix"
       ],
       "url": "https://www.bfmtv.com/police-justice/video-on-vient-tot-pour-verifier-voir-s-il-n-y-a-pas-du-materiel-qui-serait-stocke-mortiers-incendies-au-c-ur-des-violences-dans-les-lycees_VN-202611130845.html",
-      "verifie": true
-    },
-    {
-      "id": "amwcnqaa5-joza",
-      "date": "11/11/2026",
-      "titre": "Blocus des lycées : à Chelles, une situation chaotique, les parents désemparés face à une telle violence",
-      "texte": "Depuis 48 heures, les actes de violence envers le corps enseignant et les représentants de l'État prennent de l'ampleur. Face à la situation, les parents se disent désemparés et inquiets pour leurs e…",
-      "source": "Europe 1 / franceinfo",
-      "sources": [
-        "Europe 1",
-        "franceinfo"
-      ],
-      "url": "https://www.europe1.fr/societe/blocus-des-lycees-a-chelles-une-situation-chaotique-les-parents-desempares-face-a-une-telle-violence-1224452?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
       "verifie": true
     }
   ],
