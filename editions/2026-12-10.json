@@ -1,0 +1,394 @@
+{
+  "date": "2026-12-10",
+  "genere_le": "2026-12-11T01:26:50.761Z",
+  "html": "editions/2026-12-10.html",
+  "resume_executif": [
+    "IA : les agents passent en production \u2014 Anthropic g\u00e9n\u00e9ralise Claude Duet dans plus de 150 pays, Google d\u00e9ploie Gemini Transcribe jusqu'\u00e0 93 langues et ouvre Gemini Enterprise aux mod\u00e8les rivaux, et Emmanuel Macron appelle l'Europe \u00e0 \u00ab faire bloc \u00bb derri\u00e8re Mistral AI, \u00ab bien public europ\u00e9en \u00bb (S1)(S2)(S4).",
+    "Spatial : la nuit a ouvert sur une Longue Marche 4B chinoise partie de Jiuquan \u00e0 0 h 25 heure de Paris et attend un Falcon 9 pour le NRO depuis Vandenberg, pendant que la NASA cible le 28 d\u00e9cembre pour la sortie du SLS d'Artemis III et officialise avec l'Italie le premier habitat lunaire habit\u00e9 (S10)(S12)(S13).",
+    "\u00c9conomie : la Fed a relev\u00e9 son taux \u00e0 4,00-4,25 % et en promet d'autres, l'Europe a fini la journ\u00e9e en nette baisse, et l'\u00c9tat a sign\u00e9 avec ADP le m\u00e9gacontrat de Roissy pendant que le budget 2027 s'arrache au S\u00e9nat (S17)(S18)(S19)(S22).",
+    "Politique fran\u00e7aise : le RN \u00e9carte la censure et joue les faiseurs de roi sur le budget, le gouvernement rouvre le dossier des dates de la pr\u00e9sidentielle, et Mediapart accable Jean-Luc M\u00e9lenchon \u00e0 cinq mois du scrutin (S19)(S21)(S22).",
+    "G\u00e9opolitique : Vladimir Poutine refuse de dater la fin de la guerre, la Knesset s'appr\u00eate \u00e0 remplacer Benjamin Netanyahu par Gadi Eisenkot, et la Chambre am\u00e9ricaine \u00e9vite le shutdown \u00e0 344 voix \u2014 le S\u00e9nat doit trancher vendredi (S6)(S36)(S37)."
+  ],
+  "chapitres": [
+    {
+      "id": "intelligence-artificielle",
+      "emoji": "\ud83e\udd16",
+      "nom": "Intelligence artificielle",
+      "resume": "Les agents sortent du laboratoire : Anthropic g\u00e9n\u00e9ralise Claude Duet dans plus de 150 pays, Google d\u00e9ploie deux mod\u00e8les de transcription jusqu'\u00e0 93 langues et ouvre Gemini Enterprise aux mod\u00e8les rivaux, pendant qu'une enqu\u00eate in\u00e9dite aupr\u00e8s de 490 074 utilisateurs dresse la carte mondiale des attentes. En France, Emmanuel Macron appelle l'Europe \u00e0 \u00ab faire bloc \u00bb derri\u00e8re Mistral AI, \u00ab bien public europ\u00e9en \u00bb, et \u00e0 un \u00ab effort existentiel \u00bb pour les arm\u00e9es."
+    },
+    {
+      "id": "spatial",
+      "emoji": "\ud83d\ude80",
+      "nom": "Spatial",
+      "resume": "La journ\u00e9e a ouvert sur une Longue Marche 4B chinoise partie de Jiuquan \u00e0 0 h 25 heure de Paris et attendait un Falcon 9 pour le Bureau national de reconnaissance am\u00e9ricaine depuis Vandenberg. La NASA cible le 28 d\u00e9cembre pour la sortie du SLS d'Artemis III, l'Italie officialise le premier habitat lunaire habit\u00e9, et l'ESA aborde le rendez-vous de ses grandes d\u00e9cisions de d\u00e9cembre."
+    },
+    {
+      "id": "economie-pour-les-nuls",
+      "emoji": "\ud83d\udcb0",
+      "nom": "L\u2019\u00c9conomie pour les nuls",
+      "resume": "La banque centrale am\u00e9ricaine a relev\u00e9 son taux directeur d'un quart de point, \u00e0 4,00-4,25 %, et les march\u00e9s europ\u00e9ens ont fini la journ\u00e9e en nette baisse : d\u00e9cryptage pour ceux qui n'ont jamais ouvert un manuel d'\u00e9conomie. En France, l'\u00c9tat et ADP signent le m\u00e9gacontrat de Roissy pendant que le budget 2027 s'annonce sous tension."
+    },
+    {
+      "id": "droit-pour-les-nuls",
+      "emoji": "\u2696\ufe0f",
+      "nom": "Le Droit pour les nuls",
+      "resume": "Le S\u00e9nat a vot\u00e9 un all\u00e8gement fiscal sur les pensions alimentaires re\u00e7ues par les parents seuls : l'occasion de d\u00e9crypter la pension alimentaire \u2014 ce que dit le Code civil, qui doit payer quoi, comment la fixer, et pourquoi la fiscalit\u00e9 en fait une affaire de girafe \u00e0 deux t\u00eates."
+    },
+    {
+      "id": "jeu-video-pop-culture",
+      "emoji": "\ud83c\udfae",
+      "nom": "Jeu vid\u00e9o & pop culture",
+      "resume": "La nuit des Game Awards s'ouvre \u00e0 1 h 30 en France, avec un plateau confirm\u00e9 de The Witcher 4 \u00e0 Tomb Raider, tandis que GTA VI \u2014 neuf nominations \u2014 vient d'\u00eatre interdit en Irak. TF1, elle, lance les grandes man\u0153uvres pour mettre la main sur M6."
+    },
+    {
+      "id": "culture",
+      "emoji": "\ud83c\udfad",
+      "nom": "Culture",
+      "resume": "Dix-sept films arrivent en salles cette semaine, port\u00e9s par Dune : Troisi\u00e8me partie de Denis Villeneuve ; d\u00e9cembre aligne aussi ses sorties Blu-ray collectors, ses concerts \u00e9v\u00e9nements et ses rendez-vous d'expositions pour tenir jusqu'aux R\u00e9veillons."
+    },
+    {
+      "id": "sciences",
+      "emoji": "\ud83d\udd2c",
+      "nom": "Sciences",
+      "resume": "Nature publie ce jeudi un num\u00e9ro en couverture sur la galaxie fant\u00f4me NGC 628 vue par plusieurs t\u00e9lescopes ; la semaine a aussi livr\u00e9 deux d\u00e9couvertes majeures, de la plus grande for\u00eat sous-marine tropicale \u00e0 l'ascendance \u00e0 deux microbes, et un rendez-vous fran\u00e7ais sur la recherche biom\u00e9dicale chez l'enfant."
+    },
+    {
+      "id": "climat",
+      "emoji": "\ud83c\udf0d",
+      "nom": "Climat",
+      "resume": "Le Met Office annonce que 2027 sera \u00ab tr\u00e8s probablement \u00bb l'ann\u00e9e la plus chaude jamais mesur\u00e9e, vers 1,7 \u00b0C au-dessus de l'\u00e8re pr\u00e9industrielle, port\u00e9e par l'\u00e9pisode El Ni\u00f1o le plus puissant jamais observ\u00e9 ; novembre 2026 a d\u00e9pass\u00e9 ponctuellement 2 \u00b0C pour un milliard de personnes."
+    },
+    {
+      "id": "politique-francaise",
+      "emoji": "\ud83c\uddeb\ud83c\uddf7",
+      "nom": "Politique fran\u00e7aise",
+      "resume": "Budget 2027 : le S\u00e9nat a vot\u00e9 sa copie, le RN joue les faiseurs de roi sans censurer, et le gouvernement rouvre le dossier des dates de la pr\u00e9sidentielle ; Mediapart-M\u00e9lenchon, vote \u00e9cologiste sur l'alliance et affaire Lyhanna : une journ\u00e9e dense \u00e0 cinq mois du scrutin."
+    },
+    {
+      "id": "etats-unis",
+      "emoji": "\ud83c\uddfa\ud83c\uddf8",
+      "nom": "\u00c9tats-Unis",
+      "resume": "La Chambre a vot\u00e9 \u00e0 344-74 le budget qui \u00e9vite un shutdown, le S\u00e9nat a jusqu'\u00e0 vendredi ; le New York Times r\u00e9v\u00e8le l'avertissement secret du commandant am\u00e9ricain au Moyen-Orient sur la guerre avec l'Iran, que Donald Trump refuse d'arr\u00eater."
+    },
+    {
+      "id": "chine",
+      "emoji": "\ud83c\udde8\ud83c\uddf3",
+      "nom": "Chine",
+      "resume": "La Chine franchit pour la premi\u00e8re fois les 10 millions de v\u00e9hicules export\u00e9s sur une ann\u00e9e, appelle \u00e0 un commerce \u00ab plus \u00e9quilibr\u00e9 \u00bb avant la rencontre Trump-Xi, et Paris et P\u00e9kin remettent la toile diplomatique sur le m\u00e9tier."
+    },
+    {
+      "id": "russie",
+      "emoji": "\ud83c\uddf7\ud83c\uddfa",
+      "nom": "Russie",
+      "resume": "Pour son grand oral annuel, Vladimir Poutine a refus\u00e9 de dater la fin de la guerre en Ukraine, assur\u00e9 que l'\u00e9conomie russe tient et invit\u00e9 Zelensky \u00e0 Moscou ; la France, \u00ab pr\u00eate \u00bb \u00e0 n\u00e9gocier, reste sceptique."
+    },
+    {
+      "id": "geopolitique",
+      "emoji": "\ud83c\udf10",
+      "nom": "G\u00e9opolitique mondiale",
+      "resume": "Isra\u00ebl bascule : la Knesset s'appr\u00eate \u00e0 installer Gadi Eisenkot \u00e0 la place de Benjamin Netanyahu ; en Ukraine, les frappes continuent pendant que Macron et Zelensky reportent d'un commun accord leur rendez-vous, et le Nobel de la paix couronne Navi Pillay."
+    },
+    {
+      "id": "grande-info-semaine",
+      "emoji": "\ud83d\udcf0",
+      "nom": "Grande information de la semaine",
+      "resume": "Au fil de la semaine : la Fed a rouvert le cycle de hausses, la France a compt\u00e9 ses catastrophes naturelles et lanc\u00e9 20 r\u00e9acteurs nucl\u00e9aires, Netanyahu s'appr\u00eate \u00e0 c\u00e9der sa place, Poutine a parl\u00e9 sans promettre la paix, et les Game Awards doivent d\u00e9partager GTA VI du reste de l'ann\u00e9e."
+    }
+  ],
+  "sources": [
+    {
+      "label": "S1 \u2014 ActuIA \u2014 \u00ab Veille IA du 10 d\u00e9cembre 2026 : 136 br\u00e8ves \u00bb",
+      "ref": "https://www.actuia.com/veille/2026-12-10/",
+      "fiabilite": 4,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S2 \u2014 LeBigData \u2014 \u00ab Google ouvre Gemini Enterprise \u00e0 OpenAI et Anthropic \u00bb",
+      "ref": "https://www.lebigdata.fr/gemini-enterprise-google-openai-anthropic",
+      "fiabilite": 4,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S3 \u2014 Bitdoze \u2014 \u00ab AI & Tech News Digest, December 10, 2026 \u00bb",
+      "ref": "https://www.bitdoze.com/news/2026-12-10/",
+      "fiabilite": 3,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S4 \u2014 France 24 (AFP) \u2014 \u00ab Macron appelle l'Europe \u00e0 soutenir Mistral AI, bien public europ\u00e9en \u00bb",
+      "ref": "https://www.france24.com/fr/info-en-continu/20261210-macron-appelle-l-europe-%C3%A0-soutenir-mistral-ai-bien-public-europ%C3%A9en",
+      "fiabilite": 5,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S5 \u2014 RFI \u2014 \u00ab Macron appelle \u00e0 un effort existentiel pour les arm\u00e9es face \u00e0 l'IA \u00bb",
+      "ref": "https://www.rfi.fr/fr/europe/20261210-france-emmanuel-macron-appelle-%C3%A0-un-effort-existentiel-pour-les-arm%C3%A9es-face-%C3%A0-l-intelligence-artificielle",
+      "fiabilite": 5,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S6 \u2014 Euronews \u2014 \u00ab Poutine refuse d'\u00e9voquer la fin de la guerre et assure que l'\u00e9conomie russe est stable \u00bb",
+      "ref": "https://fr.euronews.com/2026/12/10/poutine-refuse-devoquer-la-fin-de-la-guerre-et-assure-que-leconomie-russe-est-stable",
+      "fiabilite": 5,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S7 \u2014 RFI \u2014 \u00ab Face \u00e0 la presse et aux Russes, Poutine r\u00e9affirme ses objectifs en Ukraine \u00bb",
+      "ref": "https://www.rfi.fr/fr/europe/20261210-russie-face-%C3%A0-la-presse-et-aux-russes-vladimir-poutine-r%C3%A9affirme-ses-objectifs-en-ukraine",
+      "fiabilite": 5,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S8 \u2014 France 24 \u2014 \u00ab La Russie est pr\u00eate \u00e0 travailler avec le prochain pr\u00e9sident fran\u00e7ais, affirme Poutine \u00bb",
+      "ref": "https://www.france24.com/fr/europe/20261210-en-direct-ukraine-russie-conference-annuelle-vladimir-poutine-zelensky",
+      "fiabilite": 5,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S9 \u2014 20 Minutes (AFP) \u2014 \u00ab Un Poutine sobre invite Zelensky \u00e0 Moscou, la France franchement sceptique \u00bb",
+      "ref": "https://www.20minutes.fr/monde/ukraine/4269168-20261210-guerre-ukraine-poutine-sobre-invite-zelensky-moscou-france-franchement-sceptique",
+      "fiabilite": 4,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S10 \u2014 Spaceflight Now \u2014 \u00ab Launch Schedule \u00bb",
+      "ref": "https://spaceflightnow.com/launch-schedule/",
+      "fiabilite": 4,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S11 \u2014 WatchIsUp \u2014 \u00ab Falcon 9 Bloc 5 | NROL-53 \u00bb",
+      "ref": "https://www.watchisup.fr/espace/falcon-9-bloc-5-nrol-53-2026",
+      "fiabilite": 3,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S12 \u2014 NASA \u2014 \u00ab NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat \u00bb",
+      "ref": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+      "fiabilite": 5,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S13 \u2014 Artemis Tracker \u2014 \u00ab NASA Targets December 28 for Artemis III SLS Rollout \u00bb",
+      "ref": "https://artemistracker.com/artemis-news/",
+      "fiabilite": 3,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S14 \u2014 Futura-Sciences \u2014 \u00ab Artemis, Gateway, exploration : l'ESA reporte ses d\u00e9cisions \u00e0 d\u00e9cembre 2026 \u00bb",
+      "ref": "https://www.futura-sciences.com/sciences/actualites/exploration-artemis-gateway-exploration-esa-reporte-decisions-decembre-2026-135446/",
+      "fiabilite": 4,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S15 \u2014 InSpace News \u2014 \u00ab Calendrier des Lancements Spatiaux 2026 \u00bb",
+      "ref": "https://inspacenews.fr/lancements.html",
+      "fiabilite": 3,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S16 \u2014 Federal Reserve \u2014 \u00ab Implementation Note issued December 9, 2026 \u00bb",
+      "ref": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "fiabilite": 5,
+      "maj": "09/12/2026"
+    },
+    {
+      "label": "S17 \u2014 Boursorama (Reuters) \u2014 \u00ab La Fed rel\u00e8ve \u00e0 nouveau ses taux, laisse entendre que d'autres hausses suivront \u00bb",
+      "ref": "https://www.boursorama.com/bourse/actualites/la-fed-releve-a-nouveau-ses-taux-laisse-entendre-que-d-autres-hausses-suivront-9c6fb8013722fb908ebd828432d8032a",
+      "fiabilite": 4,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S18 \u2014 Boursorama (Reuters) \u2014 \u00ab L'Europe finit en nette baisse, Wall Street souffre apr\u00e8s la Fed \u00bb",
+      "ref": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-nette-baisse-wall-street-souffre-apres-la-fed-97a8de66f65faa820caf5e2587813b3b",
+      "fiabilite": 4,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S19 \u2014 Public S\u00e9nat \u2014 \u00ab Archives du 10 d\u00e9cembre 2026 : budget, MaPrimeR\u00e9nov', mamans solos, affaire Lyhanna \u00bb",
+      "ref": "https://www.publicsenat.fr/archives/2026/12/10",
+      "fiabilite": 5,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S20 \u2014 Polyfact \u2014 \u00ab L'essentiel du jour, jeudi 10 d\u00e9cembre 2026 \u00bb",
+      "ref": "https://www.polyfact.com/blog/essentiel-du-jour/2026-12-10",
+      "fiabilite": 3,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S21 \u2014 cde.news \u2014 \u00ab Le Bulletin, \u00c9dition France, jeudi 10 d\u00e9cembre 2026 \u00bb",
+      "ref": "https://cde.news/bulletin-fr-2026-12-10/",
+      "fiabilite": 3,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S22 \u2014 AFP \u2014 \u00ab Actualit\u00e9s du jeudi 10 d\u00e9cembre 2026 \u00bb \u2014 d\u00e9p\u00eache du 10/12/2026 (r\u00e9f\u00e9rence interne)",
+      "ref": "AFP - d\u00e9p\u00eache du 10/12/2026",
+      "fiabilite": 5,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S23 \u2014 Met Office (via AFP) \u2014 \u00ab Climat : 2027 sera tr\u00e8s probablement l'ann\u00e9e la plus chaude sur la plan\u00e8te \u00bb \u2014 d\u00e9p\u00eache du 10/12/2026 (r\u00e9f\u00e9rence interne)",
+      "ref": "AFP - d\u00e9p\u00eache du 10/12/2026 (Met Office)",
+      "fiabilite": 5,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S24 \u2014 Le Journal de la M\u00e9t\u00e9o de l'Ain \u2014 \u00ab COP31 : un sommet climatique marathon, des avanc\u00e9es concr\u00e8tes\u2026 et un accord final qui \u00e9choue \u00bb",
+      "ref": "https://www.lejma.fr/2026/12/05/cop31-un-sommet-climatique-marathon-des-avancees-concretes-et-un-accord-final-qui-echoue/",
+      "fiabilite": 3,
+      "maj": "05/12/2026"
+    },
+    {
+      "label": "S25 \u2014 Blog Nouvelles Technologies \u2014 \u00ab The Game Awards 2026 : les annonces d\u00e9j\u00e0 confirm\u00e9es avant la c\u00e9r\u00e9monie \u00bb",
+      "ref": "https://www.blog-nouvelles-technologies.fr/397911/the-game-awards-2026-annonces-confirmees/",
+      "fiabilite": 4,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S26 \u2014 jeuxvideo.com \u2014 \u00ab Game Awards 2026 : toutes les annonces et r\u00e9sultats en direct \u00bb",
+      "ref": "https://www.jeuxvideo.com/news/2119621/game-awards-2026-toutes-les-annonces-et-resultats-en-direct-gta-6-rafle-tout.htm",
+      "fiabilite": 4,
+      "maj": "11/12/2026"
+    },
+    {
+      "label": "S27 \u2014 IGN France \u2014 \u00ab Que faut-il esp\u00e9rer des Game Awards 2026 \u00bb",
+      "ref": "https://fr.ign.com/grand-theft-auto-6/94565/que-faut-il-esperer-des-game-awards-2026",
+      "fiabilite": 4,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S28 \u2014 AFP \u2014 \u00ab L'Irak interdit le jeu vid\u00e9o GTA VI pour cause de contenu jug\u00e9 dangereux \u00bb \u2014 d\u00e9p\u00eache du 9/12/2026 (r\u00e9f\u00e9rence interne)",
+      "ref": "AFP - d\u00e9p\u00eache du 09/12/2026",
+      "fiabilite": 5,
+      "maj": "09/12/2026"
+    },
+    {
+      "label": "S29 \u2014 Cinefil \u2014 \u00ab Sorties cin\u00e9ma de la semaine du 10 d\u00e9cembre 2026 : 17 films \u00bb",
+      "ref": "https://www.cinefil.com/sorties-cinema-de-la-semaine/jour-10-12-2026",
+      "fiabilite": 3,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S30 \u2014 CANAL+ \u2014 \u00ab Calendrier des sorties films, d\u00e9cembre 2026 \u00bb",
+      "ref": "https://www.canalplus.com/articles/cinema/calendrier-des-sorties-films-decembre-2026",
+      "fiabilite": 4,
+      "maj": "02/12/2026"
+    },
+    {
+      "label": "S31 \u2014 L'\u00c9claireur Fnac \u2014 \u00ab Top des sorties films en Blu-ray et DVD de d\u00e9cembre 2026 \u00bb",
+      "ref": "https://leclaireur.fnac.com/selection/cp46288-top-des-sorties-films-en-blu-ray-et-dvd-de-decembre-2026/",
+      "fiabilite": 3,
+      "maj": "01/12/2026"
+    },
+    {
+      "label": "S32 \u2014 Nature \u2014 \u00ab Volume 660 Issue 8144, 10 December 2026 \u00bb",
+      "ref": "https://www.nature.com/nature/volumes/660/issues/8144",
+      "fiabilite": 5,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S33 \u2014 Environnement Sant\u00e9 Politique \u2014 \u00ab L'indicateur d'activit\u00e9 physique des jeunes en France passe de C\u2013 \u00e0 E \u00bb",
+      "ref": "https://environnementsantepolitique.fr/2026/12/10/lindicateur-dactivite-physique-globale-des-jeunes-en-france-est-passe-de-c-en-2018-a-e-en-2026/",
+      "fiabilite": 3,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S34 \u2014 Holocene \u2014 \u00ab Avanc\u00e9es scientifiques, d\u00e9cembre 2026 \u00bb",
+      "ref": "https://holocene.info/fr/actualites/science/2026-12",
+      "fiabilite": 3,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S35 \u2014 VIDAL \u2014 \u00ab Le Cese : la France en retard dans la lutte contre l'infertilit\u00e9 \u00bb",
+      "ref": "https://www.vidal.fr/actualites/sante-et-societe.html",
+      "fiabilite": 4,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S36 \u2014 Democracy Now \u2014 \u00ab Headlines for December 10, 2026 \u00bb",
+      "ref": "https://www.democracynow.org/2026/12/10/headlines",
+      "fiabilite": 4,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S37 \u2014 Boursorama (AFP) \u2014 \u00ab Le S\u00e9nat am\u00e9ricain va voter pour \u00e9viter une paralysie budg\u00e9taire avant No\u00ebl \u00bb",
+      "ref": "https://www.boursorama.com/actualite-economique/actualites/le-senat-americain-va-voter-pour-eviter-une-paralysie-budgetaire-avant-noel-58f09793b605ae67ad83a48f59082516",
+      "fiabilite": 4,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S38 \u2014 Just Security \u2014 \u00ab Early Edition: December 10, 2026 \u00bb",
+      "ref": "https://www.justsecurity.org/178053/early-edition-december-10-2026/",
+      "fiabilite": 4,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S39 \u2014 Boursorama (Reuters) \u2014 \u00ab La Chine affirme vouloir tendre vers un commerce plus \u00e9quilibr\u00e9 avant la rencontre entre Trump et Xi \u00bb",
+      "ref": "https://www.boursorama.com/bourse/actualites/la-chine-affirme-vouloir-tendre-vers-un-commerce-plus-equilibre-avant-la-rencontre-entre-trump-et-xi-b3a993bddd0844e028076d67f3bc067c",
+      "fiabilite": 4,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S40 \u2014 France 24 (AFP) \u2014 \u00ab Trump assure que la tr\u00eave commerciale avec la Chine sera prolong\u00e9e \u00bb",
+      "ref": "https://www.france24.com/fr/info-en-continu/20261210-trump-assure-que-la-tr%C3%AAve-commerciale-avec-la-chine-sera-prolong%C3%A9e",
+      "fiabilite": 5,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S41 \u2014 France Diplomatie \u2014 \u00ab Chine : entretien du ministre avec son homologue chinois \u00bb",
+      "ref": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/chine-entretien-du-ministre-avec-son-homologue-chinois",
+      "fiabilite": 5,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S42 \u2014 20 Minutes \u2014 \u00ab Guerre en Ukraine : la France est pr\u00eate \u00e0 n\u00e9gocier, la Russie continue de se d\u00e9rober \u00bb",
+      "ref": "https://www.20minutes.fr/monde/ukraine/4269041-20261210-direct-guerre-ukraine-rdv-jeudi-entre-macron-zelensky-reporte-commun-accord",
+      "fiabilite": 4,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S43 \u2014 La Presse (AFP) \u2014 \u00ab Conf\u00e9rence de presse annuelle : Poutine refuse de donner une date sur la fin de la guerre \u00bb",
+      "ref": "https://www.lapresse.ca/international/europe/2026-12-10/conference-de-presse-annuelle/poutine-refuse-de-donner-une-date-sur-la-fin-de-la-guerre-en-ukraine.php",
+      "fiabilite": 4,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S44 \u2014 UFOLEP \u2014 \u00ab Le sport-soci\u00e9t\u00e9 au c\u0153ur des transformations sociales \u00bb",
+      "ref": "https://www.ufolep.org/default.asp?mode=actualites&rubrique=0&id=169685",
+      "fiabilite": 3,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S45 \u2014 Toute l'Europe \u2014 \u00ab L'agenda europ\u00e9en : les principaux \u00e9v\u00e9nements pr\u00e9vus du 7 au 13 d\u00e9cembre 2026 \u00bb",
+      "ref": "https://www.touteleurope.eu/institutions/l-agenda-europeen-les-principaux-evenements-prevus-du-7-au-13-decembre-2026/",
+      "fiabilite": 4,
+      "maj": "07/12/2026"
+    },
+    {
+      "label": "S46 \u2014 PolitiqueMatin \u2014 \u00ab Interviews politiques du 10 d\u00e9cembre 2026 : les faits marquants \u00bb",
+      "ref": "https://www.politiquematin.fr/invites-politiques-10-decembre-2026",
+      "fiabilite": 3,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S47 \u2014 Maddyness (AFP) \u2014 \u00ab Mistral : Macron appelle l'Europe \u00e0 faire bloc \u00bb",
+      "ref": "https://www.maddyness.com/2026/12/10/ia-emmanuel-macron-appelle-leurope-a-faire-bloc-derriere-mistral/",
+      "fiabilite": 4,
+      "maj": "10/12/2026"
+    }
+  ],
+  "hors_chapitres": [
+    "\u00c0 Paris, deux agents du p\u00e9riscolaire ont \u00e9t\u00e9 suspendus pour suspicion de violences sexuelles envers des enfants d'une \u00e9cole maternelle et deux plaintes ont \u00e9t\u00e9 d\u00e9pos\u00e9es : la mairie a indiqu\u00e9 d\u00e9but d\u00e9cembre que 281 agents avaient \u00e9t\u00e9 suspendus depuis d\u00e9but 2026, dont 108 pour \u00ab violences sexuelles suppos\u00e9es \u00bb sur des enfants (S22).",
+    "Football : le Real Madrid s'est impos\u00e9 avec un doubl\u00e9 de Kylian Mbapp\u00e9 (S22).",
+    "Serbie : les \u00e9tudiants ont d\u00e9sign\u00e9 un m\u00e9decin peu connu comme candidat au poste de Premier ministre, \u00e0 l'issue du mouvement de contestation qui agite le pays (S21).",
+    "Royaume-Uni : tous les ressortissants \u00e9rythr\u00e9ens sont interdits d'entr\u00e9e sur le territoire britannique (S21).",
+    "M\u00e9dias : le groupe TF1 a lanc\u00e9 les grandes man\u0153uvres pour mettre la main sur son rival M6, afin de constituer un nouveau champion de l'audiovisuel capable de rivaliser avec les plateformes de streaming (S22).",
+    "Sant\u00e9 : le Conseil \u00e9conomique, social et environnemental juge la France en retard dans la lutte contre l'infertilit\u00e9, dans un avis rendu mardi (S35).",
+    "Sant\u00e9 publique : l'indicateur d'activit\u00e9 physique globale des jeunes Fran\u00e7ais est pass\u00e9 de C\u2013 en 2018 \u00e0 E en 2026 (S33).",
+    "Sport-soci\u00e9t\u00e9 : l'UFOLEP tient du 8 au 10 d\u00e9cembre son s\u00e9minaire f\u00e9d\u00e9ral consacr\u00e9 au sport au c\u0153ur des transformations sociales (S44).",
+    "Malte : un ancien pr\u00e9sident des promoteurs immobiliers propose de plafonner \u00e0 dix le nombre de chantiers actifs par localit\u00e9, pour r\u00e9duire les nuisances sonores et indemniser les voisins affect\u00e9s (S21).",
+    "P\u00e9trole : le prix de r\u00e9f\u00e9rence a recul\u00e9 sur les attentes d'offre exc\u00e9dentaire (S22)."
+  ]
+}
