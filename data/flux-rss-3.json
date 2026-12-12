@@ -1059,6 +1059,16 @@
         "https://www.phosphore.com/feed"
       ],
       "ligne": "magazine des 15-25 ans, études et carrière"
+    },
+    {
+      "id": "korben",
+      "nom": "Korben",
+      "emoji": "🤖",
+      "categorie": "Tech & numérique 💻",
+      "flux": [
+        "https://korben.info/feed"
+      ],
+      "ligne": "actu tech, tutos et bidouille"
     }
   ]
 }
