@@ -12,7 +12,7 @@
       "libelle": "S’abonner",
       "lien_actu": "https://www.actioncontrelafaim.org/actualites/",
       "derniere": {
-        "releve": "11/12/2026",
+        "releve": "12/12/2026",
         "points": [
           "Faisons entendre toutes les voix pour le droit à l’alimentation !",
           "Au Nord du Mozambique, Action contre la Faim apporte une aide vitale aux populations",
@@ -32,7 +32,7 @@
       "libelle": "S’abonner",
       "lien_actu": "https://www.greenpeace.fr/actualites/",
       "derniere": {
-        "releve": "11/12/2026",
+        "releve": "12/12/2026",
         "points": [
           "Finances publiques : un racket atomique",
           "Fossilflation : comment le pétrole et le gaz alimentent l’inflation ?",
@@ -52,7 +52,7 @@
       "lien_autre": "https://www.croix-rouge.fr/actualite",
       "libelle_autre": "Actualité nationale",
       "derniere": {
-        "releve": "11/12/2026",
+        "releve": "12/12/2026",
         "points": [
           "Devenir sauveteur secouriste du travail Savoir intervenir face à une situation d'accident du travail et porter les premiers secours.",
           "Initiation à la santé mentale Comprendre les bases de la santé mentale, déconstruire les idées reçues et savoir en prendre soin.",
@@ -71,7 +71,7 @@
       "libelle": "S’abonner",
       "lien_actu": "https://www.msf.fr/actualites",
       "derniere": {
-        "releve": "11/12/2026",
+        "releve": "12/12/2026",
         "points": [
           "« La situation sur place est déchirante » : dans le sud-est du Soudan le nombre…",
           "Soudan : MSF appelle à agir face à une urgence nutritionnelle aggravée par El…",
@@ -90,7 +90,7 @@
       "libelle": "S’abonner",
       "lien_actu": "https://seashepherd.fr/actualites",
       "derniere": {
-        "releve": "11/12/2026",
+        "releve": "12/12/2026",
         "points": [
           "Marineland : cinq ans d’inaction et une soudaine fermeté de l’état",
           "éolien en mer : 10 idées reçues à l’épreuve de la science",
@@ -109,7 +109,7 @@
       "libelle": "S’abonner",
       "lien_actu": "https://www.wwf.fr/s-informer/nos-actualites",
       "derniere": {
-        "releve": "11/12/2026",
+        "releve": "12/12/2026",
         "points": [
           "Le Blue Panda s’invite dans la série “Demain nous appartient” pour sensibiliser à la protection de la Méditerranée.",
           "Plan national d’adaptation au changement climatique : des moyens annoncés, mais des financements encore incertains et des choix à interroger",
@@ -129,12 +129,12 @@
       "libelle": "S’abonner",
       "lien_actu": "https://www.amnesty.fr/actualites/",
       "derniere": {
-        "releve": "11/12/2026",
+        "releve": "12/12/2026",
         "points": [
-          "« Tu dois quitter la Tunisie pour poursuivre le combat » : en exil, notre collègue Fida Hammami se bat pour sortir son père de prison",
+          "« Tu dois quitter la Tunisie pour poursuivre le combat » : en exil, Fida Hammami se bat pour sortir son père de prison",
           "« On va s’en sortir. Prends soin de mes enfants et de ma mère. » Le combat du mari de Ruth López pour la libérer des geôles salvadoriennes",
-          "« L’histoire de Rokiatou Doumbia démontre les abus du pouvoir militaire au Mali » : rencontre avec le chercheur Ousmane Diallo",
-          "Solidarité internationale : face aux pratiques autoritaires, la santé de millions de personnes menacée"
+          "Le Prix Ambassadeurs de conscience d’Amnesty remis à des personnalités dénonçant le génocide à Gaza",
+          "« L’histoire de Rokiatou Doumbia démontre les abus du pouvoir militaire au Mali » : rencontre avec le chercheur Ousmane Diallo"
         ]
       }
     },
@@ -148,12 +148,12 @@
       "libelle": "S’abonner",
       "lien_actu": "https://www.oxfamfrance.org/communiques-de-presse/",
       "derniere": {
-        "releve": "11/12/2026",
+        "releve": "12/12/2026",
         "points": [
+          "Extrême droite en France : 8 raisons de s’opposer à son arrivée au pouvoir",
           "Bilan COP31 : ce ne sont pas les COP qui échouent, ce sont certains États qui les sabotent",
           "Le point sur la loi intégrale contre les violences sexuelles, soutenue par Oxfam",
-          "Impôts injustes : le procès !",
-          "Budget 2027 : un Projet de Loi Finance catastrophique"
+          "Impôts injustes : le procès !"
         ]
       }
     },
@@ -167,7 +167,7 @@
       "libelle": "S’abonner",
       "lien_actu": "https://www.handicap-international.fr/fr/actualites/index",
       "derniere": {
-        "releve": "11/12/2026",
+        "releve": "12/12/2026",
         "points": [
           "Bénin : Souleyman",
           "Madagascar : Odile",
