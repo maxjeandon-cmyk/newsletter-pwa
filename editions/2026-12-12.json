@@ -3,911 +3,692 @@
   "genere_le": "2026-12-13T00:25:00+01:00",
   "html": "editions/2026-12-12.html",
   "resume_executif": [
-    "IA : OpenAI lance GPT-6.3 Astra (m\u00eames tarifs que GPT-6.2, 
-audio et vid\u00e9o natifs) pendant que Mozilla a trouv\u00e9 146 bugs de Firefox en trois semaines avec GPT-6 Cyber, la Californie signe un d\u00e9cret sur l'arr\u00eat d'urgence des IA et Washington
- impose aux agences f\u00e9d\u00e9rales un inventaire cyber face aux attaques assist\u00e9es par IA, tandis que 25 000 infirmi\u00e8res de Kaiser Permanente pr\u00e9viennent d'une gr\u00e8ve contre un
-e IA jug\u00e9e dangereuse (S1, S2, S3, S4, S5).",
-    "Budgets : le Congr\u00e8s am\u00e9ricain a adopt\u00e9 le budget vendredi soir et Donald Trump a sign\u00e9 samedi, \u00e9vitant la paralysie de
- l'\u00c9tat f\u00e9d\u00e9ral avant No\u00ebl ; en France, S\u00e9bastien Lecornu encha\u00eene les 49.3 (nouvelles motions lundi), plafonne l'abattement des retraites \u00e0 1 000 euros et met les g
-randes entreprises davantage \u00e0 contribution (S16, S17, S19, S22).",
-    "Ukraine-Russie : apr\u00e8s le septi\u00e8me appel Trump-Poutine de l'ann\u00e9e, Moscou veut un \u00e9change de 1 702 pri
-sonniers contre 1 702 \u00ab avant le No\u00ebl catholique \u00bb vers le 15 d\u00e9cembre, Washington a lib\u00e9r\u00e9 le journaliste russe Mikha\u00efl Akinchenko, mais les frappes continuent \u20
-14 25 morts sur des bus \u00e0 Zaporijjia (S58, S67, S71, S72).",
-    "France : Emmanuel Macron a poursuivi samedi en Guadeloupe sa tourn\u00e9e-bilan aux Antilles entam\u00e9e par un mea culpa en Mar
-tinique, la loi du 11 d\u00e9cembre sur l'adaptation au changement climatique (r\u00e9paration \u00ab r\u00e9siliente \u00bb apr\u00e8s catastrophes naturelles) est publi\u00e9e au Journal officiel, e
-t l'hommage national \u00e0 Ginette Kolinka aura lieu jeudi matin (S25, S51, S52).",
-    "Espace et sciences : le vol 16 de Starship glisse au 20 d\u00e9cembre au plus t\u00f4t alors que le premier Su
-per Heavy de Floride est arriv\u00e9 sur place, et la journ\u00e9e scientifique a livr\u00e9 des calaos qui replantent les for\u00eats tropicales et une roche verte qui pi\u00e8ge le carbone plus vite
- que pr\u00e9vu (S11, S13, S44)."
+    "IA : OpenAI lance GPT-6.3 Astra (m\u00eames tarifs que GPT-6.2, audio et vid\u00e9o natifs) pendant que Mozilla a trouv\u00e9 146 bugs de Firefox en trois semaines avec GPT-6 Cyber, la Californie signe un d\u00e9cret sur l'arr\u00eat d'urgence des IA et Washington impose aux agences f\u00e9d\u00e9rales un inventaire cyber face aux attaques assist\u00e9es par IA, tandis que 25 000 infirmi\u00e8res de Kaiser Permanente pr\u00e9viennent d'une gr\u00e8ve contre une IA jug\u00e9e dangereuse (S1, S2, S3, S4, S5).",
+    "Budgets : le Congr\u00e8s am\u00e9ricain a adopt\u00e9 le budget vendredi soir et Donald Trump a sign\u00e9 samedi, \u00e9vitant la paralysie de l'\u00c9tat f\u00e9d\u00e9ral avant No\u00ebl ; en France, S\u00e9bastien Lecornu encha\u00eene les 49.3 (nouvelles motions lundi), plafonne l'abattement des retraites \u00e0 1 000 euros et met les grandes entreprises davantage \u00e0 contribution (S16, S17, S19, S22).",
+    "Ukraine-Russie : apr\u00e8s le septi\u00e8me appel Trump-Poutine de l'ann\u00e9e, Moscou veut un \u00e9change de 1 702 prisonniers contre 1 702 \u00ab avant le No\u00ebl catholique \u00bb vers le 15 d\u00e9cembre, Washington a lib\u00e9r\u00e9 le journaliste russe Mikha\u00efl Akinchenko, mais les frappes continuent \u2014 25 morts sur des bus \u00e0 Zaporijjia (S58, S67, S71, S72).",
+    "France : Emmanuel Macron a poursuivi samedi en Guadeloupe sa tourn\u00e9e-bilan aux Antilles entam\u00e9e par un mea culpa en Martinique, la loi du 11 d\u00e9cembre sur l'adaptation au changement climatique (r\u00e9paration \u00ab r\u00e9siliente \u00bb apr\u00e8s catastrophes naturelles) est publi\u00e9e au Journal officiel, et l'hommage national \u00e0 Ginette Kolinka aura lieu jeudi matin (S25, S51, S52).",
+    "Espace et sciences : le vol 16 de Starship glisse au 20 d\u00e9cembre au plus t\u00f4t alors que le premier Super Heavy de Floride est arriv\u00e9 sur place, et la journ\u00e9e scientifique a livr\u00e9 des calaos qui replantent les for\u00eats tropicales et une roche verte qui pi\u00e8ge le carbone plus vite que pr\u00e9vu (S11, S13, S44)."
   ],
   "chapitres": [
     {
       "id": "intelligence-artificielle",
       "emoji": "\ud83e\udd16",
       "nom": "Intelligence artificielle",
-      "resume": "OpenAI 
-a lanc\u00e9 GPT-6.3 Astra \u00e0 tarif constant, Mozilla a d\u00e9nich\u00e9 146 bugs de Firefox avec GPT-6 Cyber, la Californie a sign\u00e9 un d\u00e9cret sur l'arr\u00eat d'urgence des IA et l'\u0
-0c9tat am\u00e9ricain impose d\u00e9sormais \u00e0 ses agences un inventaire cyber face aux attaques assist\u00e9es par IA \u2014 pendant que 25 000 infirmi\u00e8res californiennes pr\u00e9viennent d'
-une gr\u00e8ve contre une IA qu'elles jugent dangereuse au lit du patient."
+      "resume": "OpenAI a lanc\u00e9 GPT-6.3 Astra \u00e0 tarif constant, Mozilla a d\u00e9nich\u00e9 146 bugs de Firefox avec GPT-6 Cyber, la Californie a sign\u00e9 un d\u00e9cret sur l'arr\u00eat d'urgence des IA et l'\u00c9tat am\u00e9ricain impose d\u00e9sormais \u00e0 ses agences un inventaire cyber face aux attaques assist\u00e9es par IA \u2014 pendant que 25 000 infirmi\u00e8res californiennes pr\u00e9viennent d'une gr\u00e8ve contre une IA qu'elles jugent dangereuse au lit du patient."
     },
     {
       "id": "spatial",
       "emoji": "\ud83d\ude80",
       "nom": "Spatial",
-      "resume": "Le vol 16 de Sta
-rship glisse au 20 d\u00e9cembre au plus t\u00f4t selon un NOTAM, mais le programme avance : le booster 23 a allum\u00e9 ses 33 moteurs Raptor au pas de tir et le premier Super Heavy est arriv\u00e9 e
-n Floride pour le tout premier lancement de la m\u00e9gafus\u00e9e depuis la c\u00f4te Est."
+      "resume": "Le vol 16 de Starship glisse au 20 d\u00e9cembre au plus t\u00f4t selon un NOTAM, mais le programme avance : le booster 23 a allum\u00e9 ses 33 moteurs Raptor au pas de tir et le premier Super Heavy est arriv\u00e9 en Floride pour le tout premier lancement de la m\u00e9gafus\u00e9e depuis la c\u00f4te Est."
     },
     {
       "id": "economie-pour-les-nuls",
       "emoji": "\ud83d\udcb6",
-      "nom": "L'\u00c9con
-omie pour les nuls",
-      "resume": "Deux budgets ont domin\u00e9 la journ\u00e9e : les \u00c9tats-Unis ont \u00e9vit\u00e9 la paralysie de l'\u00c9tat f\u00e9d\u00e9ral en adoptant un financement de
- secours sign\u00e9 par Donald Trump, et la France a continu\u00e9 de faire passer son budget 2027 au 49.3 en mettant les grandes entreprises davantage \u00e0 contribution \u2014 deux le\u00e7ons d'\u
-00e9conomie budg\u00e9taire expliqu\u00e9es ici de z\u00e9ro."
+      "nom": "L'\u00c9conomie pour les nuls",
+      "resume": "Deux budgets ont domin\u00e9 la journ\u00e9e : les \u00c9tats-Unis ont \u00e9vit\u00e9 la paralysie de l'\u00c9tat f\u00e9d\u00e9ral en adoptant un financement de secours sign\u00e9 par Donald Trump, et la France a continu\u00e9 de faire passer son budget 2027 au 49.3 en mettant les grandes entreprises davantage \u00e0 contribution \u2014 deux le\u00e7ons d'\u00e9conomie budg\u00e9taire expliqu\u00e9es ici de z\u00e9ro."
     },
     {
       "id": "droit-pour-les-nuls",
       "emoji": "\u2696",
       "nom": "\ufe0f Le Droit pour les nuls",
-      "resume": "L
-a loi du 11 d\u00e9cembre 2026 sur l'adaptation au changement climatique, publi\u00e9e ce samedi au Journal officiel, impose la \u00ab r\u00e9paration r\u00e9siliente \u00bb des biens indemnis\u00e9s 
-apr\u00e8s une catastrophe naturelle : reconstruire pareil ne sera plus automatique."
+      "resume": "La loi du 11 d\u00e9cembre 2026 sur l'adaptation au changement climatique, publi\u00e9e ce samedi au Journal officiel, impose la \u00ab r\u00e9paration r\u00e9siliente \u00bb des biens indemnis\u00e9s apr\u00e8s une catastrophe naturelle : reconstruire pareil ne sera plus automatique."
     },
     {
       "id": "jeu-video-pop-culture",
       "emoji": "\ud83c\udfae",
-      "nom": "Jeu vid\u00e9o & po
-p culture",
-      "resume": "Apr\u00e8s le sacre de GTA VI aux Game Awards, d\u00e9cembre poursuit le rush des sorties \u2014 Path of Exile 2, Professor Layton, Dawn of War IV \u2014 pendant que la co
-mmunaut\u00e9 dig\u00e8re un palmar\u00e8s sans surprise et un mois charg\u00e9."
+      "nom": "Jeu vid\u00e9o & pop culture",
+      "resume": "Apr\u00e8s le sacre de GTA VI aux Game Awards, d\u00e9cembre poursuit le rush des sorties \u2014 Path of Exile 2, Professor Layton, Dawn of War IV \u2014 pendant que la communaut\u00e9 dig\u00e8re un palmar\u00e8s sans surprise et un mois charg\u00e9."
     },
     {
       "id": "culture",
       "emoji": "\ud83c\udfad",
       "nom": "Culture",
-      "resume": "Apr\u00e8s
- le marathon des sorties du mercredi \u2014 Dune et Avengers le m\u00eame jour \u2014, la fin de semaine culturelle poursuit avec Ast\u00e9rix au cin\u00e9ma, Cliff Booth sur Netflix, Orsay qui souffl
-e ses 40 ans et des librairies bien remplies pour les f\u00eates."
+      "resume": "Apr\u00e8s le marathon des sorties du mercredi \u2014 Dune et Avengers le m\u00eame jour \u2014, la fin de semaine culturelle poursuit avec Ast\u00e9rix au cin\u00e9ma, Cliff Booth sur Netflix, Orsay qui souffle ses 40 ans et des librairies bien remplies pour les f\u00eates."
     },
     {
       "id": "sciences",
       "emoji": "\ud83d\udd2c",
       "nom": "Sciences",
-      "resume": "Des calaos qui replante
-nt les for\u00eats tropicales en avalant de grosses graines, une roche verte qui pi\u00e8ge le carbone plus vite que pr\u00e9vu, des temp\u00eates magn\u00e9tiques qui auraient forg\u00e9 les ingr\u00
-e9dients de la Terre et des essais cliniques qui am\u00e9liorent la dr\u00e9panocytose : la journ\u00e9e scientifique a \u00e9t\u00e9 dense."
+      "resume": "Des calaos qui replantent les for\u00eats tropicales en avalant de grosses graines, une roche verte qui pi\u00e8ge le carbone plus vite que pr\u00e9vu, des temp\u00eates magn\u00e9tiques qui auraient forg\u00e9 les ingr\u00e9dients de la Terre et des essais cliniques qui am\u00e9liorent la dr\u00e9panocytose : la journ\u00e9e scientifique a \u00e9t\u00e9 dense."
     },
     {
       "id": "climat",
-      "emoji": "\ud83c\
-udf0d",
+      "emoji": "\ud83c\udf0d",
       "nom": "Climat",
-      "resume": "La loi sur l'adaptation au changement climatique est publi\u00e9e au Journal officiel le jour m\u00eame o\u00f9 la journ\u00e9e scientifique documente l
-es ouvriers de la r\u00e9paration \u2014 des calaos qui replantent les for\u00eats, une roche qui pi\u00e8ge le carbone \u2014 et o\u00f9 l'ann\u00e9e 2026 s'appr\u00eate \u00e0 fermer son bilan de ch
-aleur record en France."
+      "resume": "La loi sur l'adaptation au changement climatique est publi\u00e9e au Journal officiel le jour m\u00eame o\u00f9 la journ\u00e9e scientifique documente les ouvriers de la r\u00e9paration \u2014 des calaos qui replantent les for\u00eats, une roche qui pi\u00e8ge le carbone \u2014 et o\u00f9 l'ann\u00e9e 2026 s'appr\u00eate \u00e0 fermer son bilan de chaleur record en France."
     },
     {
       "id": "politique-francaise",
       "emoji": "\ud83c\uddeb",
       "nom": "\ud83c\uddf7 Politique fran\u00e7aise",
-      "resume": "Macron a poursuivi samedi
- en Guadeloupe sa tourn\u00e9e-bilan aux Antilles entam\u00e9e par un mea culpa en Martinique, le bras de fer budg\u00e9taire reprendra lundi avec de nouvelles motions de censure, et la pr\u00e9sident
-ielle s'anime : Le Pen attaque depuis Mayotte, son pourvoi en cassation pourrait \u00eatre examin\u00e9 le 4 mars."
+      "resume": "Macron a poursuivi samedi en Guadeloupe sa tourn\u00e9e-bilan aux Antilles entam\u00e9e par un mea culpa en Martinique, le bras de fer budg\u00e9taire reprendra lundi avec de nouvelles motions de censure, et la pr\u00e9sidentielle s'anime : Le Pen attaque depuis Mayotte, son pourvoi en cassation pourrait \u00eatre examin\u00e9 le 4 mars."
     },
     {
       "id": "etats-unis",
       "emoji": "\ud83c\uddfa",
-      "nom": "
-\ud83c\uddf8 \u00c9tats-Unis",
-      "resume": "Le Congr\u00e8s a vot\u00e9 le budget, Trump a sign\u00e9 : la paralysie de l'\u00c9tat f\u00e9d\u00e9ral est \u00e9vit\u00e9e avant No\u00ebl. Mais le 
-pays s'est aussi r\u00e9veill\u00e9 avec un attentat devant une mosqu\u00e9e de Milwaukee, un conseiller du D\u00e9partement d'\u00c9tat accus\u00e9 de vol de donn\u00e9es et un m\u00e9morandum cyber 
-sur les attaques assist\u00e9es par IA."
+      "nom": "\ud83c\uddf8 \u00c9tats-Unis",
+      "resume": "Le Congr\u00e8s a vot\u00e9 le budget, Trump a sign\u00e9 : la paralysie de l'\u00c9tat f\u00e9d\u00e9ral est \u00e9vit\u00e9e avant No\u00ebl. Mais le pays s'est aussi r\u00e9veill\u00e9 avec un attentat devant une mosqu\u00e9e de Milwaukee, un conseiller du D\u00e9partement d'\u00c9tat accus\u00e9 de vol de donn\u00e9es et un m\u00e9morandum cyber sur les attaques assist\u00e9es par IA."
     },
     {
       "id": "chine",
       "emoji": "\ud83c\udde8",
       "nom": "\ud83c\uddf3 Chine",
-      "resume": "\u00c0 quelques jours de la rencontre Trum
-p-Xi au G20 de Miami, la tr\u00eave commerciale am\u00e9ricano-chinoise devrait \u00eatre \u00ab prolong\u00e9e \u00bb au-del\u00e0 de janvier, la revue de presse du jour balaie l'actualit\u00e9 chino
-ise \u2014 monnaie num\u00e9rique, C919, tourisme, Wang Yi \u2014 et le contexte de la semaine reste domin\u00e9 par la visite d'\u00c9tat historique de Kim Jong-un \u00e0 P\u00e9kin."
+      "resume": "\u00c0 quelques jours de la rencontre Trump-Xi au G20 de Miami, la tr\u00eave commerciale am\u00e9ricano-chinoise devrait \u00eatre \u00ab prolong\u00e9e \u00bb au-del\u00e0 de janvier, la revue de presse du jour balaie l'actualit\u00e9 chinoise \u2014 monnaie num\u00e9rique, C919, tourisme, Wang Yi \u2014 et le contexte de la semaine reste domin\u00e9 par la visite d'\u00c9tat historique de Kim Jong-un \u00e0 P\u00e9kin."
     },
     {
-  
-    "id": "russie",
+      "id": "russie",
       "emoji": "\ud83c\uddf7",
       "nom": "\ud83c\uddfa Russie",
-      "resume": "Apr\u00e8s le septi\u00e8me appel Trump-Poutine de l'ann\u00e9e, Moscou veut l'\u00e9change de 1
- 702 prisonniers contre 1 702 \u00ab avant le No\u00ebl catholique \u00bb, Washington a lib\u00e9r\u00e9 le journaliste russe Mikha\u00efl Akinchenko, Poutine soutient la reconduction d'Elvira Nabioul
-lina \u2014 et les ing\u00e9rences contre l'Europe continuent."
+      "resume": "Apr\u00e8s le septi\u00e8me appel Trump-Poutine de l'ann\u00e9e, Moscou veut l'\u00e9change de 1 702 prisonniers contre 1 702 \u00ab avant le No\u00ebl catholique \u00bb, Washington a lib\u00e9r\u00e9 le journaliste russe Mikha\u00efl Akinchenko, Poutine soutient la reconduction d'Elvira Nabioullina \u2014 et les ing\u00e9rences contre l'Europe continuent."
     },
     {
       "id": "geopolitique",
       "emoji": "\ud83e\udded",
       "nom": "G\u00e9opolitique mondiale",
-      "resume": "Les 
-frappes continuent pendant que la diplomatie s'agite : 25 morts sur des bus \u00e0 Zaporijjia au 1 751e jour de l'invasion, des tr\u00eaves de No\u00ebl en n\u00e9gociation sur un calendrier encore fl
-ou, Isra\u00ebl sous nouveau Premier ministre et un G20 \u00e0 Miami qui s'ouvre lundi sans Poutine ni Zelensky."
+      "resume": "Les frappes continuent pendant que la diplomatie s'agite : 25 morts sur des bus \u00e0 Zaporijjia au 1 751e jour de l'invasion, des tr\u00eaves de No\u00ebl en n\u00e9gociation sur un calendrier encore flou, Isra\u00ebl sous nouveau Premier ministre et un G20 \u00e0 Miami qui s'ouvre lundi sans Poutine ni Zelensky."
     },
     {
       "id": "grande-info-semaine",
       "emoji": "\ud83d\udcf0",
-      "
-nom": "Grande information de la semaine",
-      "resume": "La semaine qui s'ach\u00e8ve a vu la Fed rouvrir le cycle de hausses de taux, le budget fran\u00e7ais passer au 49.3, Isra\u00ebl changer de 
-Premier ministre, la cons\u00e9cration de GTA VI et l'annonce des tr\u00eaves de No\u00ebl en Ukraine : les grandes infos des sept derniers jours, au-del\u00e0 des 24 heures."
+      "nom": "Grande information de la semaine",
+      "resume": "La semaine qui s'ach\u00e8ve a vu la Fed rouvrir le cycle de hausses de taux, le budget fran\u00e7ais passer au 49.3, Isra\u00ebl changer de Premier ministre, la cons\u00e9cration de GTA VI et l'annonce des tr\u00eaves de No\u00ebl en Ukraine : les grandes infos des sept derniers jours, au-del\u00e0 des 24 heures."
     }
   ],
-  "sources": 
-[
+  "sources": [
     {
       "label": "S1 \u2014 ActuIA \u2014 \u00ab OpenAI lance GPT-6.3 Astra, au m\u00eame tarif que GPT-6.2 Astra : 8 dollars le million de tokens en entr\u00e9e, 40 en sortie \u00bb",
-      "re
-f": "https://www.actuia.com/veille/2026-12-12/",
-      "fiabilite": "5/5",
+      "ref": "https://www.actuia.com/veille/2026-12-12/",
+      "fiabilite": 5,
       "maj": "12/12/2026"
     },
     {
-      "label": "S2 \u2014 ActuIA \u2014 \u00ab Selon OpenAI, Mozilla a trouv\u00e9 146
- bugs dans Firefox en trois semaines avec GPT-6 Cyber, dont 17 de gravit\u00e9 \u00e9lev\u00e9e \u00bb",
+      "label": "S2 \u2014 ActuIA \u2014 \u00ab Selon OpenAI, Mozilla a trouv\u00e9 146 bugs dans Firefox en trois semaines avec GPT-6 Cyber, dont 17 de gravit\u00e9 \u00e9lev\u00e9e \u00bb",
       "ref": "https://www.actuia.com/veille/2026-12-12/",
-      "fiabilite": "5/5",
-      "maj"
-: "11/12/2026"
-    },
-    {
-      "label": "S3 \u2014 ActuIA \u2014 \u00ab Le gouverneur de Californie Gavin Newsom signe un d\u00e9cret sur l\u2019IA : proc\u00e9dure d\u2019arr\u00eat d\u2019urgence
-, indicateurs d\u2019auto-am\u00e9lioration r\u00e9cursive \u00bb",
-      "ref": "https://www.actuia.com/veille/2026-12-12/",
-      "fiabilite": "5/5",
+      "fiabilite": 5,
       "maj": "11/12/2026"
     },
     {
-      "la
-bel": "S4 \u2014 ActuIA \u2014 \u00ab Selon Federal News Network, le m\u00e9morandum NSPM-19 de Donald Trump donne 90 jours aux agences f\u00e9d\u00e9rales pour \u00e9valuer leurs syst\u00e8mes expos\
-u00e9s \u00e0 Internet \u00bb",
+      "label": "S3 \u2014 ActuIA \u2014 \u00ab Le gouverneur de Californie Gavin Newsom signe un d\u00e9cret sur l\u2019IA : proc\u00e9dure d\u2019arr\u00eat d\u2019urgence, indicateurs d\u2019auto-am\u00e9lioration r\u00e9cursive \u00bb",
       "ref": "https://www.actuia.com/veille/2026-12-12/",
-      "fiabilite": "5/5",
+      "fiabilite": 5,
       "maj": "11/12/2026"
     },
     {
-      "label": "S5 \u2014 ActuIA \u2014 \u00a
-b Selon National Nurses United, les infirmi\u00e8res de 22 sites Kaiser Permanente pr\u00e9viennent d\u2019une gr\u00e8ve de deux jours d\u00e8s le 21 d\u00e9cembre \u00bb",
-      "ref": "https://www.
-actuia.com/veille/2026-12-12/",
-      "fiabilite": "4/5",
+      "label": "S4 \u2014 ActuIA \u2014 \u00ab Selon Federal News Network, le m\u00e9morandum NSPM-19 de Donald Trump donne 90 jours aux agences f\u00e9d\u00e9rales pour \u00e9valuer leurs syst\u00e8mes expos\u00e9s \u00e0 Internet \u00bb",
+      "ref": "https://www.actuia.com/veille/2026-12-12/",
+      "fiabilite": 5,
       "maj": "11/12/2026"
     },
     {
-      "label": "S6 \u2014 Euronews \u2014 \u00ab OpenAI et Anthropic plaident pour freiner l\u2019IA su
-perintelligente \u00bb",
+      "label": "S5 \u2014 ActuIA \u2014 \u00ab Selon National Nurses United, les infirmi\u00e8res de 22 sites Kaiser Permanente pr\u00e9viennent d\u2019une gr\u00e8ve de deux jours d\u00e8s le 21 d\u00e9cembre \u00bb",
+      "ref": "https://www.actuia.com/veille/2026-12-12/",
+      "fiabilite": 4,
+      "maj": "11/12/2026"
+    },
+    {
+      "label": "S6 \u2014 Euronews \u2014 \u00ab OpenAI et Anthropic plaident pour freiner l\u2019IA superintelligente \u00bb",
       "ref": "https://fr.euronews.com/2026/12/01/openai-et-anthropic-plaident-pour-freiner-lia-superintelligente",
-      "fiabilite": "4/5",
+      "fiabilite": 4,
       "maj": "01/12/2026"
     },
- 
-   {
+    {
       "label": "S7 \u2014 AFP \u2014 \u00ab Mistral AI est un \"bien public europ\u00e9en\" derri\u00e8re lequel il faut \"faire bloc\" (Macron) \u00bb",
       "ref": "news-Mp3A20xe",
-      "fiab
-ilite": "5/5",
+      "fiabilite": 5,
       "maj": "10/12/2026"
     },
     {
-      "label": "S8 \u2014 AFP \u2014 \u00ab Le magazine Time nomme le patron d\u2019Anthropic, Dario Amodei, \"personnalit\u00e9 de l\u2019ann\u00
-e9e\" \u00bb",
+      "label": "S8 \u2014 AFP \u2014 \u00ab Le magazine Time nomme le patron d\u2019Anthropic, Dario Amodei, \"personnalit\u00e9 de l\u2019ann\u00e9e\" \u00bb",
       "ref": "news-f41VOgQs",
-      "fiabilite": "5/5",
+      "fiabilite": 5,
       "maj": "10/12/2026"
     },
     {
-      "label": "S9 \u2014 AFP \u2014 \u00ab Jensen Huang annonce un renforcement par Nvidi
-a du contr\u00f4le de l\u2019utilisation de ses puces \u00bb",
+      "label": "S9 \u2014 AFP \u2014 \u00ab Jensen Huang annonce un renforcement par Nvidia du contr\u00f4le de l\u2019utilisation de ses puces \u00bb",
       "ref": "news-GoyoVfzg",
-      "fiabilite": "5/5",
+      "fiabilite": 5,
       "maj": "10/12/2026"
     },
     {
-      "label": "S10 \u2014 France 24 \u201
-4 \u00ab Scandale Nvidia : Jensen Huang a admis un d\u00e9tournement de puces vers la Chine \u00bb",
-      "ref": "https://www.france24.com/fr/%C3%A9co-tech/20261202-audition-jensen-huang-congres-patr
-on-de-nvidia-juge-tres-naif-peu-transparent",
-      "fiabilite": "5/5",
+      "label": "S10 \u2014 France 24 \u2014 \u00ab Scandale Nvidia : Jensen Huang a admis un d\u00e9tournement de puces vers la Chine \u00bb",
+      "ref": "https://www.france24.com/fr/%C3%A9co-tech/20261202-audition-jensen-huang-congres-patron-de-nvidia-juge-tres-naif-peu-transparent",
+      "fiabilite": 5,
       "maj": "02/12/2026"
     },
     {
-      "label": "S11 \u2014 SpaceX France \u2014 \u00ab Starship 16 report\u00e9 au 20 d\u
-00e9cembre au plus t\u00f4t, selon un NOTAM \u00bb",
+      "label": "S11 \u2014 SpaceX France \u2014 \u00ab Starship 16 report\u00e9 au 20 d\u00e9cembre au plus t\u00f4t, selon un NOTAM \u00bb",
       "ref": "https://www.spacexfrance.com/starship-16-report-20-decembre-notam/",
-      "fiabilite": "4/5",
+      "fiabilite": 4,
       "maj": "12/12/2026"
     },
     {
-
       "label": "S12 \u2014 SpaceX France \u2014 \u00ab Starship 16 : le Booster 23 aurait enfin allum\u00e9 ses 33 moteurs Raptor, derni\u00e8re grande \u00e9tape avant le vol \u00bb",
-      "ref": "
-https://www.spacexfrance.com/starship/",
-      "fiabilite": "4/5",
+      "ref": "https://www.spacexfrance.com/starship/",
+      "fiabilite": 4,
       "maj": "12/12/2026"
     },
     {
-      "label": "S13 \u2014 Florida Today \u2014 \u00ab SpaceX Starship Super Heavy comes to Fl
-orida as first launch nears \u00bb",
-      "ref": "https://www.floridatoday.com/story/tech/science/space/spacex/2026/12/12/spacex-starship-super-heavy-comes-to-florida-as-first-launch-nears/9319581200
-7/",
-      "fiabilite": "4/5",
+      "label": "S13 \u2014 Florida Today \u2014 \u00ab SpaceX Starship Super Heavy comes to Florida as first launch nears \u00bb",
+      "ref": "https://www.floridatoday.com/story/tech/science/space/spacex/2026/12/12/spacex-starship-super-heavy-comes-to-florida-as-first-launch-nears/93195812007/",
+      "fiabilite": 4,
       "maj": "12/12/2026"
     },
     {
       "label": "S14 \u2014 SpaceX \u2014 \u00ab Starship Flight 15 \u00bb",
-      "ref": "https://www.spacex.com/launches/starship
--flight-15",
-      "fiabilite": "5/5",
+      "ref": "https://www.spacex.com/launches/starship-flight-15",
+      "fiabilite": 5,
       "maj": "14/11/2026"
     },
     {
-      "label": "S15 \u2014 France 24 \u2014 \u00ab SpaceX r\u00e9ussit pour la premi\u00e8re fois \u00e0 rattraper l\u2019
-\u00e9tage sup\u00e9rieur de la m\u00e9gafus\u00e9e Starship \u00bb",
-      "ref": "https://www.france24.com/fr/%C3%A9co-tech/20261112-spacex-r%C3%A9ussit-pour-la-premi%C3%A8re-fois-%C3%A0-rattraper-l
--%C3%A9tage-sup%C3%A9rieur-de-la-m%C3%A9gafus%C3%A9e-starship",
-      "fiabilite": "5/5",
+      "label": "S15 \u2014 France 24 \u2014 \u00ab SpaceX r\u00e9ussit pour la premi\u00e8re fois \u00e0 rattraper l\u2019\u00e9tage sup\u00e9rieur de la m\u00e9gafus\u00e9e Starship \u00bb",
+      "ref": "https://www.france24.com/fr/%C3%A9co-tech/20261112-spacex-r%C3%A9ussit-pour-la-premi%C3%A8re-fois-%C3%A0-rattraper-l-%C3%A9tage-sup%C3%A9rieur-de-la-m%C3%A9gafus%C3%A9e-starship",
+      "fiabilite": 5,
       "maj": "12/11/2026"
     },
     {
-      "label": "S16 \u2014 RFI \u2014 \u00ab \u00c9tats-Unis : le Congr
-\u00e8s adopte un budget et \u00e9vite la paralysie de l\u2019\u00c9tat f\u00e9d\u00e9ral avant No\u00ebl \u00bb",
-      "ref": "https://www.rfi.fr/fr/am%C3%A9riques/20261212-%C3%A9tats-unis-le-congr%
-C3%A8s-adopte-un-budget-et-%C3%A9vite-la-paralysie-de-l-%C3%A9tat-f%C3%A9d%C3%A9ral-avant-no%C3%ABl",
-      "fiabilite": "5/5",
+      "label": "S16 \u2014 RFI \u2014 \u00ab \u00c9tats-Unis : le Congr\u00e8s adopte un budget et \u00e9vite la paralysie de l\u2019\u00c9tat f\u00e9d\u00e9ral avant No\u00ebl \u00bb",
+      "ref": "https://www.rfi.fr/fr/am%C3%A9riques/20261212-%C3%A9tats-unis-le-congr%C3%A8s-adopte-un-budget-et-%C3%A9vite-la-paralysie-de-l-%C3%A9tat-f%C3%A9d%C3%A9ral-avant-no%C3%ABl",
+      "fiabilite": 5,
       "maj": "12/12/2026"
     },
     {
-      "label": "S17 \u2014 La Pre
-sse canadienne (Le Soleil) \u2014 \u00ab Trump signe un projet de loi pour emp\u00eacher une paralysie des services publics \u00bb",
-      "ref": "https://www.lesoleil.com/affaires/2026/12/12/trump-si
-gne-un-projet-de-loi-pour-empecher-une-paralysie-des-services-publics-TBSFQSK5DVASBNLBPILHYT5PSU/",
-      "fiabilite": "5/5",
+      "label": "S17 \u2014 La Presse canadienne (Le Soleil) \u2014 \u00ab Trump signe un projet de loi pour emp\u00eacher une paralysie des services publics \u00bb",
+      "ref": "https://www.lesoleil.com/affaires/2026/12/12/trump-signe-un-projet-de-loi-pour-empecher-une-paralysie-des-services-publics-TBSFQSK5DVASBNLBPILHYT5PSU/",
+      "fiabilite": 5,
       "maj": "12/12/2026"
     },
     {
-      "label": "S18 \u2014 The Wash
-ington Post \u2014 \u00ab Site map - December 12, 2026 \u00bb (vote du S\u00e9nat sur le budget, fonctionnaire du State Department inculp\u00e9)",
-      "ref": "https://www.washingtonpost.com/sitemap/
-2026/12/12/",
-      "fiabilite": "4/5",
+      "label": "S18 \u2014 The Washington Post \u2014 \u00ab Site map - December 12, 2026 \u00bb (vote du S\u00e9nat sur le budget, fonctionnaire du State Department inculp\u00e9)",
+      "ref": "https://www.washingtonpost.com/sitemap/2026/12/12/",
+      "fiabilite": 4,
       "maj": "12/12/2026"
     },
     {
-      "label": "S19 \u2014 Public S\u00e9nat \u2014 \u00ab Budget 2027 : le gouvernement veut mettre les grandes entrepri
-ses davantage \u00e0 contribution \u00bb",
+      "label": "S19 \u2014 Public S\u00e9nat \u2014 \u00ab Budget 2027 : le gouvernement veut mettre les grandes entreprises davantage \u00e0 contribution \u00bb",
       "ref": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-gouvernement-veut-mettre-les-grandes-entreprises-davantage-a-contribution",
-    
-  "fiabilite": "4/5",
+      "fiabilite": 4,
       "maj": "11/12/2026"
     },
     {
-      "label": "S20 \u2014 L\u00e9giFiscal \u2014 \u00ab PLF 2027 : le retour de la contribution exceptionnelle sur les b\u00e9n\u00e9fices
- des grandes entreprises confirm\u00e9 \u00bb",
-      "ref": "https://www.legifiscal.fr/actualites-fiscales/4612-plf-2027-retour-contribution-exceptionnelle-benefices-grandes-entreprises-confirme.html
-",
-      "fiabilite": "4/5",
-      "maj": "octobre 2026"
+      "label": "S20 \u2014 L\u00e9giFiscal \u2014 \u00ab PLF 2027 : le retour de la contribution exceptionnelle sur les b\u00e9n\u00e9fices des grandes entreprises confirm\u00e9 \u00bb",
+      "ref": "https://www.legifiscal.fr/actualites-fiscales/4612-plf-2027-retour-contribution-exceptionnelle-benefices-grandes-entreprises-confirme.html",
+      "fiabilite": 4,
+      "maj": "12/12/2026"
     },
     {
-      "label": "S21 \u2014 Alliance du Commerce \u2014 \u00ab Budget 2027 : les mesures fiscales cl\u00e9s \u00bb (contribution pr
-orog\u00e9e \u00e0 taux r\u00e9duits, 15,7 % entre 1,5 et 3 Md)",
+      "label": "S21 \u2014 Alliance du Commerce \u2014 \u00ab Budget 2027 : les mesures fiscales cl\u00e9s \u00bb (contribution prorog\u00e9e \u00e0 taux r\u00e9duits, 15,7 % entre 1,5 et 3 Md)",
       "ref": "https://alliancecommerce.org/budget-2027-plf-mesures-fiscales-commerce/",
-      "fiabilite": "4/5",
-      "maj": "octobr
-e 2026"
+      "fiabilite": 4,
+      "maj": "12/12/2026"
     },
     {
       "label": "S22 \u2014 Polyfact \u2014 \u00ab L\u2019essentiel du jour, samedi 12 d\u00e9cembre 2026 \u00bb (motions, 49.3, abattement, donations, CMP)",
-      "ref": "https:/
-/www.polyfact.com/blog/essentiel-du-jour/2026-12-12",
-      "fiabilite": "4/5",
+      "ref": "https://www.polyfact.com/blog/essentiel-du-jour/2026-12-12",
+      "fiabilite": 4,
       "maj": "12/12/2026"
     },
     {
-      "label": "S23 \u2014 La Tribune Quotidien \u2014 \u00ab \u00c9dition du 12 
-d\u00e9cembre 2026 \u00bb (\u00ab les grandes entreprises mises \u00e0 contribution pour r\u00e9duire le d\u00e9ficit \u00bb)",
-      "ref": "https://kiosque.latribune.fr/catalog/la-tribune-quotidien/
-edition-nationale/2026-12-12",
-      "fiabilite": "4/5",
+      "label": "S23 \u2014 La Tribune Quotidien \u2014 \u00ab \u00c9dition du 12 d\u00e9cembre 2026 \u00bb (\u00ab les grandes entreprises mises \u00e0 contribution pour r\u00e9duire le d\u00e9ficit \u00bb)",
+      "ref": "https://kiosque.latribune.fr/catalog/la-tribune-quotidien/edition-nationale/2026-12-12",
+      "fiabilite": 4,
       "maj": "12/12/2026"
     },
     {
-      "label": "S24 \u2014 CMS Law \u2014 \u00ab Contribution exceptionnelle des grandes entreprises : d
-es commentaires bienvenus, une reconduction plausible \u00bb",
-      "ref": "https://cms.law/fr/fra/legal-updates/contribution-exceptionnelle-des-grandes-entreprises-des-commentaires-bienvenus-une-rec
-onduction-plausible",
-      "fiabilite": "4/5",
+      "label": "S24 \u2014 CMS Law \u2014 \u00ab Contribution exceptionnelle des grandes entreprises : des commentaires bienvenus, une reconduction plausible \u00bb",
+      "ref": "https://cms.law/fr/fra/legal-updates/contribution-exceptionnelle-des-grandes-entreprises-des-commentaires-bienvenus-une-reconduction-plausible",
+      "fiabilite": 4,
       "maj": "21/10/2026"
     },
     {
-      "label": "S25 \u2014 L\u00e9gifrance \u2014 \u00ab LOI n\u00b0 2026-1158 du 11 d\u00e9cembre 2026 visant \u
-00e0 reconna\u00eetre une politique nationale d\u2019adaptation au changement climatique et \u00e0 adapter les m\u00e9canismes d\u2019assurance \u00bb",
-      "ref": "https://www.legifrance.gouv.fr/jo
-rf/id/JORFTEXT000055240167",
-      "fiabilite": "5/5",
+      "label": "S25 \u2014 L\u00e9gifrance \u2014 \u00ab LOI n\u00b0 2026-1158 du 11 d\u00e9cembre 2026 visant \u00e0 reconna\u00eetre une politique nationale d\u2019adaptation au changement climatique et \u00e0 adapter les m\u00e9canismes d\u2019assurance \u00bb",
+      "ref": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055240167",
+      "fiabilite": 5,
       "maj": "12/12/2026"
     },
     {
-      "label": "S26 \u2014 Gossement Avocats \u2014 \u00ab La loi n\u00b0 2026-1158 du 11 d\u00e9cembre 20
-26\u2026 a \u00e9t\u00e9 publi\u00e9e au Journal officiel \u00bb (analyse juridique)",
-      "ref": "https://www.gossement-avocats.com/blog/adaptation-au-changement-climatique-la-loi-n-2026-1158-du-11
--decembre-2026-visant-a-reconnaitre-une-politique-nationale-dadaptation-au-changement-climatique-et-a-adapter-les-mecanismes-das/",
-      "fiabilite": "4/5",
+      "label": "S26 \u2014 Gossement Avocats \u2014 \u00ab La loi n\u00b0 2026-1158 du 11 d\u00e9cembre 2026\u2026 a \u00e9t\u00e9 publi\u00e9e au Journal officiel \u00bb (analyse juridique)",
+      "ref": "https://www.gossement-avocats.com/blog/adaptation-au-changement-climatique-la-loi-n-2026-1158-du-11-decembre-2026-visant-a-reconnaitre-une-politique-nationale-dadaptation-au-changement-climatique-et-a-adapter-les-mecanismes-das/",
+      "fiabilite": 4,
       "maj": "12/12/2026"
     },
     {
-   
-   "label": "S27 \u2014 Minist\u00e8re de la Transition \u00e9cologique \u2014 \u00ab La France adopte une trajectoire de r\u00e9chauffement de r\u00e9f\u00e9rence pour guider l\u2019adaptation au cha
-ngement climatique \u00bb",
+      "label": "S27 \u2014 Minist\u00e8re de la Transition \u00e9cologique \u2014 \u00ab La France adopte une trajectoire de r\u00e9chauffement de r\u00e9f\u00e9rence pour guider l\u2019adaptation au changement climatique \u00bb",
       "ref": "https://www.ecologie.gouv.fr/presse/france-adopte-trajectoire-rechauffement-reference-guider-ladaptation-changement-climatique",
-      "fiabilite": "5/5",
-   
-   "maj": "2026"
+      "fiabilite": 5,
+      "maj": "12/12/2026"
     },
     {
-      "label": "S28 \u2014 L\u00e9gifrance \u2014 \u00ab Arr\u00eat\u00e9 du 23 janvier 2026 fixant la trajectoire de r\u00e9chauffement de r\u00e9f\u00e9rence pour l\u20
-19adaptation au changement climatique \u00bb",
+      "label": "S28 \u2014 L\u00e9gifrance \u2014 \u00ab Arr\u00eat\u00e9 du 23 janvier 2026 fixant la trajectoire de r\u00e9chauffement de r\u00e9f\u00e9rence pour l\u2019adaptation au changement climatique \u00bb",
       "ref": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000053399165/2026-11-25",
-      "fiabilite": "5/5",
+      "fiabilite": 5,
       "maj": "23/01/2026"
     },
     {
- 
-     "label": "S29 \u2014 DIKOO \u2014 \u00ab Catastrophes naturelles : la loi encadre la r\u00e9paration r\u00e9siliente et le plan d\u2019adaptation \u00bb",
-      "ref": "https://www.dikoo.fr/actua
-lites/catastrophes-naturelles-la-loi-encadre-la-reparation-resiliente-et-le-plan",
-      "fiabilite": "4/5",
+      "label": "S29 \u2014 DIKOO \u2014 \u00ab Catastrophes naturelles : la loi encadre la r\u00e9paration r\u00e9siliente et le plan d\u2019adaptation \u00bb",
+      "ref": "https://www.dikoo.fr/actualites/catastrophes-naturelles-la-loi-encadre-la-reparation-resiliente-et-le-plan",
+      "fiabilite": 4,
       "maj": "12/12/2026"
     },
     {
-      "label": "S30 \u2014 Polyfact \u2014 \u00ab Le
- Journal officiel du jour, samedi 12 d\u00e9cembre 2026 \u00bb (loi 2026-1158, loi sur le r\u00e9chauffement de r\u00e9f\u00e9rence)",
-      "ref": "https://www.polyfact.com/blog/journal-officiel/2026
--12-12",
-      "fiabilite": "4/5",
+      "label": "S30 \u2014 Polyfact \u2014 \u00ab Le Journal officiel du jour, samedi 12 d\u00e9cembre 2026 \u00bb (loi 2026-1158, loi sur le r\u00e9chauffement de r\u00e9f\u00e9rence)",
+      "ref": "https://www.polyfact.com/blog/journal-officiel/2026-12-12",
+      "fiabilite": 4,
       "maj": "12/12/2026"
     },
     {
       "label": "S31 \u2014 Variety \u2014 \u00ab The Game Awards 2026 Winners : GTA 6 dominates with 10 wins \u00bb",
-      "r
-ef": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/",
-      "fiabilite": "4/5",
+      "ref": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/",
+      "fiabilite": 4,
       "maj": "10/12/2026"
     },
     {
-      "label": "S32 \u2014 GameSpot \u2014 \u0
-0ab All The Game Awards 2026 Winners Revealed \u00bb",
+      "label": "S32 \u2014 GameSpot \u2014 \u00ab All The Game Awards 2026 Winners Revealed \u00bb",
       "ref": "https://www.gamespot.com/articles/the-game-awards-2026-winners-nominees/",
-      "fiabilite": "4/5",
+      "fiabilite": 4,
       "maj": "10/12/2026"
-    
-},
+    },
     {
       "label": "S33 \u2014 UMGamer \u2014 \u00ab D\u00e9cembre 2026 : les principales sorties de jeux vid\u00e9o \u00bb (Path of Exile 2, Professor Layton, Dawn of War IV)",
-      "ref": "htt
-ps://umgamer.com/fr-fr/articles/decembre-2026-les-principales-sorties-de-jeux-video",
-      "fiabilite": "4/5",
+      "ref": "https://umgamer.com/fr-fr/articles/decembre-2026-les-principales-sorties-de-jeux-video",
+      "fiabilite": 4,
       "maj": "02/12/2026"
     },
     {
-      "label": "S34 \u2014 L\u2019\u00c9claireur 
-Fnac \u2014 \u00ab Les sorties jeux vid\u00e9o les plus attendues du mois de d\u00e9cembre 2026 \u00bb",
-      "ref": "https://leclaireur.fnac.com/selection/cp50160-les-sorties-jeux-video-les-plus-att
-endues-du-mois-de-decembre-2026/",
-      "fiabilite": "4/5",
+      "label": "S34 \u2014 L\u2019\u00c9claireur Fnac \u2014 \u00ab Les sorties jeux vid\u00e9o les plus attendues du mois de d\u00e9cembre 2026 \u00bb",
+      "ref": "https://leclaireur.fnac.com/selection/cp50160-les-sorties-jeux-video-les-plus-attendues-du-mois-de-decembre-2026/",
+      "fiabilite": 4,
       "maj": "02/12/2026"
     },
     {
-      "label": "S35 \u2014 PlayStation \u2014 \u00ab Ce mois-ci sur PlayStation \u2014 sorties PS5, 
-d\u00e9cembre 2026 \u00bb",
+      "label": "S35 \u2014 PlayStation \u2014 \u00ab Ce mois-ci sur PlayStation \u2014 sorties PS5, d\u00e9cembre 2026 \u00bb",
       "ref": "https://www.playstation.com/fr-ca/editorial/this-month-on-playstation/",
-      "fiabilite": "4/5",
-      "maj": "d\u00e9cembre 2026"
+      "fiabilite": 4,
+      "maj": "12/12/2026"
     },
     {
-      "label
-": "S36 \u2014 Nintendo \u2014 \u00ab Jeux \u00e0 venir \u2013 D\u00e9cembre 2026 \u00bb",
+      "label": "S36 \u2014 Nintendo \u2014 \u00ab Jeux \u00e0 venir \u2013 D\u00e9cembre 2026 \u00bb",
       "ref": "https://www.nintendo.com/fr-fr/News/2026/Decembre/Jeux-a-venir-Decembre-2026-3255475.html",
-   
-   "fiabilite": "5/5",
+      "fiabilite": 5,
       "maj": "30/11/2026"
     },
     {
-      "label": "S37 \u2014 OWLCINE \u2014 \u00ab Sorties de d\u00e9cembre 2026 : les films et s\u00e9ries du mois, du 2 au 30 d\u00e9cembr
-e \u00bb",
+      "label": "S37 \u2014 OWLCINE \u2014 \u00ab Sorties de d\u00e9cembre 2026 : les films et s\u00e9ries du mois, du 2 au 30 d\u00e9cembre \u00bb",
       "ref": "https://owlcine.fr/actus/sorties-de-decembre-2026-les-films-et-series-du-mois-du-2-au-30-decembre",
-      "fiabilite": "4/5",
+      "fiabilite": 4,
       "maj": "22/11/2026"
     },
     {
-      "lab
-el": "S38 \u2014 Path\u00e9 \u2014 \u00ab Les films de d\u00e9cembre 2026 \u00e0 voir au cin\u00e9ma \u00bb (Ast\u00e9rix - Le Royaume de Nubie)",
-      "ref": "https://www.pathe.fr/actualites/les-fil
-ms-de-decembre-2026-a-voir-au-cinema",
-      "fiabilite": "4/5",
+      "label": "S38 \u2014 Path\u00e9 \u2014 \u00ab Les films de d\u00e9cembre 2026 \u00e0 voir au cin\u00e9ma \u00bb (Ast\u00e9rix - Le Royaume de Nubie)",
+      "ref": "https://www.pathe.fr/actualites/les-films-de-decembre-2026-a-voir-au-cinema",
+      "fiabilite": 4,
       "maj": "10/11/2026"
     },
     {
-      "label": "S39 \u2014 CANAL+ \u2014 \u00ab Calendrier des sorties films - d\u00e9cembre 202
-6 \u00bb",
+      "label": "S39 \u2014 CANAL+ \u2014 \u00ab Calendrier des sorties films - d\u00e9cembre 2026 \u00bb",
       "ref": "https://www.canalplus.com/articles/cinema/calendrier-des-sorties-films-decembre-2026",
-      "fiabilite": "4/5",
+      "fiabilite": 4,
       "maj": "02/12/2026"
     },
     {
-      "label": "S40 \u2
-014 Parutio \u2014 \u00ab Sorties de d\u00e9cembre 2026 \u00bb (87 sorties de livres)",
+      "label": "S40 \u2014 Parutio \u2014 \u00ab Sorties de d\u00e9cembre 2026 \u00bb (87 sorties de livres)",
       "ref": "https://parutio.com/sorties/2026-12",
-      "fiabilite": "4/5",
-      "maj": "d\u00e9cembre 2026"
-
+      "fiabilite": 4,
+      "maj": "12/12/2026"
     },
     {
       "label": "S41 \u2014 Geek Planet \u2014 \u00ab Les sorties livres de d\u00e9cembre 2026 : l\u2019agenda du mois \u00bb",
-      "ref": "https://www.geek-planet.com/fr/france/news/liv
-res/agenda-livres-2026-12",
-      "fiabilite": "4/5",
+      "ref": "https://www.geek-planet.com/fr/france/news/livres/agenda-livres-2026-12",
+      "fiabilite": 4,
       "maj": "01/12/2026"
     },
     {
-      "label": "S42 \u2014 France 24 \u2014 \u00ab Pour ses 40 ans, le mus\u00e9e d\u2019Orsay s\u2019ambia
-nce avec une boum de Thomas Jolly \u00bb",
+      "label": "S42 \u2014 France 24 \u2014 \u00ab Pour ses 40 ans, le mus\u00e9e d\u2019Orsay s\u2019ambiance avec une boum de Thomas Jolly \u00bb",
       "ref": "https://www.france24.com/fr/info-en-continu/20261210-pour-ses-40-ans-le-mus%C3%A9e-d-orsay-s-ambiance-avec-une-boum-de-thomas-jolly",
-      "fi
-abilite": "5/5",
+      "fiabilite": 5,
       "maj": "10/12/2026"
     },
     {
-      "label": "S43 \u2014 Brightsurf \u2014 \u00ab Science News Archive December 2026 \u00bb (American Society of Hematology, dr\u00e9panocytos
-e, 12/12/2026)",
+      "label": "S43 \u2014 Brightsurf \u2014 \u00ab Science News Archive December 2026 \u00bb (American Society of Hematology, dr\u00e9panocytose, 12/12/2026)",
       "ref": "https://www.brightsurf.com/archive/2026/december",
-      "fiabilite": "4/5",
+      "fiabilite": 4,
       "maj": "12/12/2026"
     },
     {
-      "label": "S44 \u2014 Holocene \u2014 \u00ab Act
-ualit\u00e9 scientifique : d\u00e9couvertes et avanc\u00e9es \u2014 d\u00e9cembre 2026 \u00bb (calaos, olivine, \u00e9toiles mourantes, plan\u00e8te, volcan profond)",
-      "ref": "https://holocene.i
-nfo/fr/actualites/science/2026-12",
-      "fiabilite": "4/5",
+      "label": "S44 \u2014 Holocene \u2014 \u00ab Actualit\u00e9 scientifique : d\u00e9couvertes et avanc\u00e9es \u2014 d\u00e9cembre 2026 \u00bb (calaos, olivine, \u00e9toiles mourantes, plan\u00e8te, volcan profond)",
+      "ref": "https://holocene.info/fr/actualites/science/2026-12",
+      "fiabilite": 4,
       "maj": "12/12/2026"
     },
     {
-      "label": "S45 \u2014 M\u00e9t\u00e9o-France \u2014 \u00ab Bilan climatique de l\u2019ann\u00e
-9e 2026, ann\u00e9e la plus chaude jamais enregistr\u00e9e en France \u00bb",
-      "ref": "https://meteofrance.com/actualites/bilan-climatique-de-lannee-2026-annee-la-plus-chaude-jamais-enregistree-e
-n-france",
-      "fiabilite": "5/5",
+      "label": "S45 \u2014 M\u00e9t\u00e9o-France \u2014 \u00ab Bilan climatique de l\u2019ann\u00e9e 2026, ann\u00e9e la plus chaude jamais enregistr\u00e9e en France \u00bb",
+      "ref": "https://meteofrance.com/actualites/bilan-climatique-de-lannee-2026-annee-la-plus-chaude-jamais-enregistree-en-france",
+      "fiabilite": 5,
       "maj": "03/12/2026"
     },
     {
-      "label": "S46 \u2014 La Cha\u00eene M\u00e9t\u00e9o \u2014 \u00ab Bilan m\u00e9t\u00e9o 2026 en France : chaleur recor
-d, s\u00e9cheresse historique et 100 000 hectares de v\u00e9g\u00e9tation br\u00fbl\u00e9s \u00bb",
-      "ref": "https://actualite.lachainemeteo.com/actualite-meteo/2026-12-03/bilan-meteo-2026-en-fra
-nce-chaleur-record-secheresse-historique-et-100-000-hectares-de-vegetation-brules-94871",
-      "fiabilite": "4/5",
+      "label": "S46 \u2014 La Cha\u00eene M\u00e9t\u00e9o \u2014 \u00ab Bilan m\u00e9t\u00e9o 2026 en France : chaleur record, s\u00e9cheresse historique et 100 000 hectares de v\u00e9g\u00e9tation br\u00fbl\u00e9s \u00bb",
+      "ref": "https://actualite.lachainemeteo.com/actualite-meteo/2026-12-03/bilan-meteo-2026-en-france-chaleur-record-secheresse-historique-et-100-000-hectares-de-vegetation-brules-94871",
+      "fiabilite": 4,
       "maj": "03/12/2026"
     },
     {
-      "label": "S47 \u2014 RFI \u2014 \u00ab 
-France : apr\u00e8s l\u2019\u00e9t\u00e9 caniculaire, le gouvernement veut mobiliser 50 milliards d\u2019euros pour l\u2019adaptation \u00bb",
-      "ref": "https://www.rfi.fr/fr/france/20261207-franc
-e-apr%C3%A8s-l-%C3%A9t%C3%A9-caniculaire-le-gouvernement-veut-mobiliser-50-milliards-d-euros-pour-l-adaptation",
-      "fiabilite": "5/5",
+      "label": "S47 \u2014 RFI \u2014 \u00ab France : apr\u00e8s l\u2019\u00e9t\u00e9 caniculaire, le gouvernement veut mobiliser 50 milliards d\u2019euros pour l\u2019adaptation \u00bb",
+      "ref": "https://www.rfi.fr/fr/france/20261207-france-apr%C3%A8s-l-%C3%A9t%C3%A9-caniculaire-le-gouvernement-veut-mobiliser-50-milliards-d-euros-pour-l-adaptation",
+      "fiabilite": 5,
       "maj": "07/12/2026"
     },
     {
-      "label": "S48 \u
-2014 ONU Info \u2014 \u00ab La COP31 s\u2019ach\u00e8ve sans accord final, les \u00e9nergies fossiles au c\u0153ur des divergences entre \u00c9tats \u00bb",
-      "ref": "https://news.un.org/fr/story/
-2026/11/1159887",
-      "fiabilite": "5/5",
-      "maj": "novembre 2026"
+      "label": "S48 \u2014 ONU Info \u2014 \u00ab La COP31 s\u2019ach\u00e8ve sans accord final, les \u00e9nergies fossiles au c\u0153ur des divergences entre \u00c9tats \u00bb",
+      "ref": "https://news.un.org/fr/story/2026/11/1159887",
+      "fiabilite": 5,
+      "maj": "12/12/2026"
     },
     {
-      "label": "S49 \u2014 IRIS \u2014 \u00ab COP31 : un revers pour le climat, une victoire pour les \u00e9nergie
-s fossiles \u00bb",
+      "label": "S49 \u2014 IRIS \u2014 \u00ab COP31 : un revers pour le climat, une victoire pour les \u00e9nergies fossiles \u00bb",
       "ref": "https://www.iris-france.org/cop31-un-revers-pour-le-climat-une-victoire-pour-les-energies-fossiles/",
-      "fiabilite": "4/5",
+      "fiabilite": 4,
       "maj": "01/12/2026"
     },
     {
-
       "label": "S50 \u2014 Lazard Fr\u00e8res Gestion \u2014 \u00ab COP31, la science ne suffit pas \u00bb (note ESG de d\u00e9cembre 2026)",
-      "ref": "https://www.lazardfreresgestion.com/fr/fr_f
-r/recherche-et-analyses/investissement-responsable/COP31-la-science-ne-suffit-pas",
-      "fiabilite": "4/5",
+      "ref": "https://www.lazardfreresgestion.com/fr/fr_fr/recherche-et-analyses/investissement-responsable/COP31-la-science-ne-suffit-pas",
+      "fiabilite": 4,
       "maj": "09/12/2026"
     },
     {
-      "label": "S51 \u2014 TV5Monde \u2014 \u00ab A
-ux Antilles, Macron fait son mea culpa et annonce de nouvelles mesures \u00bb (AFP)",
-      "ref": "https://information.tv5monde.com/france/aux-antilles-macron-fait-son-mea-culpa-et-annonce-de-nouvell
-es-mesures-2848628",
-      "fiabilite": "5/5",
+      "label": "S51 \u2014 TV5Monde \u2014 \u00ab Aux Antilles, Macron fait son mea culpa et annonce de nouvelles mesures \u00bb (AFP)",
+      "ref": "https://information.tv5monde.com/france/aux-antilles-macron-fait-son-mea-culpa-et-annonce-de-nouvelles-mesures-2848628",
+      "fiabilite": 5,
       "maj": "12/12/2026"
     },
     {
-      "label": "S52 \u2014 France 24 \u2014 \u00ab L\u2019hommage national \u00e0 Ginette Kolinka aura lieu jeudi 
-matin \u00bb (AFP)",
+      "label": "S52 \u2014 France 24 \u2014 \u00ab L\u2019hommage national \u00e0 Ginette Kolinka aura lieu jeudi matin \u00bb (AFP)",
       "ref": "https://www.france24.com/fr/info-en-continu/20261212-l-hommage-national-%C3%A0-ginette-kolinka-aura-lieu-jeudi-matin",
-      "fiabilite": "5/5",
-      "maj": "12/12/
-2026"
-    },
-    {
-      "label": "S53 \u2014 20 Minutes \u2014 \u00ab Pr\u00e9sidentielle 2027 : \"Il veut larguer tout et tout le monde\", Le Pen s\u2019attaque \u00e0 M\u00e9lenchon depuis Mayotte 
-\u00bb",
-      "ref": "https://www.20minutes.fr/politique/4269547-20261212-direct-presidentielle-2027-lecornu-salue-eloignement-crise-financiere-denonce-fuite-avant-candidats",
-      "fiabilite": "4/5
-",
+      "fiabilite": 5,
       "maj": "12/12/2026"
     },
     {
-      "label": "S54 \u2014 AFP \u2014 \u00ab Proc\u00e8s RN : l\u2019examen du pourvoi de Le Pen pourrait se tenir le 4 mars, avec une d\u00e9cision avant la 
-pr\u00e9sidentielle \u00bb",
+      "label": "S53 \u2014 20 Minutes \u2014 \u00ab Pr\u00e9sidentielle 2027 : \"Il veut larguer tout et tout le monde\", Le Pen s\u2019attaque \u00e0 M\u00e9lenchon depuis Mayotte \u00bb",
+      "ref": "https://www.20minutes.fr/politique/4269547-20261212-direct-presidentielle-2027-lecornu-salue-eloignement-crise-financiere-denonce-fuite-avant-candidats",
+      "fiabilite": 4,
+      "maj": "12/12/2026"
+    },
+    {
+      "label": "S54 \u2014 AFP \u2014 \u00ab Proc\u00e8s RN : l\u2019examen du pourvoi de Le Pen pourrait se tenir le 4 mars, avec une d\u00e9cision avant la pr\u00e9sidentielle \u00bb",
       "ref": "news-TiXHCeSB",
-      "fiabilite": "5/5",
+      "fiabilite": 5,
       "maj": "10/12/2026"
     },
     {
-      "label": "S55 \u2014 AFP \u2014 \u00ab Aux Antilles, Macron fait son m
-ea culpa et annonce de nouvelles mesures \u00bb",
+      "label": "S55 \u2014 AFP \u2014 \u00ab Aux Antilles, Macron fait son mea culpa et annonce de nouvelles mesures \u00bb",
       "ref": "news-hXH29TYm",
-      "fiabilite": "5/5",
+      "fiabilite": 5,
       "maj": "12/12/2026"
     },
     {
-      "label": "S56 \u2014 Bloomberg \u2014 \u00ab Econ
-omics : Latest Central Bank News \u00bb (gouverneur Waller, 11/12/2026)",
+      "label": "S56 \u2014 Bloomberg \u2014 \u00ab Economics : Latest Central Bank News \u00bb (gouverneur Waller, 11/12/2026)",
       "ref": "https://www.bloomberg.com/economics/central-banks",
-      "fiabilite": "4/5",
+      "fiabilite": 4,
       "maj": "11/12/2026"
     },
- 
-   {
+    {
       "label": "S57 \u2014 AFP \u2014 \u00ab Guerre en Ukraine : Poutine d\u2019accord pour deux courtes tr\u00eaves \u00bb",
       "ref": "news-qsxcJiZc",
-      "fiabilite": "5/5",
-      "maj": 
-"11/12/2026"
+      "fiabilite": 5,
+      "maj": "11/12/2026"
     },
     {
       "label": "S58 \u2014 AFP \u2014 \u00ab Ukraine : Trump dit que Poutine a accept\u00e9 deux courtes tr\u00eaves pour les f\u00eates \u00bb",
-      "ref": "news-HPy0ogLt"
-,
-      "fiabilite": "5/5",
+      "ref": "news-HPy0ogLt",
+      "fiabilite": 5,
       "maj": "11/12/2026"
     },
     {
-      "label": "S59 \u2014 Chine Informations \u2014 \u00ab Chine le 12.12.26 : monnaie num\u00e9rique, insolite, C919, tourisme, Wan
-g Yi, spectacles \u00bb",
+      "label": "S59 \u2014 Chine Informations \u2014 \u00ab Chine le 12.12.26 : monnaie num\u00e9rique, insolite, C919, tourisme, Wang Yi, spectacles \u00bb",
       "ref": "https://chine.in/videos/monnaie-numerique-insolite-c_nrtCwp3rTu4.html",
-      "fiabilite": "4/5",
+      "fiabilite": 4,
       "maj": "12/12/2026"
     },
     {
-      "label": "S60 \u2
-014 AFP \u2014 \u00ab Chine : les exportations automobiles d\u00e9passent les 10 millions dans l\u2019ann\u00e9e pour la premi\u00e8re fois \u00bb",
+      "label": "S60 \u2014 AFP \u2014 \u00ab Chine : les exportations automobiles d\u00e9passent les 10 millions dans l\u2019ann\u00e9e pour la premi\u00e8re fois \u00bb",
       "ref": "news-vtcu4Omj",
-      "fiabilite": "5
-/5",
+      "fiabilite": 5,
       "maj": "10/12/2026"
     },
     {
       "label": "S61 \u2014 AFP \u2014 \u00ab Trump assure que la tr\u00eave commerciale avec la Chine sera \"prolong\u00e9e\" \u00bb",
-      "ref": "news-sm
-8G9Rap",
-      "fiabilite": "5/5",
+      "ref": "news-sm8G9Rap",
+      "fiabilite": 5,
       "maj": "10/12/2026"
     },
     {
-      "label": "S62 \u2014 Wikip\u00e9dia \u2014 \u00ab 2026 state visit by Kim Jong Un to China \u00bb (1-3 d\u00e9cembre, P\
-u00e9kin et Tianjin)",
+      "label": "S62 \u2014 Wikip\u00e9dia \u2014 \u00ab 2026 state visit by Kim Jong Un to China \u00bb (1-3 d\u00e9cembre, P\u00e9kin et Tianjin)",
       "ref": "https://en.wikipedia.org/wiki/2026_state_visit_by_Kim_Jong_Un_to_China",
-      "fiabilite": "3/5",
-      "maj": "12/2026"
-    },
-    {
-      "label": "S63 \u2014 F
-rance 24 \u2014 \u00ab Xi Jinping exprime son \"soutien ind\u00e9fectible\" \u00e0 Kim Jong-un lors de sa visite d\u2019\u00c9tat \u00e0 P\u00e9kin \u00bb",
-      "ref": "https://www.france24.com/fr/a
-sie-pacifique/20261201-le-dirigeant-nord-cor%C3%A9en-kim-jong-un-%C3%A0-p%C3%A9kin-pour-sa-premi%C3%A8re-visite-d-etat",
-      "fiabilite": "5/5",
-      "maj": "01/12/2026"
-    },
-    {
-      "label":
- "S64 \u2014 Conseil de l\u2019Union europ\u00e9enne \u2014 \u00ab G20 summit, United States, 14-15 December 2026 \u00bb",
-      "ref": "https://www.consilium.europa.eu/en/meetings/international-summi
-t/2026/12/14-15/",
-      "fiabilite": "5/5",
-      "maj": "12/2026"
-    },
-    {
-      "label": "S65 \u2014 USA Today \u2014 \u00ab G20 Summit will be in Florida for the first time next week \u00bb",
-
-      "ref": "https://www.usatoday.com/story/news/state/2026/12/08/when-where-what-g20-summit-florida-location-dates-who-hosting-which-countries-trump-doral/93126291007/",
-      "fiabilite": "4/5",
-  
-    "maj": "08/12/2026"
-    },
-    {
-      "label": "S66 \u2014 Point Presse Russie \u2014 \u00ab Journal de Russie \u2014 \u00e9dition du samedi 12 d\u00e9cembre 2026 \u00bb (appel Poutine-Trump 45 m
-in, \u00e9change 1 702/1 702, Kaliningrad)",
-      "ref": "https://point-presse-russie.fr/",
-      "fiabilite": "4/5",
+      "fiabilite": 3,
       "maj": "12/12/2026"
     },
     {
-      "label": "S67 \u2014 AFP \u2014 \u00
-ab Moscou veut que l\u2019\u00e9change de prisonniers entre Russie et Ukraine ait lieu \"avant le No\u00ebl catholique\", selon un conseiller du Kremlin \u00bb",
+      "label": "S63 \u2014 France 24 \u2014 \u00ab Xi Jinping exprime son \"soutien ind\u00e9fectible\" \u00e0 Kim Jong-un lors de sa visite d\u2019\u00c9tat \u00e0 P\u00e9kin \u00bb",
+      "ref": "https://www.france24.com/fr/asie-pacifique/20261201-le-dirigeant-nord-cor%C3%A9en-kim-jong-un-%C3%A0-p%C3%A9kin-pour-sa-premi%C3%A8re-visite-d-etat",
+      "fiabilite": 5,
+      "maj": "01/12/2026"
+    },
+    {
+      "label": "S64 \u2014 Conseil de l\u2019Union europ\u00e9enne \u2014 \u00ab G20 summit, United States, 14-15 December 2026 \u00bb",
+      "ref": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/",
+      "fiabilite": 5,
+      "maj": "12/12/2026"
+    },
+    {
+      "label": "S65 \u2014 USA Today \u2014 \u00ab G20 Summit will be in Florida for the first time next week \u00bb",
+      "ref": "https://www.usatoday.com/story/news/state/2026/12/08/when-where-what-g20-summit-florida-location-dates-who-hosting-which-countries-trump-doral/93126291007/",
+      "fiabilite": 4,
+      "maj": "08/12/2026"
+    },
+    {
+      "label": "S66 \u2014 Point Presse Russie \u2014 \u00ab Journal de Russie \u2014 \u00e9dition du samedi 12 d\u00e9cembre 2026 \u00bb (appel Poutine-Trump 45 min, \u00e9change 1 702/1 702, Kaliningrad)",
+      "ref": "https://point-presse-russie.fr/",
+      "fiabilite": 4,
+      "maj": "12/12/2026"
+    },
+    {
+      "label": "S67 \u2014 AFP \u2014 \u00ab Moscou veut que l\u2019\u00e9change de prisonniers entre Russie et Ukraine ait lieu \"avant le No\u00ebl catholique\", selon un conseiller du Kremlin \u00bb",
       "ref": "news-wcjJvICO",
-      "f
-iabilite": "5/5",
+      "fiabilite": 5,
       "maj": "11/12/2026"
     },
     {
-      "label": "S68 \u2014 Le Grand Continent \u2014 \u00ab La Russie cible le d\u00e9bat d\u00e9mocratique europ\u00e9en avec des op\u00e9rati
-ons d\u2019ing\u00e9rence \u00bb",
+      "label": "S68 \u2014 Le Grand Continent \u2014 \u00ab La Russie cible le d\u00e9bat d\u00e9mocratique europ\u00e9en avec des op\u00e9rations d\u2019ing\u00e9rence \u00bb",
       "ref": "https://legrandcontinent.eu/fr/2026/12/12/la-russie-cible-le-debat-democratique-europeen-avec-des-operations-dingerence/",
-      "fiabilite": "4/5",
-  
-    "maj": "12/12/2026"
+      "fiabilite": 4,
+      "maj": "12/12/2026"
     },
     {
       "label": "S69 \u2014 AFP \u2014 \u00ab Poutine apporte son soutien \u00e0 la reconduction de la cheffe de la Banque centrale russe \u00bb",
-      "ref": "new
-s-XoWk6RB5",
-      "fiabilite": "5/5",
+      "ref": "news-XoWk6RB5",
+      "fiabilite": 5,
       "maj": "10/12/2026"
     },
     {
-      "label": "S70 \u2014 RBC \u2014 \u00ab \u0412\u043b\u0430\u0441\u0442\u0438 \u0421\u0428\u0410 \u0441\u043e\u043e\u0
-431\u0449\u0438\u043b\u0438 \u043e\u0431 \u043e\u0441\u0432\u043e\u0431\u043e\u0436\u0434\u0435\u043d\u0438\u0438 \u0436\u0443\u0440\u043d\u0430\u043b\u0438\u0441\u0442\u0430 \u0410\u043a\u0438\u043d\
-u0447\u0435\u043d\u043a\u043e \u0438\u0437-\u043f\u043e\u0434 \u0441\u0442\u0440\u0430\u0436\u0438 \u00bb",
+      "label": "S70 \u2014 RBC \u2014 \u00ab \u0412\u043b\u0430\u0441\u0442\u0438 \u0421\u0428\u0410 \u0441\u043e\u043e\u0431\u0449\u0438\u043b\u0438 \u043e\u0431 \u043e\u0441\u0432\u043e\u0431\u043e\u0436\u0434\u0435\u043d\u0438\u0438 \u0436\u0443\u0440\u043d\u0430\u043b\u0438\u0441\u0442\u0430 \u0410\u043a\u0438\u043d\u0447\u0435\u043d\u043a\u043e \u0438\u0437-\u043f\u043e\u0434 \u0441\u0442\u0440\u0430\u0436\u0438 \u00bb",
       "ref": "https://www.rbc.ru/politics/12/12/2026/6b1ceeac83397bfccd417087",
-      "fiabi
-lite": "4/5",
+      "fiabilite": 4,
       "maj": "12/12/2026"
     },
     {
       "label": "S71 \u2014 Latin Times \u2014 \u00ab U.S. Frees Russian State-TV Correspondent Mikhail Akinchenko After Trump-Putin Call \u00bb",
- 
-     "ref": "https://www.latintimes.com/us-frees-russian-state-tv-correspondent-mikhail-akinchenko-after-trump-putin-call-deportation-602654",
-      "fiabilite": "4/5",
+      "ref": "https://www.latintimes.com/us-frees-russian-state-tv-correspondent-mikhail-akinchenko-after-trump-putin-call-deportation-602654",
+      "fiabilite": 4,
       "maj": "12/12/2026"
-    }
-,
+    },
     {
       "label": "S72 \u2014 France 24 \u2014 \u00ab Ukraine : 25 morts dans des frappes russes, tr\u00eaves de No\u00ebl en discussion \u00bb (Zaporijjia, AFP)",
-      "ref": "https://www.franc
-e24.com/fr/info-en-continu/20261212-ukraine-25-morts-dans-des-frappes-russes-tr%C3%AAves-de-no%C3%ABl-en-discussion",
-      "fiabilite": "5/5",
+      "ref": "https://www.france24.com/fr/info-en-continu/20261212-ukraine-25-morts-dans-des-frappes-russes-tr%C3%AAves-de-no%C3%ABl-en-discussion",
+      "fiabilite": 5,
       "maj": "12/12/2026"
     },
     {
-      "label": "S
-73 \u2014 AFP \u2014 \u00ab Ukraine : Trump dit que Poutine a accept\u00e9 deux courtes tr\u00eaves (calendrier de Zelensky : 24-26 d\u00e9cembre, 31...) \u00bb",
+      "label": "S73 \u2014 AFP \u2014 \u00ab Ukraine : Trump dit que Poutine a accept\u00e9 deux courtes tr\u00eaves (calendrier de Zelensky : 24-26 d\u00e9cembre, 31...) \u00bb",
       "ref": "news-xJeVJtpp",
-      "
-fiabilite": "5/5",
+      "fiabilite": 5,
       "maj": "11/12/2026"
     },
     {
-      "label": "S74 \u2014 AFP \u2014 \u00ab Ukraine : Zelensky soutient le projet de cessez-le-feu en esp\u00e9rant qu\u2019il sera \"une cha
-nce pour arr\u00eater la guerre\" \u00bb",
+      "label": "S74 \u2014 AFP \u2014 \u00ab Ukraine : Zelensky soutient le projet de cessez-le-feu en esp\u00e9rant qu\u2019il sera \"une chance pour arr\u00eater la guerre\" \u00bb",
       "ref": "news-HK4ylCzn",
-      "fiabilite": "5/5",
+      "fiabilite": 5,
       "maj": "11/12/2026"
     },
     {
-      "label": "S75 \u2014 Al Jazeera \u2014 \u00ab Gadi Eisen
-kot becomes Israel\u2019s new prime minister, replacing Netanyahu \u00bb",
+      "label": "S75 \u2014 Al Jazeera \u2014 \u00ab Gadi Eisenkot becomes Israel\u2019s new prime minister, replacing Netanyahu \u00bb",
       "ref": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
-
-      "fiabilite": "4/5",
+      "fiabilite": 4,
       "maj": "10/12/2026"
     },
     {
-      "label": "S76 \u2014 AFP \u2014 \u00ab Isra\u00ebl : Eisenkot fait ses premiers pas au pouvoir, sous la pression de Netanyahu \u0
-0bb",
+      "label": "S76 \u2014 AFP \u2014 \u00ab Isra\u00ebl : Eisenkot fait ses premiers pas au pouvoir, sous la pression de Netanyahu \u00bb",
       "ref": "news-5xyl9ZsQ",
-      "fiabilite": "5/5",
+      "fiabilite": 5,
       "maj": "11/12/2026"
     },
     {
       "label": "S77 \u2014 Wikip\u00e9dia \u2014 \u00ab 2026 Israeli government formation \u00bb",
-
       "ref": "https://en.wikipedia.org/wiki/2026_Israeli_government_formation",
-      "fiabilite": "3/5",
-      "maj": "12/2026"
+      "fiabilite": 3,
+      "maj": "12/12/2026"
     },
     {
-      "label": "S78 \u2014 WarMonit \u2014 \u00ab Bulletin
- quotidien, 12 d\u00e9c. 2026 : tr\u00eave des f\u00eates au milieu d\u2019une frappe meurtri\u00e8re contre un bus \u00bb",
+      "label": "S78 \u2014 WarMonit \u2014 \u00ab Bulletin quotidien, 12 d\u00e9c. 2026 : tr\u00eave des f\u00eates au milieu d\u2019une frappe meurtri\u00e8re contre un bus \u00bb",
       "ref": "https://warmonit.com/fr/briefings/2026-12-12",
-      "fiabili
-te": "4/5",
+      "fiabilite": 4,
       "maj": "12/12/2026"
     },
     {
-      "label": "S79 \u2014 RFI \u2014 \u00ab \u00c0 la une : des frappes russes meurtri\u00e8res en Ukraine avant une possible tr\u00eave \u00bb (rev
-ue de presse internationale)",
-      "ref": "https://www.rfi.fr/fr/podcasts/revue-de-presse-internationale/20261212-%C3%A0-la-une-des-frappes-russes-meurtri%C3%A8res-en-ukraine-avant-une-possible-tr%C
-3%AAve",
-      "fiabilite": "5/5",
+      "label": "S79 \u2014 RFI \u2014 \u00ab \u00c0 la une : des frappes russes meurtri\u00e8res en Ukraine avant une possible tr\u00eave \u00bb (revue de presse internationale)",
+      "ref": "https://www.rfi.fr/fr/podcasts/revue-de-presse-internationale/20261212-%C3%A0-la-une-des-frappes-russes-meurtri%C3%A8res-en-ukraine-avant-une-possible-tr%C3%AAve",
+      "fiabilite": 5,
       "maj": "12/12/2026"
     },
     {
-      "label": "S80 \u2014 20 Minutes \u2014 \u00ab Guerre en Ukraine : l\u2019Ukraine sans doute au menu du G20, la possible 
-tr\u00eave de No\u00ebl salu\u00e9e \u00bb",
+      "label": "S80 \u2014 20 Minutes \u2014 \u00ab Guerre en Ukraine : l\u2019Ukraine sans doute au menu du G20, la possible tr\u00eave de No\u00ebl salu\u00e9e \u00bb",
       "ref": "https://www.20minutes.fr/monde/ukraine/4269604-20261212-guerre-ukraine-ukraine-doute-menu-g20-possible-treve-noel-saluee",
-      "fiabilite":
- "4/5",
+      "fiabilite": 4,
       "maj": "12/12/2026"
     },
     {
       "label": "S81 \u2014 AFP \u2014 \u00ab Foot : Hugo Lloris, capitaine des Bleus lors du deuxi\u00e8me titre mondial, prend sa retraite \u00bb",
-    
-  "ref": "news-RkHcamp4",
-      "fiabilite": "5/5",
+      "ref": "news-RkHcamp4",
+      "fiabilite": 5,
       "maj": "11/12/2026"
     },
     {
-      "label": "S82 \u2014 RFI \u2014 \u00ab Ligue 1 : le Paris SG remporte le derby parisien et prend le lar
-ge \u00bb (AFP)",
+      "label": "S82 \u2014 RFI \u2014 \u00ab Ligue 1 : le Paris SG remporte le derby parisien et prend le large \u00bb (AFP)",
       "ref": "https://www.rfi.fr/fr/sport/20261212-ligue-1-le-paris-sg-remporte-le-derby-parisien-et-prend-le-large",
-      "fiabilite": "5/5",
+      "fiabilite": 5,
       "maj": "12/12/2026"
     },
     {
-
       "label": "S83 \u2014 20 Minutes \u2014 \u00ab L\u2019\u00e9pid\u00e9mie de grippe s\u2019acc\u00e9l\u00e8re et touche d\u00e9sormais une large partie de l\u2019Hexagone \u00bb",
-      "ref": "h
-ttps://www.20minutes.fr/sante/4268997-20261209-epidemie-grippe-accelere-touche-desormais-large-partie-hexagone",
-      "fiabilite": "4/5",
+      "ref": "https://www.20minutes.fr/sante/4268997-20261209-epidemie-grippe-accelere-touche-desormais-large-partie-hexagone",
+      "fiabilite": 4,
       "maj": "09/12/2026"
     },
     {
-      "label": "S84 \u
-2014 Sant\u00e9 Matin \u2014 \u00ab Grippe : +68 % de passages aux urgences en une semaine \u00bb",
+      "label": "S84 \u2014 Sant\u00e9 Matin \u2014 \u00ab Grippe : +68 % de passages aux urgences en une semaine \u00bb",
       "ref": "https://www.santematin.fr/grippe-urgences-hausse-decembre-2026",
-      "fiabilite": "4
-/5",
+      "fiabilite": 4,
       "maj": "12/12/2026"
     },
     {
-      "label": "S85 \u2014 France 24 \u2014 \u00ab Emmanuel Macron annonce un hommage national pour Ginette Kolinka, infatigable passeuse de m\u00e9moire \u
-00bb",
+      "label": "S85 \u2014 France 24 \u2014 \u00ab Emmanuel Macron annonce un hommage national pour Ginette Kolinka, infatigable passeuse de m\u00e9moire \u00bb",
       "ref": "https://www.france24.com/fr/france/20261211-emmanuel-macron-hommage-national-ginette-kolinka-infatigable-passeuse-m%C3%A9moire",
-      "fiabilite": "5/5",
-      "maj": "11/12/2026
-"
+      "fiabilite": 5,
+      "maj": "11/12/2026"
     },
     {
       "label": "S86 \u2014 Euronews \u2014 \u00ab Catalogne : Carles Puigdemont, de retour d\u2019exil, promet de relancer le mouvement ind\u00e9pendantiste \u00bb",
-      "ref": "https
-://fr.euronews.com/2026/12/12/lindependantiste-catalan-puigdemont-de-retour-en-espagne-apres-neuf-ans-dexil",
-      "fiabilite": "4/5",
+      "ref": "https://fr.euronews.com/2026/12/12/lindependantiste-catalan-puigdemont-de-retour-en-espagne-apres-neuf-ans-dexil",
+      "fiabilite": 4,
       "maj": "12/12/2026"
     },
     {
-      "label": "S87 \u201
-4 Al Jazeera \u2014 \u00ab Catalan separatist Puigdemont returns to Spain after nine years of exile \u00bb",
-      "ref": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-retur
-ns-to-spain-after-nine-years-of-exile",
-      "fiabilite": "4/5",
+      "label": "S87 \u2014 Al Jazeera \u2014 \u00ab Catalan separatist Puigdemont returns to Spain after nine years of exile \u00bb",
+      "ref": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile",
+      "fiabilite": 4,
       "maj": "12/12/2026"
     },
     {
-      "label": "S88 \u2014 Polyfact \u2014 \u00ab Le Conseil constitutionnel d\u00e9clare contr
-aire \u00e0 la Constitution le dernier alin\u00e9a de l\u2019article 385 du code de proc\u00e9dure p\u00e9nale \u00bb (d\u00e9cision QPC du 10 d\u00e9cembre)",
-      "ref": "https://www.polyfact.com/b
-log/essentiel-du-jour/2026-12-12",
-      "fiabilite": "4/5",
-      "maj": "12/12/2026"
-    },
-    {
-      "label": "S89 \u2014 Polyfact \u2014 \u00ab D\u00e9cret n\u00b0 2026-1159 du 11 d\u00e9cembre 
-2026 sur la comp\u00e9tence des commissions pluridisciplinaires des mesures de s\u00fbret\u00e9 \u00bb",
+      "label": "S88 \u2014 Polyfact \u2014 \u00ab Le Conseil constitutionnel d\u00e9clare contraire \u00e0 la Constitution le dernier alin\u00e9a de l\u2019article 385 du code de proc\u00e9dure p\u00e9nale \u00bb (d\u00e9cision QPC du 10 d\u00e9cembre)",
       "ref": "https://www.polyfact.com/blog/essentiel-du-jour/2026-12-12",
-      "fiabilite": "
-4/5",
+      "fiabilite": 4,
       "maj": "12/12/2026"
     },
     {
-      "label": "S90 \u2014 Sport News Africa \u2014 \u00ab Direct : le fil du sport africain, samedi 12 d\u00e9cembre 2026 \u00bb (Fouzi Lekjaa r\u00e9\u00
-e9lu \u00e0 la FRMF)",
+      "label": "S89 \u2014 Polyfact \u2014 \u00ab D\u00e9cret n\u00b0 2026-1159 du 11 d\u00e9cembre 2026 sur la comp\u00e9tence des commissions pluridisciplinaires des mesures de s\u00fbret\u00e9 \u00bb",
+      "ref": "https://www.polyfact.com/blog/essentiel-du-jour/2026-12-12",
+      "fiabilite": 4,
+      "maj": "12/12/2026"
+    },
+    {
+      "label": "S90 \u2014 Sport News Africa \u2014 \u00ab Direct : le fil du sport africain, samedi 12 d\u00e9cembre 2026 \u00bb (Fouzi Lekjaa r\u00e9\u00e9lu \u00e0 la FRMF)",
       "ref": "https://sportnewsafrica.com/actualites/en-direct-fil-sport-africain-12-decembre-2026/",
-      "fiabilite": "4/5",
+      "fiabilite": 4,
       "maj": "12/12/2026"
     },
     {
-      "lab
-el": "S91 \u2014 Journal de Montr\u00e9al \u2014 \u00ab Sports \u2014 archives du samedi 12 d\u00e9cembre 2026 \u00bb (Paul Coffey sur Lane Hutson)",
-      "ref": "https://www.journaldemontreal.com/sp
-orts/archives/2026/12/12",
-      "fiabilite": "4/5",
+      "label": "S91 \u2014 Journal de Montr\u00e9al \u2014 \u00ab Sports \u2014 archives du samedi 12 d\u00e9cembre 2026 \u00bb (Paul Coffey sur Lane Hutson)",
+      "ref": "https://www.journaldemontreal.com/sports/archives/2026/12/12",
+      "fiabilite": 4,
       "maj": "12/12/2026"
     },
     {
-      "label": "S92 \u2014 Sport News Africa \u2014 \u00ab African sport news round-up, Saturday 12 December
- 2026 \u00bb (\u00e9quipe type de la 6e journ\u00e9e de Ligue des champions)",
+      "label": "S92 \u2014 Sport News Africa \u2014 \u00ab African sport news round-up, Saturday 12 December 2026 \u00bb (\u00e9quipe type de la 6e journ\u00e9e de Ligue des champions)",
       "ref": "https://sportnewsafrica.com/en/news/live-african-sport-news-feed-saturday-12-december-2026/",
-      "fiabil
-ite": "4/5",
+      "fiabilite": 4,
       "maj": "12/12/2026"
     },
     {
       "label": "S93 \u2014 ESA \u2014 \u00ab ESA Intermediate Ministerial Meeting 2026 \u00bb (Rome, 15 d\u00e9cembre)",
-      "ref": "https://www.e
-sa.int/events/esa-intermediate-ministerial-meeting-2026",
-      "fiabilite": "5/5",
-      "maj": "12/2026"
-    },
-    {
-      "label": "S94 \u2014 ESA \u2014 \u00ab Arrival : BepiColombo becomes first
- two-spacecraft mission at Mercury \u00bb",
-      "ref": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
- 
-     "fiabilite": "5/5",
-      "maj": "10/12/2026"
-    },
-    {
-      "label": "S95 \u2014 France 24 \u2014 \u00ab En images : la Nasa d\u00e9voile les premiers clich\u00e9s de son t\u00e9lescope Roma
-n, qui cartographie le cosmos \u00bb",
-      "ref": "https://www.france24.com/fr/%C3%A9co-tech/20261207-en-images-la-nasa-d%C3%A9voile-les-premiers-clich%C3%A9s-de-son-t%C3%A9lescope-roman-qui-cartogr
-aphie-le-cosmos",
-      "fiabilite": "5/5",
-      "maj": "07/12/2026"
-    },
-    {
-      "label": "S96 \u2014 AFP \u2014 \u00ab \u00c9tats-Unis : un tireur de 19 ans fait un mort et un bless\u00e9 dev
-ant une mosqu\u00e9e \u00e0 Milwaukee \u00bb",
-      "ref": "news-EGfuNoJp",
-      "fiabilite": "5/5",
+      "ref": "https://www.esa.int/events/esa-intermediate-ministerial-meeting-2026",
+      "fiabilite": 5,
       "maj": "12/12/2026"
     },
     {
-      "label": "S97 \u2014 AFP \u2014 \u00ab \u00c9tats-Un
-is : un homme arm\u00e9 arborant une croix gamm\u00e9e fait un mort et un bless\u00e9 devant une mosqu\u00e9e \u00bb (d\u00e9claration Tlaib, rapport CAIR)",
+      "label": "S94 \u2014 ESA \u2014 \u00ab Arrival : BepiColombo becomes first two-spacecraft mission at Mercury \u00bb",
+      "ref": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+      "fiabilite": 5,
+      "maj": "10/12/2026"
+    },
+    {
+      "label": "S95 \u2014 France 24 \u2014 \u00ab En images : la Nasa d\u00e9voile les premiers clich\u00e9s de son t\u00e9lescope Roman, qui cartographie le cosmos \u00bb",
+      "ref": "https://www.france24.com/fr/%C3%A9co-tech/20261207-en-images-la-nasa-d%C3%A9voile-les-premiers-clich%C3%A9s-de-son-t%C3%A9lescope-roman-qui-cartographie-le-cosmos",
+      "fiabilite": 5,
+      "maj": "07/12/2026"
+    },
+    {
+      "label": "S96 \u2014 AFP \u2014 \u00ab \u00c9tats-Unis : un tireur de 19 ans fait un mort et un bless\u00e9 devant une mosqu\u00e9e \u00e0 Milwaukee \u00bb",
+      "ref": "news-EGfuNoJp",
+      "fiabilite": 5,
+      "maj": "12/12/2026"
+    },
+    {
+      "label": "S97 \u2014 AFP \u2014 \u00ab \u00c9tats-Unis : un homme arm\u00e9 arborant une croix gamm\u00e9e fait un mort et un bless\u00e9 devant une mosqu\u00e9e \u00bb (d\u00e9claration Tlaib, rapport CAIR)",
       "ref": "news-qAlzciRL",
-      "fiabi
-lite": "5/5",
+      "fiabilite": 5,
       "maj": "12/12/2026"
     }
   ],
   "hors_chapitres": [
-    "Football : Hugo Lloris, capitaine des Bleus champions du monde 2018 et recordman des s\u00e9lections (145 capes), a annonc
-\u00e9 vendredi la fin de sa carri\u00e8re \u00e0 bient\u00f4t 40 ans, apr\u00e8s un dernier chapitre en Major League Soccer \u00e0 Los Angeles (S81).",
-    "Ligue 1 : le Paris SG, priv\u00e9 de la pl
-upart de ses cadres, a sign\u00e9 samedi sa onzi\u00e8me victoire de suite en dominant le Paris FC dans le premier derby parisien de l'histoire du championnat (2-0) et prend le large en t\u00eate (S82
-).",
-    "Sant\u00e9 publique : l'\u00e9pid\u00e9mie de grippe touche d\u00e9sormais dix r\u00e9gions de l'Hexagone et s'acc\u00e9l\u00e8re \u00e0 l'approche de No\u00ebl, avec 68 % de passages en plu
-s aux urgences en une semaine selon les donn\u00e9es de Sant\u00e9 publique France relay\u00e9es mercredi (S83, S84).",
-    "M\u00e9moire : l'hommage national \u00e0 Ginette Kolinka, l'une des derni\u
-00e8res rescap\u00e9es d'Auschwitz-Birkenau d\u00e9c\u00e9d\u00e9e mercredi \u00e0 101 ans, aura lieu jeudi matin, pr\u00e9sid\u00e9 par Emmanuel Macron \u2014 \u00ab Elle \u00e9tait la conscience d'u
-n si\u00e8cle \u00bb, a dit l'\u00c9lys\u00e9e (S52, S85).",
-    "Espagne : Carles Puigdemont est rentr\u00e9 samedi en Espagne apr\u00e8s neuf ans d'exil en Belgique, \u00e0 la suite de la d\u00e9cis
-ion d'amnistie du Tribunal supr\u00eame, et a appel\u00e9 \u00e0 relancer le mouvement ind\u00e9pendantiste catalan : \u00ab Le pays doit garantir son avenir \u00bb (S86, S87).",
-    "Justice : le Con
-seil constitutionnel a d\u00e9clar\u00e9 contraire \u00e0 la Constitution le dernier alin\u00e9a de l'article 385 du code de proc\u00e9dure p\u00e9nale (d\u00e9cision QPC du 10 d\u00e9cembre) au nom d
-u droit \u00e0 un recours juridictionnel effectif et des droits de la d\u00e9fense (S88).",
-    "Justice : un d\u00e9cret publi\u00e9 au Journal officiel du 12 d\u00e9cembre pr\u00e9cise la comp\u00e9
-tence des commissions pluridisciplinaires des mesures de s\u00fbret\u00e9 pour l'avis pr\u00e9alable \u00e0 la lib\u00e9ration conditionnelle des personnes les plus dangereuses (S89).",
-    "Sport afr
-icain : Fouzi Lekjaa a \u00e9t\u00e9 r\u00e9\u00e9lu \u00e0 la t\u00eate de la F\u00e9d\u00e9ration royale marocaine de football, tandis que le Wydad AC peut rejoindre la t\u00eate du championnat maro
-cain contre le Maghreb de F\u00e8s ce week-end (S90).",
-    "Hockey : Paul Coffey, l'un des meilleurs d\u00e9fenseurs de l'histoire de la LNH, admire publiquement le jeu du jeune Canadien de Montr\u00
-e9al Lane Hutson \u2014 \u00ab Orr ne faisait pas \u00e7a \u00bb, lance-t-il en r\u00e9f\u00e9rence au l\u00e9gendaire Bobby Orr (S91).",
-    "Ligue des champions : l'\u00e9quipe type de la 6e journ\u
-00e9e, d\u00e9voil\u00e9e samedi, inclut le Fran\u00e7ais Florian Thauvin, et le Marocain Yassir Zabiri brille en Liga \u2014 l'Afrique du Nord reste sous le feu des projecteurs (S92)."
+    "Football : Hugo Lloris, capitaine des Bleus champions du monde 2018 et recordman des s\u00e9lections (145 capes), a annonc\u00e9 vendredi la fin de sa carri\u00e8re \u00e0 bient\u00f4t 40 ans, apr\u00e8s un dernier chapitre en Major League Soccer \u00e0 Los Angeles (S81).",
+    "Ligue 1 : le Paris SG, priv\u00e9 de la plupart de ses cadres, a sign\u00e9 samedi sa onzi\u00e8me victoire de suite en dominant le Paris FC dans le premier derby parisien de l'histoire du championnat (2-0) et prend le large en t\u00eate (S82).",
+    "Sant\u00e9 publique : l'\u00e9pid\u00e9mie de grippe touche d\u00e9sormais dix r\u00e9gions de l'Hexagone et s'acc\u00e9l\u00e8re \u00e0 l'approche de No\u00ebl, avec 68 % de passages en plus aux urgences en une semaine selon les donn\u00e9es de Sant\u00e9 publique France relay\u00e9es mercredi (S83, S84).",
+    "M\u00e9moire : l'hommage national \u00e0 Ginette Kolinka, l'une des derni\u00e8res rescap\u00e9es d'Auschwitz-Birkenau d\u00e9c\u00e9d\u00e9e mercredi \u00e0 101 ans, aura lieu jeudi matin, pr\u00e9sid\u00e9 par Emmanuel Macron \u2014 \u00ab Elle \u00e9tait la conscience d'un si\u00e8cle \u00bb, a dit l'\u00c9lys\u00e9e (S52, S85).",
+    "Espagne : Carles Puigdemont est rentr\u00e9 samedi en Espagne apr\u00e8s neuf ans d'exil en Belgique, \u00e0 la suite de la d\u00e9cision d'amnistie du Tribunal supr\u00eame, et a appel\u00e9 \u00e0 relancer le mouvement ind\u00e9pendantiste catalan : \u00ab Le pays doit garantir son avenir \u00bb (S86, S87).",
+    "Justice : le Conseil constitutionnel a d\u00e9clar\u00e9 contraire \u00e0 la Constitution le dernier alin\u00e9a de l'article 385 du code de proc\u00e9dure p\u00e9nale (d\u00e9cision QPC du 10 d\u00e9cembre) au nom du droit \u00e0 un recours juridictionnel effectif et des droits de la d\u00e9fense (S88).",
+    "Justice : un d\u00e9cret publi\u00e9 au Journal officiel du 12 d\u00e9cembre pr\u00e9cise la comp\u00e9tence des commissions pluridisciplinaires des mesures de s\u00fbret\u00e9 pour l'avis pr\u00e9alable \u00e0 la lib\u00e9ration conditionnelle des personnes les plus dangereuses (S89).",
+    "Sport africain : Fouzi Lekjaa a \u00e9t\u00e9 r\u00e9\u00e9lu \u00e0 la t\u00eate de la F\u00e9d\u00e9ration royale marocaine de football, tandis que le Wydad AC peut rejoindre la t\u00eate du championnat marocain contre le Maghreb de F\u00e8s ce week-end (S90).",
+    "Hockey : Paul Coffey, l'un des meilleurs d\u00e9fenseurs de l'histoire de la LNH, admire publiquement le jeu du jeune Canadien de Montr\u00e9al Lane Hutson \u2014 \u00ab Orr ne faisait pas \u00e7a \u00bb, lance-t-il en r\u00e9f\u00e9rence au l\u00e9gendaire Bobby Orr (S91).",
+    "Ligue des champions : l'\u00e9quipe type de la 6e journ\u00e9e, d\u00e9voil\u00e9e samedi, inclut le Fran\u00e7ais Florian Thauvin, et le Marocain Yassir Zabiri brille en Liga \u2014 l'Afrique du Nord reste sous le feu des projecteurs (S92)."
   ]
 }
