@@ -1,5 +1,5 @@
 {
-  "maj": "13/12/2026 10:05",
+  "maj": "14/12/2026 01:50",
   "titre": "Révolte lycéenne — France 2026",
   "intro": "Mouvement lycéen et étudiant : blocus des lycées, revendications sur les moyens de l'éducation, réponse du gouvernement. Quatre lectures ici : la chronique « Version des Lycéens » (le fil jour après jour, écrit du point de vue des élèves, chapitres transverses en fin de fil), la « Version du gouvernement », les « Faits multisources » (les seules informations corroborées par plusieurs médias indépendants) et la « Chronologie résumée » des jalons.",
   "note": "Badge ✅ vérifié : information corroborée par au moins deux médias indépendants. Badge ⚠️ non vérifié : une seule source à ce stade — une piste, pas un fait. Les déclarations sont attribuées à leurs auteurs, jamais reformulées.",
@@ -19,6 +19,21 @@
     "Mercredi 7 octobre (lendemain de l'acte III) : cours perturbés dans 459 lycées ; usage des grenades assourdissantes suspendu ; le policier auteur du tir tendu au visage d un élève est mis en examen ; à Lens, la mère du lycéen amputé annonce porter plainte ; Laurent Nuñez juge « excessif » de parler de répression policière."
   ],
   "version_gouvernement": [
+    {
+      "id": "amxmk3ird-inef",
+      "date": "13/12/2026",
+      "titre": "\"La quasi-totalité des élèves sont en cours\": la préfecture de police de Paris interdit tout rassemblement près de 16 l…",
+      "texte": "Samedi 12 décembre, à une semaine des vacances de Noël, la préfecture de police de Paris a interdit tout rassemblement non déclaré à proximité de 16 lycées parisiens. Le ministre de l'Éducation natio…",
+      "source": "20 minutes / BFMTV / L'Humanité / Libération",
+      "sources": [
+        "20 minutes",
+        "BFMTV",
+        "L'Humanité",
+        "Libération"
+      ],
+      "url": "https://www.bfmtv.com/societe/manifestations/la-quasi-totalite-des-eleves-sont-en-cours-la-prefecture-de-police-de-paris-interdit-tout-rassemblement-pres-de-16-lycees-de-la-capitale_AD-202612130444.html",
+      "verifie": true
+    },
     {
       "id": "amxhcxqoz-d62c",
       "date": "09/12/2026",
@@ -182,19 +197,6 @@
         "La Croix"
       ],
       "url": "https://www.lefigaro.fr/actualite-france/blocages-a-paris-la-prefecture-durcit-le-ton-et-interdit-les-rassemblements-autour-de-certains-lycees-et-universites-20261115",
-      "verifie": true
-    },
-    {
-      "id": "amwik2ga6-6pn6",
-      "date": "15/11/2026",
-      "titre": "Mobilisation lycéenne: \"Ce que je refuse, dans la réponse apportée par le gouvernement, c'est le mensonge\", déclare Lau…",
-      "texte": "Chaque jour, les sondages consolident un peu plus l'hypothèse d'un second tour entre Marine Le Pen et Jean-Luc Mélenchon. Dans les rangs de la droite et du centre, l'épineuse question de la primaire …",
-      "source": "BFMTV / L'Humanité",
-      "sources": [
-        "BFMTV",
-        "L'Humanité"
-      ],
-      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-mobilisation-lyceenne-ce-que-je-refuse-dans-la-reponse-apportee-par-le-gouvernement-c-est-le-mensonge-declare-laurence-garnier-senatrice-lr-et-porte-parole-de-bruno-retailleau_VN-202611150439.html",
       "verifie": true
     }
   ],
