@@ -1,5 +1,5 @@
 {
-  "maj": "14/12/2026 01:50",
+  "maj": "14/12/2026 20:01",
   "titre": "Révolte lycéenne — France 2026",
   "intro": "Mouvement lycéen et étudiant : blocus des lycées, revendications sur les moyens de l'éducation, réponse du gouvernement. Quatre lectures ici : la chronique « Version des Lycéens » (le fil jour après jour, écrit du point de vue des élèves, chapitres transverses en fin de fil), la « Version du gouvernement », les « Faits multisources » (les seules informations corroborées par plusieurs médias indépendants) et la « Chronologie résumée » des jalons.",
   "note": "Badge ✅ vérifié : information corroborée par au moins deux médias indépendants. Badge ⚠️ non vérifié : une seule source à ce stade — une piste, pas un fait. Les déclarations sont attribuées à leurs auteurs, jamais reformulées.",
@@ -19,6 +19,19 @@
     "Mercredi 7 octobre (lendemain de l'acte III) : cours perturbés dans 459 lycées ; usage des grenades assourdissantes suspendu ; le policier auteur du tir tendu au visage d un élève est mis en examen ; à Lens, la mère du lycéen amputé annonce porter plainte ; Laurent Nuñez juge « excessif » de parler de répression policière."
   ],
   "version_gouvernement": [
+    {
+      "id": "amxnn2yid-aqed",
+      "date": "14/12/2026",
+      "titre": "Nombre de places, possibilités de réorientation, moyens alloués… Parcoursup concentre «des inquiétudes qui dépassent so…",
+      "texte": "Dans une note publiée ce lundi 14 décembre, le service rattaché à Matignon soulève les difficultés structurelles qui se cachent derrière l’outil, au cœur de la colère lycéenne.",
+      "source": "La Croix / Libération",
+      "sources": [
+        "La Croix",
+        "Libération"
+      ],
+      "url": "https://www.liberation.fr/societe/education/nombre-de-places-possibilites-de-reorientation-moyens-alloues-parcoursup-concentre-des-inquietudes-qui-depassent-son-fonctionnement-pointe-le-haut-commissariat-au-plan-20261214_2DKWIZBXHVAVJEPG67M2SBQ4PA/",
+      "verifie": true
+    },
     {
       "id": "amxmk3ird-inef",
       "date": "13/12/2026",
@@ -181,22 +194,6 @@
         "L'Humanité"
       ],
       "url": "https://www.europe1.fr/societe/lycee-nelson-mandela-de-nantes-les-cours-de-nouveau-suspendus-jusqua-mercredi-1238220?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-      "verifie": true
-    },
-    {
-      "id": "amwik2ga5-3bub",
-      "date": "15/11/2026",
-      "titre": "Blocages à Paris : la préfecture durcit le ton et interdit les rassemblements autour de certains lycées et universités",
-      "texte": "Face à la multiplication des blocages et des violences aux abords des établissements scolaires, la préfecture de police de Paris a pris un arrêté interdisant les rassemblements non déclarés dans un r…",
-      "source": "Europe 1 / Le Figaro / BFMTV / franceinfo / La Croix",
-      "sources": [
-        "Europe 1",
-        "Le Figaro",
-        "BFMTV",
-        "franceinfo",
-        "La Croix"
-      ],
-      "url": "https://www.lefigaro.fr/actualite-france/blocages-a-paris-la-prefecture-durcit-le-ton-et-interdit-les-rassemblements-autour-de-certains-lycees-et-universites-20261115",
       "verifie": true
     }
   ],
