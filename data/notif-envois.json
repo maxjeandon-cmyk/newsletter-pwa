@@ -1,9 +1,15 @@
 {
-  "date": "2026-12-14T15:49:44.386Z",
+  "date": "2026-12-14T23:49:27.787Z",
   "mode": "normal",
   "abonnements": 1,
-  "envoyes": 0,
+  "envoyes": 1,
   "morts": 0,
-  "resultats": [],
+  "resultats": [
+    {
+      "domaine": "web.push.apple.com",
+      "ok": true,
+      "status": 201
+    }
+  ],
   "cleMatch": true
 }
