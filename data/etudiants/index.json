@@ -2,8 +2,8 @@
   "titre": "La version des lycéens — chronique de la révolte lycéenne 2026",
   "intro": "Chronique narrative du mouvement lycéen et étudiant de l'automne 2026, écrite du point de vue des élèves : de l'amorce de Créteil au dernier acte en date, le fil s'allonge d'un relevé automatique toutes les six heures, et les chapitres transverses — la voix de l'intérieur, les revendications mot à mot, la répression, la machine gouvernementale, la longue durée, le lexique, les figures — viennent fermer le fil. Sources : la presse au plus près du mouvement — Le Média, Blast, L'Humanité, Mediapart — et la voix des réseaux en direct : les fils Reddit (r/etudiants, r/enseignants, r/france), les serveurs Discord du mouvement ; les fils TikTok, Snapchat et Instagram restent en vitrine, repris dès qu'un post ou un commentaire y est cité ; Wikipédia en colonne vertébrale factuelle.",
   "note": "Méthode : chaque paragraphe cite ses sources. Les paragraphes marqués « auto » sont des relevés bruts ajoutés par le pipeline toutes les 6 h (faits sourcés, sans réécriture) ; la rédaction narrative approfondie est assurée lors des éditions de la newsletter. Badge ✅ (corroboré par au moins deux médias distincts) et ⚠️ (une seule source) : ces distinctions s'appliquent aux relevés automatiques.",
-  "maj": "11/12/2026",
-  "totalParagraphes": 219,
+  "maj": "15/12/2026",
+  "totalParagraphes": 221,
   "chapitres": [
     {
       "id": "c1",
@@ -98,8 +98,8 @@
       "fichier": "chapitres/12.json",
       "periode": "Chronique transverse — la répression et ses visages",
       "titre": "La répression et ses visages",
-      "paragraphes": 25,
-      "octets": 24776
+      "paragraphes": 26,
+      "octets": 25412
     },
     {
       "id": "c13",
@@ -420,10 +420,18 @@
       "titre": "Le fil continue — 11 décembre 2026",
       "paragraphes": 1,
       "octets": 1057
+    },
+    {
+      "id": "c53",
+      "fichier": "chapitres/53.json",
+      "periode": "15 décembre 2026 — suivi de la journée",
+      "titre": "Le fil continue — 15 décembre 2026",
+      "paragraphes": 1,
+      "octets": 987
     }
   ],
   "releveSigs": [
-    "agressi|elue|nouvell|policie#"
+    "deliran|eustach|garde|marseil#"
   ],
   "sections": [
     {
@@ -792,6 +800,14 @@
           "octets": 1057
         },
         {
+          "id": "c53",
+          "fichier": "chapitres/53.json",
+          "periode": "15 décembre 2026 — suivi de la journée",
+          "titre": "Le fil continue — 15 décembre 2026",
+          "paragraphes": 1,
+          "octets": 987
+        },
+        {
           "id": "c10",
           "fichier": "chapitres/10.json",
           "periode": "Chronique transverse — réseaux, voix et ressentis",
@@ -812,8 +828,8 @@
           "fichier": "chapitres/12.json",
           "periode": "Chronique transverse — la répression et ses visages",
           "titre": "La répression et ses visages",
-          "paragraphes": 25,
-          "octets": 24776
+          "paragraphes": 26,
+          "octets": 25412
         },
         {
           "id": "c13",
@@ -850,12 +866,12 @@
       ]
     }
   ],
-  "releveDate": "2026-12-11T07:36:20.275Z",
-  "releveCompteur": 68,
+  "releveDate": "2026-12-15T15:23:46.811Z",
+  "releveCompteur": 69,
   "chapitreJour": {
-    "id": "c52",
-    "fichier": "chapitres/52.json",
-    "date": "11/12/2026"
+    "id": "c53",
+    "fichier": "chapitres/53.json",
+    "date": "15/12/2026"
   },
   "discordInvites": {}
 }
