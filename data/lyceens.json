@@ -1,5 +1,5 @@
 {
-  "maj": "14/12/2026 20:01",
+  "maj": "15/12/2026 16:23",
   "titre": "Révolte lycéenne — France 2026",
   "intro": "Mouvement lycéen et étudiant : blocus des lycées, revendications sur les moyens de l'éducation, réponse du gouvernement. Quatre lectures ici : la chronique « Version des Lycéens » (le fil jour après jour, écrit du point de vue des élèves, chapitres transverses en fin de fil), la « Version du gouvernement », les « Faits multisources » (les seules informations corroborées par plusieurs médias indépendants) et la « Chronologie résumée » des jalons.",
   "note": "Badge ✅ vérifié : information corroborée par au moins deux médias indépendants. Badge ⚠️ non vérifié : une seule source à ce stade — une piste, pas un fait. Les déclarations sont attribuées à leurs auteurs, jamais reformulées.",
@@ -19,6 +19,21 @@
     "Mercredi 7 octobre (lendemain de l'acte III) : cours perturbés dans 459 lycées ; usage des grenades assourdissantes suspendu ; le policier auteur du tir tendu au visage d un élève est mis en examen ; à Lens, la mère du lycéen amputé annonce porter plainte ; Laurent Nuñez juge « excessif » de parler de répression policière."
   ],
   "version_gouvernement": [
+    {
+      "id": "amxouptxy-7z0",
+      "date": "15/12/2026",
+      "titre": "«Atteinte grave» aux libertés : la justice suspend l’interdiction de se rassembler devant les lycées à Paris",
+      "texte": "Saisi par des syndicats, le tribunal administratif de Paris a notamment considéré ce mardi 15 décembre que la préfecture n’avait pas suffisamment démontré les risques de nouveaux troubles à l’ordre p…",
+      "source": "Le Figaro / BFMTV / La Croix / Libération",
+      "sources": [
+        "Le Figaro",
+        "BFMTV",
+        "La Croix",
+        "Libération"
+      ],
+      "url": "https://www.liberation.fr/societe/education/atteinte-grave-aux-libertes-la-justice-suspend-linterdiction-de-se-rassembler-devant-les-lycees-a-paris-20261215_FO3E7GTPOZE5LLINB7JTHIFQ4I/",
+      "verifie": true
+    },
     {
       "id": "amxnn2yid-aqed",
       "date": "14/12/2026",
@@ -178,26 +193,22 @@
       ],
       "url": "https://www.humanite.fr/societe/education-nationale/mouvement-lyceen-avec-plus-de-3-000-conseils-de-discipline-en-deux-mois-le-gouvernement-sort-un-nouvel-outil-repressif-de-sa-manche",
       "verifie": true
-    },
-    {
-      "id": "amwjwugev-cmgd",
-      "date": "16/11/2026",
-      "titre": "Lycée Nelson-Mandela de Nantes : les cours de nouveau suspendus jusqu'à mercredi",
-      "texte": "La direction du lycée Nelson-Mandela de Nantes indique que les cours sont de nouveau suspendus dans l'établissement jusqu'à mercredi pour raison de sécurité. « Compte tenu du contexte actuel lié au m…",
-      "source": "20 minutes / Europe 1 / franceinfo / La Croix / Libération / L'Humanité",
-      "sources": [
-        "20 minutes",
-        "Europe 1",
-        "franceinfo",
-        "La Croix",
-        "Libération",
-        "L'Humanité"
-      ],
-      "url": "https://www.europe1.fr/societe/lycee-nelson-mandela-de-nantes-les-cours-de-nouveau-suspendus-jusqua-mercredi-1238220?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-      "verifie": true
     }
   ],
   "faits": [
+    {
+      "id": "amxouptxy-9al9",
+      "date": "15/12/2026",
+      "titre": "Violences, blocages... L'université de Nanterre ferme son campus jusqu'à samedi et annule les partiels",
+      "texte": "Après près de trois mois de mobilisation et de nouveaux heurts survenus lundi matin avec des individus masqués et armés de barres de fer, la présidence de la faculté dénonce un climat « violent » et …",
+      "source": "Europe 1 / La Croix",
+      "sources": [
+        "Europe 1",
+        "La Croix"
+      ],
+      "url": "https://www.europe1.fr/societe/violences-blocages-luniversite-de-nanterre-ferme-son-campus-jusqua-samedi-et-annule-les-partiels-1258217?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+      "verifie": true
+    },
     {
       "id": "amxio9cjy-25z6",
       "date": "10/12/2026",
@@ -239,23 +250,6 @@
         "franceinfo"
       ],
       "url": "https://www.bfmtv.com/police-justice/deux-adolescents-de-17-ans-places-en-garde-a-vue-apres-l-incendie-volontaire-d-un-lycee-d-aix-en-provence_AN-202611250557.html",
-      "verifie": true
-    },
-    {
-      "id": "amwia7k2d-5baj",
-      "date": "15/11/2026",
-      "titre": "Mouvement lycéen : le proviseur du lycée Paul-Éluard à Saint-Denis qui avait fait entrer la BAC dans son établissement …",
-      "texte": "Les représentants élus des personnels du lycée Paul-Éluard à Saint-Denis (Seine-Saint-Denis) ont annoncé le départ du proviseur Xavier Artaud. Le 15 octobre, il avait convoqué un élève dans son burea…",
-      "source": "L'Humanité / Libération / Le Figaro / Europe 1 / franceinfo / BFMTV",
-      "sources": [
-        "L'Humanité",
-        "Libération",
-        "Le Figaro",
-        "Europe 1",
-        "franceinfo",
-        "BFMTV"
-      ],
-      "url": "https://www.humanite.fr/societe/mouvement-lyceen/mouvement-lyceen-le-proviseur-du-lycee-paul-eluard-a-saint-denis-demissionne-sous-la-pression-des-parents-et-enseignants",
       "verifie": true
     }
   ],
