@@ -5,11 +5,10 @@
   "paragraphes": [
     {
       "id": "c53p1",
-      "texte": "Plusieurs jours ont passé depuis le relevé précédent ; la chronique reprend son fil. Dans l'après-midi du 15 décembre 2026, le mouvement poursuit sa route. Côté répression, la journée a laissé des traces : Mouvement lycéen : la garde à vue « délirante » d'Eustache à Marseille (1 media : Le Média — non corrobore) — detail : Dans cet entretien, nous recevons Eustache, lycéen militant au Poing Levé, et son avocate, Maître Mathilde Lanté, pour revenir sur son exclusion définitive et son interpellation à…. Le prochain relevé reprendra le fil. (Relevé automatique du 15 décembre 2026 à 16:23 — faits repris de la presse, des fils Reddit et des serveurs Discord, non reformulés.)",
+      "texte": "Plusieurs jours ont passé depuis le dernier relevé ; la chronique reprend son fil. Dans l’après-midi du 15 décembre 2026, une affaire remonte de Marseille : Le Média reçoit Eustache, lycéen militant au Poing Levé, et son avocate, Maître Mathilde Lanté, pour revenir sur son exclusion définitive et son interpellation — autour de cette garde à vue « délirante » que titre le média. Une seule source à ce stade, non corroborée ; rien d’autre n’a remonté du jour, et le fil attend le relevé du soir.",
       "sources": [
         "Le Média"
-      ],
-      "auto": true
+      ]
     }
   ]
 }
