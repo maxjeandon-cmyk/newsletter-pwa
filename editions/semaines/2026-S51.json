@@ -1,42 +1,42 @@
 {
-  "semaine": "2026-S51",
-  "lundi": "2026-12-14",
-  "html": "editions/semaines/2026-S51.html",
-  "jours": [
-    {
-      "jour": "lundi",
-      "date": "2026-12-14",
-      "essentiel": "Lundi 14 d\u00e9cembre, l\u2019Assembl\u00e9e a rejet\u00e9 les quatre motions de censure d\u00e9pos\u00e9es par la gauche apr\u00e8s les 49.3 sur le budget 2027 : les \u00ab recettes \u00bb de l\u2019\u00c9tat et de la S\u00e9curit\u00e9 sociale sont adopt\u00e9es, et S\u00e9bastien Lecornu a engag\u00e9 un nouveau 49.3 sur la partie \u00ab d\u00e9penses \u00bb. Donald Trump a ouvert dans son golf de Floride le sommet du G20, o\u00f9 Vladimir Poutine s\u2019est exprim\u00e9 en visioconf\u00e9rence pour d\u00e9fendre son offensive en Ukraine en niant l\u2019invasion, tandis que l\u2019arm\u00e9e russe confirmait trois tr\u00eaves (No\u00ebl, jour de l\u2019An, No\u00ebl orthodoxe) et que l\u2019ONU relevait une hausse de 76 % des civils tu\u00e9s ou bless\u00e9s en six mois. La France est entr\u00e9e en phase \u00e9pid\u00e9mique de grippe, avec la crainte d\u2019une triple \u00e9pid\u00eemie grippe-Covid-bronchiolite pendant les f\u00eates. SpaceX a confirm\u00e9 le vol 16 de Starship pour le 20 d\u00e9cembre avec une tentative in\u00e9dite de double capture du propulseur et du vaisseau, et l\u2019ESA se r\u00e9unit mardi \u00e0 Rome pour voter les premiers cr\u00e9dits d\u2019un vol habit\u00e9 europ\u00e9en (100 millions d\u2019euros, \u00e9tudes d\u2019architecture confi\u00e9es \u00e0 trois groupements industriels d\u00e8s 2027). Un s\u00e9isme de magnitude 5,8 a fait au moins 62 morts dans le Gansu, dans le nord-ouest de la Chine. Le 42e album d\u2019Ast\u00e9rix est annonc\u00e9 pour le 28 octobre 2027 (Fabcaro au sc\u00e9nario, Didier Conrad au dessin), Grand Theft Auto VI a \u00e9cras\u00e9 les Game Awards apr\u00e8s sa sortie record, et les Bleues de handball ont conc\u00e9d\u00e9 leur premi\u00e8re d\u00e9faite de l\u2019Euro face \u00e0 l\u2019Allemagne (23-22). Enfin, Shana Mendes, 19 ans, a \u00e9t\u00e9 \u00e9lue Miss France 2027 et l\u2019ancien dirigeant de l\u2019AC Milan Adriano Galliani a pris la t\u00eate de la f\u00e9d\u00e9ration italienne de football."
-    },
-    {
-      "jour": "mardi",
-      "date": "2026-12-15",
-      "essentiel": "Mardi 15 d\u00e9cembre, au deuxi\u00e8me jour du G20 de Miami, Donald Trump a revendiqu\u00e9 625 milliards de dollars d\u2019investissements et rejet\u00e9 \u00ab cat\u00e9goriquement \u00bb toute r\u00e9gulation \u00ab mondialiste \u00bb de l\u2019IA, Xi Jinping a dit \u00e0 Emmanuel Macron que la Chine et l\u2019Europe devaient \u00ab faire le bon choix \u00bb, et la Russie et l\u2019Ukraine ont lanc\u00e9 au B\u00e9larus le plus grand \u00e9change de prisonniers de la guerre (500 contre 500) malgr\u00e9 une attaque de missiles sur Kiev qui a fait au moins sept morts. Mistral AI a annonc\u00e9 229 millions d\u2019euros de financement garantis par l\u2019\u00c9tat pour son calcul souverain aux Ulis, premi\u00e8re mobilisation de la Garantie des Projets Strat\u00e9giques pour l\u2019IA. L\u2019Europe a d\u00e9bloqu\u00e9 \u00e0 Rome les premiers cr\u00e9dits de son propre vol habit\u00e9 (100 millions d\u2019euros, objectif 2036), SpaceX visant le 20 d\u00e9cembre pour la premi\u00e8re double capture du Starship. Le Parlement a adopt\u00e9 d\u00e9finitivement la loi \u00ab cyber r\u00e9silience \u00bb, Bruxelles a ouvert la voie \u00e0 l\u2019interdiction des r\u00e9seaux sociaux aux moins de 15 ans, et Stellantis a conclu avec Que Choisir un accord d\u2019indemnisation des victimes des airbags Takata (120 \u00e0 580 euros par mois d\u2019immobilisation). Enfin, la BCE s\u2019appr\u00eate \u00e0 relever jeudi son taux de d\u00e9p\u00f4t \u00e0 2,75 %, l\u2019Arcom a inflig\u00e9 \u00e0 CNews deux amendes record de 650 000 euros, et les Bleues du handball ont arrach\u00e9 le nul face \u00e0 la Su\u00e8de (26-26) \u00e0 une seconde du terme."
-    },
-    {
-      "jour": "mercredi",
-      "date": "2026-12-16",
-      "essentiel": null
-    },
-    {
-      "jour": "jeudi",
-      "date": "2026-12-17",
-      "essentiel": null
-    },
-    {
-      "jour": "vendredi",
-      "date": "2026-12-18",
-      "essentiel": null
-    },
-    {
-      "jour": "samedi",
-      "date": "2026-12-19",
-      "essentiel": null
-    },
-    {
-      "jour": "dimanche",
-      "date": "2026-12-20",
-      "essentiel": null
-    }
-  ]
+ "semaine": "2026-S51",
+ "lundi": "2026-12-14",
+ "html": "editions/semaines/2026-S51.html",
+ "jours": [
+  {
+   "jour": "lundi",
+   "date": "2026-12-14",
+   "essentiel": "Lundi 14 d\u00e9cembre, l\u2019Assembl\u00e9e a rejet\u00e9 les quatre motions de censure d\u00e9pos\u00e9es par la gauche apr\u00e8s les 49.3 sur le budget 2027 : les \u00ab recettes \u00bb de l\u2019\u00c9tat et de la S\u00e9curit\u00e9 sociale sont adopt\u00e9es, et S\u00e9bastien Lecornu a engag\u00e9 un nouveau 49.3 sur la partie \u00ab d\u00e9penses \u00bb. Donald Trump a ouvert dans son golf de Floride le sommet du G20, o\u00f9 Vladimir Poutine s\u2019est exprim\u00e9 en visioconf\u00e9rence pour d\u00e9fendre son offensive en Ukraine en niant l\u2019invasion, tandis que l\u2019arm\u00e9e russe confirmait trois tr\u00eaves (No\u00ebl, jour de l\u2019An, No\u00ebl orthodoxe) et que l\u2019ONU relevait une hausse de 76 % des civils tu\u00e9s ou bless\u00e9s en six mois. La France est entr\u00e9e en phase \u00e9pid\u00e9mique de grippe, avec la crainte d\u2019une triple \u00e9pid\u00eemie grippe-Covid-bronchiolite pendant les f\u00eates. SpaceX a confirm\u00e9 le vol 16 de Starship pour le 20 d\u00e9cembre avec une tentative in\u00e9dite de double capture du propulseur et du vaisseau, et l\u2019ESA se r\u00e9unit mardi \u00e0 Rome pour voter les premiers cr\u00e9dits d\u2019un vol habit\u00e9 europ\u00e9en (100 millions d\u2019euros, \u00e9tudes d\u2019architecture confi\u00e9es \u00e0 trois groupements industriels d\u00e8s 2027). Un s\u00e9isme de magnitude 5,8 a fait au moins 62 morts dans le Gansu, dans le nord-ouest de la Chine. Le 42e album d\u2019Ast\u00e9rix est annonc\u00e9 pour le 28 octobre 2027 (Fabcaro au sc\u00e9nario, Didier Conrad au dessin), Grand Theft Auto VI a \u00e9cras\u00e9 les Game Awards apr\u00e8s sa sortie record, et les Bleues de handball ont conc\u00e9d\u00e9 leur premi\u00e8re d\u00e9faite de l\u2019Euro face \u00e0 l\u2019Allemagne (23-22). Enfin, Shana Mendes, 19 ans, a \u00e9t\u00e9 \u00e9lue Miss France 2027 et l\u2019ancien dirigeant de l\u2019AC Milan Adriano Galliani a pris la t\u00eate de la f\u00e9d\u00e9ration italienne de football."
+  },
+  {
+   "jour": "mardi",
+   "date": "2026-12-15",
+   "essentiel": "Mardi 15 d\u00e9cembre, au deuxi\u00e8me jour du G20 de Miami, Donald Trump a revendiqu\u00e9 625 milliards de dollars d\u2019investissements et rejet\u00e9 \u00ab cat\u00e9goriquement \u00bb toute r\u00e9gulation \u00ab mondialiste \u00bb de l\u2019IA, Xi Jinping a dit \u00e0 Emmanuel Macron que la Chine et l\u2019Europe devaient \u00ab faire le bon choix \u00bb, et la Russie et l\u2019Ukraine ont lanc\u00e9 au B\u00e9larus le plus grand \u00e9change de prisonniers de la guerre (500 contre 500) malgr\u00e9 une attaque de missiles sur Kiev qui a fait au moins sept morts. Mistral AI a annonc\u00e9 229 millions d\u2019euros de financement garantis par l\u2019\u00c9tat pour son calcul souverain aux Ulis, premi\u00e8re mobilisation de la Garantie des Projets Strat\u00e9giques pour l\u2019IA. L\u2019Europe a d\u00e9bloqu\u00e9 \u00e0 Rome les premiers cr\u00e9dits de son propre vol habit\u00e9 (100 millions d\u2019euros, objectif 2036), SpaceX visant le 20 d\u00e9cembre pour la premi\u00e8re double capture du Starship. Le Parlement a adopt\u00e9 d\u00e9finitivement la loi \u00ab cyber r\u00e9silience \u00bb, Bruxelles a ouvert la voie \u00e0 l\u2019interdiction des r\u00e9seaux sociaux aux moins de 15 ans, et Stellantis a conclu avec Que Choisir un accord d\u2019indemnisation des victimes des airbags Takata (120 \u00e0 580 euros par mois d\u2019immobilisation). Enfin, la BCE s\u2019appr\u00eate \u00e0 relever jeudi son taux de d\u00e9p\u00f4t \u00e0 2,75 %, l\u2019Arcom a inflig\u00e9 \u00e0 CNews deux amendes record de 650 000 euros, et les Bleues du handball ont arrach\u00e9 le nul face \u00e0 la Su\u00e8de (26-26) \u00e0 une seconde du terme."
+  },
+  {
+   "jour": "mercredi",
+   "date": "2026-12-16",
+   "essentiel": "Mercredi 16 d\u00e9cembre, l'Assembl\u00e9e a adopt\u00e9 en nouvelle lecture le projet de loi logement (239 voix contre 54, passoires \u00e9nerg\u00e9tiques assouplies, retour au S\u00e9nat le 13 janvier) et le gouvernement a surmont\u00e9 deux nouvelles motions de censure sur les budgets 2027. L'ex\u00e9cutif vise le 1er avril 2027 pour l'interdiction des r\u00e9seaux sociaux aux moins de 15 ans (projet de loi pr\u00e9sent\u00e9 jeudi en Conseil des ministres), et l'Ifop confirme Marine Le Pen en t\u00eate de la pr\u00e9sidentielle (31,5 \u00e0 35,5 %) devant M\u00e9lenchon et Lisnard. L'Insee a d\u00e9grad\u00e9 la croissance 2026 \u00e0 0,2 % avec un ch\u00f4mage attendu \u00e0 8,5 % \u00e0 la mi-2027, tandis que quatre \u00c9tats am\u00e9ricains poursuivent les g\u00e9ants de l'IA pour \u00ab roulette russe \u00bb s\u00e9curitaire, Google r\u00e8gle pour 1 milliard de dollars le litige Gemini/FTC et TSMC annonce une usine de 22 milliards de dollars au Texas. La Russie et l'Ukraine ont \u00e9chang\u00e9 502 prisonniers chacun au B\u00e9larus devant Kushner et Witkoff (apr\u00e8s 500 mardi, 3 404 au total), un tir isra\u00e9lien \u00ab par erreur \u00bb a tu\u00e9 des Casques bleus n\u00e9palais en Syrie, et l'UE et l'Inde ont sign\u00e9 un accord commercial \u00ab historique \u00bb. Enfin, le PSG a remport\u00e9 sa deuxi\u00e8me Coupe intercontinentale cons\u00e9cutive (2-0 contre les Mamelodi Sundowns), les Bleues du handball sont qualifi\u00e9es pour les demi-finales de l'Euro, et la mobilisation du 19 d\u00e9cembre a \u00e9t\u00e9 class\u00e9e \u00ab \u00e0 haut risque \u00bb par le minist\u00e8re de l'Int\u00e9rieur."
+  },
+  {
+   "jour": "jeudi",
+   "date": "2026-12-17",
+   "essentiel": null
+  },
+  {
+   "jour": "vendredi",
+   "date": "2026-12-18",
+   "essentiel": null
+  },
+  {
+   "jour": "samedi",
+   "date": "2026-12-19",
+   "essentiel": null
+  },
+  {
+   "jour": "dimanche",
+   "date": "2026-12-20",
+   "essentiel": null
+  }
+ ]
 }
