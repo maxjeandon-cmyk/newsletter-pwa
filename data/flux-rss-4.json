@@ -1,16 +1,6 @@
 {
   "catalogue": [
     {
-      "id": "korben",
-      "nom": "Korben",
-      "emoji": "🔧",
-      "categorie": "Tech & numérique 💻",
-      "ligne": "astuces tech, vie privée et bidouilles, FR",
-      "flux": [
-        "https://www.korben.info/feed"
-      ]
-    },
-    {
       "id": "destructoid",
       "nom": "Destructoid",
       "emoji": "🕹️",
@@ -101,6 +91,16 @@
       "ligne": "économie et conso en bref, FR"
     },
     {
+      "id": "bbc-business",
+      "nom": "BBC News — Business",
+      "emoji": "💼",
+      "categorie": "Économie 💰",
+      "ligne": "economie et marches internationaux, UK",
+      "flux": [
+        "https://feeds.bbci.co.uk/news/business/rss.xml"
+      ]
+    },
+    {
       "id": "20-minutes-sciences",
       "nom": "20 Minutes — Sciences",
       "emoji": "⏱️",
@@ -181,6 +181,16 @@
       ]
     },
     {
+      "id": "sky-news-technology",
+      "nom": "Sky News — Technology",
+      "emoji": "📱",
+      "categorie": "Tech & numérique 💻",
+      "ligne": "technologie et numerique, UK",
+      "flux": [
+        "https://feeds.skynews.com/feeds/rss/technology.xml"
+      ]
+    },
+    {
       "id": "ign-france",
       "nom": "IGN France",
       "emoji": "🎮",
@@ -229,6 +239,16 @@
         "https://theconversation.com/fr/articles.atom"
       ],
       "ligne": "analyses par chercheurs, FR"
+    },
+    {
+      "id": "bbc-health",
+      "nom": "BBC News — Health",
+      "emoji": "🩺",
+      "categorie": "Sciences 🔬",
+      "ligne": "sante et sciences medicales, UK",
+      "flux": [
+        "https://feeds.bbci.co.uk/news/health/rss.xml"
+      ]
     },
     {
       "id": "franceinfo-culture",
