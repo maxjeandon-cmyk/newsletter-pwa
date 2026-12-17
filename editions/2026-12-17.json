@@ -1,0 +1,652 @@
+{
+  "date": "2026-12-17",
+  "genere_le": "2026-12-17T23:36:41.659Z",
+  "html": "editions/2026-12-17.html",
+  "resume_executif": [
+    "France : Emmanuel Macron a rendu un hommage national \u00e0 Ginette Kolinka aux Invalides, \u00ab une voix contre l'oubli \u00bb, en pr\u00e9sence du RN venue malgr\u00e9 la famille ; Bayrou a \u00e9t\u00e9 relax\u00e9 en appel dans l'affaire des assistants MoDem, Parcoursup a ouvert sa carte des formations sous mobilisation \u00e9tudiante et Laurent Nu\u00f1ez annonce 70 000 policiers mobilis\u00e9s samedi (S1, S3, S51, S50, S2).",
+    "Num\u00e9rique et IA : l'UE inflige \u00e0 TikTok une amende de pr\u00e8s de 2 milliards d'euros pour atteinte au bien-\u00eatre des utilisateurs, le projet de loi sur l'interdiction des r\u00e9seaux sociaux aux moins de 15 ans est pr\u00e9sent\u00e9 en Conseil des ministres (nouveaux comptes en avril, g\u00e9n\u00e9ralisation en ao\u00fbt), Nvidia s'enfonce dans le scandale des puces et les Bourses rebondissent port\u00e9es par l'IA (S11, S8, S16, S14).",
+    "\u00c9conomie : la BCE rel\u00e8ve son taux de d\u00e9p\u00f4t \u00e0 2,75 % (troisi\u00e8me hausse de 2026) face \u00e0 un choc \u00e9nerg\u00e9tique plus durable qu'anticip\u00e9 et voit plus d'inflation en 2027 (3,1 %) ; en France, le climat des affaires rebondit d'un point mais \u00ab reste morose \u00bb (95) et BoursoBank atteint 10 millions de clients (S27, S28, S31, S32).",
+    "Climat : le fonds international \u00ab pertes et dommages \u00bb a approuv\u00e9 ses premiers versements (83,6 millions de dollars \u00e0 cinq pays), une nouvelle plainte p\u00e9ruvienne vise le producteur d'\u00e9lectricit\u00e9 allemand RWE, la Cor\u00e9e du Sud annonce la fermeture de 60 centrales \u00e0 charbon d'ici 2040 et la France est condamn\u00e9e par la CJUE sur les nitrates (S45, S42, S43, S46).",
+    "Monde : l'Ukraine et la Moldavie vont voir leurs derniers chapitres d'adh\u00e9sion \u00e0 l'UE ouverts vendredi, Poutine r\u00e9p\u00e8te que la Russie est \u00ab pr\u00eate \u00bb \u00e0 repousser toute agression, la vice-pr\u00e9sidente philippine Sara Duterte est destitu\u00e9e par le S\u00e9nat et les d\u00e9put\u00e9s am\u00e9ricains contournent le veto de Trump sur la loi Epstein (415 voix contre 5) (S68, S64, S72, S55)."
+  ],
+  "chapitres": [
+    {
+      "id": "intelligence-artificielle",
+      "emoji": "\ud83e\udd16",
+      "nom": "Intelligence artificielle",
+      "resume": "L'UE inflige \u00e0 TikTok une amende de pr\u00e8s de 2 milliards d'euros pour atteinte au bien-\u00eatre des utilisateurs (avertissement \u00e0 toutes les plateformes), l'IA porte les Bourses mondiales \u00e0 la hausse apr\u00e8s des semaines de doute sur la rentabilit\u00e9 des investissements, le scandale des puces Nvidia s'\u00e9paissit (vol de 200 millions de dollars de semi-remorques, audition offensive du ministre Lutnick au\u2026"
+    },
+    {
+      "id": "spatial",
+      "emoji": "\ud83d\ude80",
+      "nom": "Spatial",
+      "resume": "Journ\u00e9e sans tir majeur, mais le domaine spatial est partout : l'AFP dresse en fin d'ann\u00e9e le bilan d'Art\u00e9mis II (premier vol habit\u00e9 autour de la Lune depuis 1972), Nice d\u00e9ploie 100 km de fibre optique pour tester les communications quantiques en vue d'un premier relais par le satellite europ\u00e9en Eagle-1 en 2028, et l'Europe pr\u00e9pare \u00e0 Rome son vol habit\u00e9 propre (100 millions d'euros engag\u00e9s\u2026"
+    },
+    {
+      "id": "economie-pour-les-nuls",
+      "emoji": "\ud83d\udcb0",
+      "nom": "L\u2019\u00c9conomie pour les nuls",
+      "resume": "C\u00f4t\u00e9 monde : la BCE rel\u00e8ve son taux de d\u00e9p\u00f4t \u00e0 2,75 %, troisi\u00e8me hausse de 2026, face \u00e0 un choc \u00e9nerg\u00e9tique plus durable qu'anticip\u00e9 \u2014 banque centrale, taux directeurs et inflation expliqu\u00e9s pas \u00e0 pas. C\u00f4t\u00e9 France : le climat des affaires rebondit d'un point en d\u00e9cembre mais \u00ab reste morose \u00bb (95) selon l'Insee, BoursoBank passe le cap des 10 millions de clients et l'AMF inflige 7 millions d'euros\u2026"
+    },
+    {
+      "id": "droit-pour-les-nuls",
+      "emoji": "\u2696\ufe0f",
+      "nom": "Le Droit pour les nuls",
+      "resume": "L'interdiction des r\u00e9seaux sociaux aux moins de 15 ans est pr\u00e9sent\u00e9e jeudi en Conseil des ministres : un texte \u00e0 article unique, vis\u00e9 pour le 1er avril 2027 pour les nouveaux comptes et une g\u00e9n\u00e9ralisation \u00e0 tous les comptes au 1er ao\u00fbt \u2014 apr\u00e8s une premi\u00e8re version censur\u00e9e cet \u00e9t\u00e9 par le Conseil constitutionnel. Contr\u00f4le d'\u00e2ge, proc\u00e9dure l\u00e9gislative, pi\u00e8ges et textes li\u00e9s expliqu\u00e9s, du DSA\u2026"
+    },
+    {
+      "id": "jeu-video-pop-culture",
+      "emoji": "\ud83c\udfae",
+      "nom": "Jeu vid\u00e9o & pop culture",
+      "resume": "\u00ab Marseille 3000 \u00bb, un jeu vid\u00e9o gratuit et assum\u00e9, bastonne les clich\u00e9s de la cit\u00e9 phoc\u00e9enne et s'attire aussi les foudres de l'extr\u00eame droite locale ; l'engouement des joueurs et la pol\u00e9mique politique dressent le portrait d'un jeu devenu ph\u00e9nom\u00e8ne, entre fiert\u00e9 marseillaise et querelle des repr\u00e9sentations."
+    },
+    {
+      "id": "culture",
+      "emoji": "\ud83c\udfad",
+      "nom": "Culture",
+      "resume": "La journ\u00e9e culturelle est marqu\u00e9e par les disparitions : le journaliste et documentariste Serge Moati est mort, tout comme le peintre et sc\u00e9nographe argentin Roberto Plate, figure de l'avant-garde install\u00e9e en France ; l'AFP publie ses bilans des \u00ab disparus de 2026 \u00bb (Michael Caine, Warren Buffett, Frank Miller\u2026), et les t\u00e9l\u00e9visions locales pr\u00e9parent une plateforme de streaming commune pour\u2026"
+    },
+    {
+      "id": "sciences",
+      "emoji": "\ud83d\udd2c",
+      "nom": "Sciences",
+      "resume": "Une carte in\u00e9dite des \u00ab polluants \u00e9ternels \u00bb en Inde d\u00e9voile des sites pollu\u00e9s et des lacunes majeures de surveillance (pr\u00e8s de 1 140 \u00e9chantillons analys\u00e9s depuis 1993), le recensement officialis\u00e9 jeudi fait de Toulouse la troisi\u00e8me ville de France \u2014 premier changement du trio de t\u00eate depuis 1901 \u2014, et une \u00e9tude pr\u00e9voit un nouvel \u00e9pisode massif de blanchissement des coraux, principalement\u2026"
+    },
+    {
+      "id": "climat",
+      "emoji": "\ud83c\udf0d",
+      "nom": "Climat",
+      "resume": "Le fonds international \u00ab pertes et dommages \u00bb a franchi une \u00ab \u00e9tape historique \u00bb en approuvant ses premiers versements (83,6 millions de dollars \u00e0 cinq pays), une nouvelle plainte p\u00e9ruvienne vise le producteur d'\u00e9lectricit\u00e9 allemand RWE en s'appuyant sur un pr\u00e9c\u00e9dent judiciaire de 2025, la Cor\u00e9e du Sud annonce fermer 60 centrales \u00e0 charbon d'ici 2040 \u2014 d\u00e9cision aussit\u00f4t critiqu\u00e9e par les\u2026"
+    },
+    {
+      "id": "politique-francaise",
+      "emoji": "\ud83c\uddeb\ud83c\uddf7",
+      "nom": "Politique fran\u00e7aise",
+      "resume": "Hommage national \u00e0 Ginette Kolinka aux Invalides, pr\u00e9sid\u00e9 par Emmanuel Macron en pr\u00e9sence du RN venu malgr\u00e9 la famille ; Fran\u00e7ois Bayrou relax\u00e9 en appel dans l'affaire des assistants MoDem, Parcoursup ouvre sa carte des formations sous mobilisation lyc\u00e9enne et \u00e9tudiante, la Cour de cassation rejette la QPC de Marine Le Pen, et Laurent Nu\u00f1ez annonce 70 000 policiers mobilis\u00e9s pour la journ\u00e9e de\u2026"
+    },
+    {
+      "id": "etats-unis",
+      "emoji": "\ud83c\uddfa\ud83c\uddf8",
+      "nom": "\u00c9tats-Unis",
+      "resume": "Les d\u00e9put\u00e9s am\u00e9ricains contournent massivement le veto de Trump sur la loi Epstein (415 voix contre 5), le S\u00e9nat doit suivre \u00e0 la majorit\u00e9 des deux tiers ; sur le front commercial, la Colombie obtient un all\u00e9gement de ses droits de douane et le fabricant de v\u00e9los Giant reprend ses exportations, le Premier ministre isra\u00e9lien Eisenkot rendra visite \u00e0 Trump mardi, et l'ex-Altice USA restructure 18\u2026"
+    },
+    {
+      "id": "chine",
+      "emoji": "\ud83c\udde8\ud83c\uddf3",
+      "nom": "Chine",
+      "resume": "Apr\u00e8s le G20, P\u00e9kin loue ses relations avec Washington malgr\u00e9 les tensions : Xi Jinping et Donald Trump auraient convenu de coop\u00e9rer dans le secteur des puces \u00e9lectroniques, un point de friction majeur ; la diplomatie chinoise s'appuie aussi sur ses voitures \u00e9lectriques, omnipr\u00e9sentes jusque dans les montagnes du Tadjikistan o\u00f9 P\u00e9kin est devenu le premier partenaire commercial devant la Russie."
+    },
+    {
+      "id": "russie",
+      "emoji": "\ud83c\uddf7\ud83c\uddfa",
+      "nom": "Russie",
+      "resume": "Vladimir Poutine r\u00e9p\u00e8te que la Russie est \u00ab pr\u00eate \u00bb \u00e0 repousser toute agression et dresse des plans de modernisation militaire, son ministre de la D\u00e9fense admet que 2 \u00e0 3 % des engins ukrainiens percent le bouclier antia\u00e9rien ; Alexandre Loukachenko se dit \u00ab pr\u00eat \u00e0 faire tout son possible \u00bb pour la fin de la guerre, et la France ouvre une enqu\u00eate sur l'ex-chroniqueuse pro-Kremlin Xenia Fedorova."
+    },
+    {
+      "id": "geopolitique",
+      "emoji": "\ud83c\udf10",
+      "nom": "G\u00e9opolitique",
+      "resume": "L'Ukraine franchit vendredi une nouvelle \u00e9tape vers l'UE avec l'ouverture de ses derniers chapitres de n\u00e9gociation, Volodymyr Zelensky r\u00e9clame \u00ab la paix \u00bb pour 2027 entour\u00e9 des Europ\u00e9ens et accuse Trump de \u00ab prendre le parti de la Russie \u00bb, les frappes russes sur Kiev provoquent une nouvelle vague de d\u00e9plac\u00e9s selon l'OIM ; aux Philippines, la vice-pr\u00e9sidente Sara Duterte est destitu\u00e9e, la\u2026"
+    },
+    {
+      "id": "grande-info-semaine",
+      "emoji": "\ud83d\udcf0",
+      "nom": "Grande information de la semaine",
+      "resume": "La semaine aura \u00e9t\u00e9 domin\u00e9e par le G20 de Miami et ses \u00e9chos ukrainiens (tr\u00eaves des f\u00eates, \u00e9changes de prisonniers, rivalit\u00e9 Trump-Zelensky-Poutine), les budgets 2027 arrach\u00e9s au 49.3 et l'hommage national \u00e0 Ginette Kolinka ; et comme chaque fin d'ann\u00e9e approche, l'AFP publie ses bilans : dix \u00e9v\u00e9nements marquants dans le monde \u2014 dont l'\u00ab IApocalypse \u00bb de juillet et le Tour de Lune d'Art\u00e9mis II \u2014\u2026"
+    }
+  ],
+  "sources": [
+    {
+      "label": "S1 \u2014 AFP \u2014 Actualit\u00e9s du jeudi 17 d\u00e9cembre 2026 (d\u00e9roul\u00e9 de la journ\u00e9e)",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-c31b8e3f",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S2 \u2014 AFP \u2014 Manifestations samedi : \u00ab 70.000 \u00bb policiers et gendarmes mobilis\u00e9s, annonce Laurent Nu\u00f1ez",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-60783bab",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S3 \u2014 AFP \u2014 Ginette Kolinka : rassemblement aux abords des Invalides pour un \u00ab hommage digne \u00bb",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-f2c89cc8",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S4 \u2014 AFP \u2014 Les repr\u00e9sentants du RN S\u00e9bastien Chenu et Edwige Diaz sont arriv\u00e9s aux Invalides pour l'hommage \u00e0 Ginette Kolinka",
+      "ref": "D\u00e9p\u00eache AFP du 17/12/2026",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S5 \u2014 AFP \u2014 \u00ab On lui vole cet hommage \u00bb : Roman, un des petits-fils de Ginette Kolinka, n'ira pas \u00e0 l'hommage national \u00e0 cause du RN",
+      "ref": "D\u00e9p\u00eache AFP du 17/12/2026",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S6 \u2014 AFP \u2014 Hommage \u00e0 Ginette Kolinka : action de l'Union des \u00e9tudiants juifs de France au QG du RN",
+      "ref": "D\u00e9p\u00eache AFP du 17/12/2026",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S7 \u2014 AFP \u2014 La famille assistera jeudi \u00e0 l'hommage national \u00e0 Ginette Kolinka, malgr\u00e9 la pr\u00e9sence du RN",
+      "ref": "D\u00e9p\u00eache AFP du 16/12/2026",
+      "fiabilite": 5,
+      "maj": "16/12/2026"
+    },
+    {
+      "label": "S8 \u2014 AFP \u2014 Interdiction des r\u00e9seaux sociaux aux moins de 15 ans : le gouvernement vise avril pour les nouveaux comptes et une g\u00e9n\u00e9ralisation en ao\u00fbt",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-8147bd01",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S9 \u2014 AFP \u2014 Interdiction des r\u00e9seaux sociaux aux moins de 15 ans en France : le gouvernement vise une application au 1er avril",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261216-adf294a9",
+      "fiabilite": 5,
+      "maj": "16/12/2026"
+    },
+    {
+      "label": "S10 \u2014 AFP \u2014 Interdiction des r\u00e9seaux sociaux aux moins de 15 ans : le nouveau projet de loi \u00e0 l'Assembl\u00e9e en janvier, apr\u00e8s la censure du Conseil constitutionnel cet \u00e9t\u00e9",
+      "ref": "D\u00e9p\u00eache AFP du 15/12/2026",
+      "fiabilite": 5,
+      "maj": "15/12/2026"
+    },
+    {
+      "label": "S11 \u2014 AFP \u2014 TikTok \u00e9cope d'une amende de pr\u00e8s de 2 milliards d'euros en Europe pour atteinte au bien-\u00eatre des utilisateurs",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-666ca595",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S12 \u2014 AFP \u2014 L'amende de l'UE contre TikTok, un avertissement adress\u00e9 \u00e0 toutes les plateformes",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-09f58e9a",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S13 \u2014 AFP \u2014 Les plus grandes amendes europ\u00e9ennes contre les g\u00e9ants de la tech",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-89fee822",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S14 \u2014 AFP \u2014 Les Bourses mondiales dans le vert, tir\u00e9es par le secteur tech",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-cd13eba6",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S15 \u2014 AFP \u2014 Bourses mondiales : l'IA reprend des couleurs, l'Europe dig\u00e8re les banques centrales (Nasdaq +3,64 %)",
+      "ref": "D\u00e9p\u00eache AFP du 17/12/2026",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S16 \u2014 AFP \u2014 Plus de 200 millions de dollars de puces Nvidia vol\u00e9es retrouv\u00e9es par la police en Californie",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-836d7535",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S17 \u2014 AFP \u2014 Nvidia : le ministre am\u00e9ricain Lutnick d\u00e9ment avoir \u00e9t\u00e9 \u00ab laxiste \u00bb en mati\u00e8re de s\u00e9curit\u00e9 nationale",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-192df23f",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S18 \u2014 AFP \u2014 Apr\u00e8s l'impulsion des deux mandats Macron, les start-up esp\u00e8rent conforter leur ancrage",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-9db49402",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S19 \u2014 AFP \u2014 Soci\u00e9t\u00e9 G\u00e9n\u00e9rale pr\u00e9voit de supprimer 700 postes dans l'informatique, dont 229 en France (syndicats)",
+      "ref": "D\u00e9p\u00eache AFP du 17/12/2026",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S20 \u2014 AFP \u2014 La procureure de l'\u00c9tat de New York enqu\u00eate sur Nvidia",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261216-a50bbc4e",
+      "fiabilite": 5,
+      "maj": "16/12/2026"
+    },
+    {
+      "label": "S21 \u2014 AFP \u2014 2026 en dix \u00e9v\u00e9nements marquants dans le monde",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-8d64c80d",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S22 \u2014 AP \u2014 Ten events that defined 2026 (Artemis II : premier survol habit\u00e9 de la Lune depuis 1972)",
+      "ref": "D\u00e9p\u00eache AP du 16/12/2026",
+      "fiabilite": 5,
+      "maj": "16/12/2026"
+    },
+    {
+      "label": "S23 \u2014 AFP \u2014 \u00c0 Nice, 100 km de fibre pour tester les communications quantiques",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-921405f2",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S24 \u2014 AFP \u2014 \u00ab On est en retard \u00bb : l'Europe amorce \u00e0 Rome son programme de vol habit\u00e9",
+      "ref": "D\u00e9p\u00eache AFP du 14/12/2026",
+      "fiabilite": 5,
+      "maj": "14/12/2026"
+    },
+    {
+      "label": "S25 \u2014 AFP \u2014 Sophie Adenot : \u00ab Une marche historique \u00bb pour l'Europe de se lancer dans le vol habit\u00e9",
+      "ref": "D\u00e9p\u00eache AFP du 15/12/2026",
+      "fiabilite": 5,
+      "maj": "15/12/2026"
+    },
+    {
+      "label": "S26 \u2014 AFP \u2014 La BCE rel\u00e8ve son principal taux directeur d'un quart de point, \u00e0 2,75 %",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-b7420a5d",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S27 \u2014 AFP \u2014 La BCE rel\u00e8ve encore ses taux au terme d'une ann\u00e9e mouvement\u00e9e",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261216-9c9585ca",
+      "fiabilite": 5,
+      "maj": "16/12/2026"
+    },
+    {
+      "label": "S28 \u2014 AFP \u2014 Zone euro : la BCE anticipe plus d'inflation en 2027 (3,1 %) et 2028 (2,3 %)",
+      "ref": "D\u00e9p\u00eache AFP du 17/12/2026",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S29 \u2014 AFP \u2014 BCE : probable dernier tour de vis mon\u00e9taire sous la pr\u00e9sidence Lagarde",
+      "ref": "D\u00e9p\u00eache AFP du 16/12/2026",
+      "fiabilite": 5,
+      "maj": "16/12/2026"
+    },
+    {
+      "label": "S30 \u2014 AFP \u2014 L'euro dop\u00e9 par la BCE, la livre plomb\u00e9e par la Banque d'Angleterre (statu quo surprise)",
+      "ref": "D\u00e9p\u00eache AFP du 17/12/2026",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S31 \u2014 AFP \u2014 France : le climat des affaires rebondit l\u00e9g\u00e8rement en d\u00e9cembre mais \u00ab reste morose \u00bb, selon l'Insee",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-da7addd9",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S32 \u2014 AFP \u2014 BoursoBank (Soci\u00e9t\u00e9 G\u00e9n\u00e9rale) atteint 10 millions de clients",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-76d311d3",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S33 \u2014 AFP \u2014 AMF : 7 millions d'euros d'amende au LCL pour manquements dans sa gestion sous mandat",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-e55b6b98",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S34 \u2014 AFP \u2014 Marseille 3000, un jeu vid\u00e9o gratuit bastonne les clich\u00e9s",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-e1b28836",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S35 \u2014 AFP \u2014 Mort du journaliste et documentariste Serge Moati",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-c9801c05",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S36 \u2014 AFP \u2014 Mort \u00e0 86 ans du peintre et sc\u00e9nographe argentin Roberto Plate",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-81fbc202",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S37 \u2014 AFP \u2014 Les principaux disparus dans le monde en 2026",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-ab83bde0",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S38 \u2014 AFP \u2014 Les t\u00e9l\u00e9visions locales lanceront en janvier leur plateforme de streaming commune",
+      "ref": "D\u00e9p\u00eache AFP du 16/12/2026",
+      "fiabilite": 5,
+      "maj": "16/12/2026"
+    },
+    {
+      "label": "S39 \u2014 AFP \u2014 \u00ab Polluants \u00e9ternels \u00bb en Inde : une carte AFP d\u00e9voile des sites pollu\u00e9s et des lacunes majeures dans la surveillance",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-62809f19",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S40 \u2014 AFP \u2014 Toulouse 3e ville de France devant Lyon, la population nationale progresse (Insee)",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-9691143e",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S41 \u2014 AFP \u2014 Un nouvel \u00e9pisode massif de blanchissement des coraux se profile, selon une \u00e9tude",
+      "ref": "D\u00e9p\u00eache AFP du 16/12/2026",
+      "fiabilite": 5,
+      "maj": "16/12/2026"
+    },
+    {
+      "label": "S42 \u2014 AFP \u2014 Justice climatique : RWE, le 1er producteur allemand d'\u00e9lectricit\u00e9, de nouveau vis\u00e9 par une plainte p\u00e9ruvienne",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-a29e97cd",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S43 \u2014 AFP \u2014 La Cor\u00e9e du Sud va fermer progressivement 60 centrales \u00e0 charbon d'ici 2040",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-8de04689",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S44 \u2014 AFP \u2014 La guerre au Moyen-Orient porte la consommation de charbon \u00e0 un nouveau sommet en 2026",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-3c44bd12",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S45 \u2014 AFP \u2014 Climat : le fonds pertes et dommages approuve ses premiers versements \u00e0 5 pays pour 83,6 millions de dollars",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-346b790b",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S46 \u2014 AFP \u2014 La France condamn\u00e9e par la CJUE pour concentrations trop \u00e9lev\u00e9es de nitrates dans l'eau potable",
+      "ref": "D\u00e9p\u00eache AFP du 17/12/2026",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S47 \u2014 AFP \u2014 TotalEnergies : la plainte d'associations pour \u00ab climaticide \u00bb jug\u00e9e irrecevable par la justice fran\u00e7aise",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-bfa60714",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S48 \u2014 AFP \u2014 Pr\u00e9sidentielle : aucun candidat n'a demand\u00e9 \u00e0 \u00eatre sensibilis\u00e9 aux questions de d\u00e9fense, selon Vautrin",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-4e6a1154",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S49 \u2014 AFP \u2014 La Cour de cassation rejette la QPC de Marine Le Pen, audience au fond le 4 mars",
+      "ref": "D\u00e9p\u00eache AFP du 16/12/2026",
+      "fiabilite": 5,
+      "maj": "16/12/2026"
+    },
+    {
+      "label": "S50 \u2014 AFP \u2014 Parcoursup : la carte des formations d\u00e9voil\u00e9e jeudi, des lyc\u00e9ens et \u00e9tudiants toujours mobilis\u00e9s",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261216-22a2d4b0",
+      "fiabilite": 5,
+      "maj": "16/12/2026"
+    },
+    {
+      "label": "S51 \u2014 AFP \u2014 Assistants d'eurod\u00e9put\u00e9s MoDem : Bayrou \u00e0 nouveau relax\u00e9 en appel",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-7f40a8a8",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S52 \u2014 AFP \u2014 Relax\u00e9 en appel, Bayrou salue une \u00ab victoire judiciaire \u00bb mais d\u00e9plore un \u00ab g\u00e2chis \u00bb",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-fd3af77b",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S53 \u2014 AFP \u2014 Macron pr\u00e9side la c\u00e9r\u00e9monie d'hommage \u00e0 Ginette Kolinka, en pr\u00e9sence du RN",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261216-a6a5a3bb",
+      "fiabilite": 5,
+      "maj": "16/12/2026"
+    },
+    {
+      "label": "S54 \u2014 AFP \u2014 Le RN, appel\u00e9 \u00e0 la \u00ab d\u00e9cence \u00bb par Macron, maintient sa pr\u00e9sence \u00e0 l'hommage \u00e0 Ginette Kolinka",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261216-2b21a6ad",
+      "fiabilite": 5,
+      "maj": "16/12/2026"
+    },
+    {
+      "label": "S55 \u2014 AFP \u2014 Affaire Epstein : les d\u00e9put\u00e9s am\u00e9ricains votent largement pour contourner le veto de Trump (415 voix contre 5)",
+      "ref": "D\u00e9p\u00eache AFP du 17/12/2026",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S56 \u2014 AP \u2014 After subway killing, federal prosecutors use anti-terror law to combat transit violence",
+      "ref": "D\u00e9p\u00eache AP du 16/12/2026",
+      "fiabilite": 5,
+      "maj": "16/12/2026"
+    },
+    {
+      "label": "S57 \u2014 AFP \u2014 La Colombie annonce un accord avec les \u00c9tats-Unis all\u00e9geant ses droits de douane",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-0e9cee37",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S58 \u2014 AFP \u2014 Le fabricant de v\u00e9los ta\u00efwanais Giant reprend ses exportations vers les \u00c9tats-Unis",
+      "ref": "D\u00e9p\u00eache AFP du 17/12/2026",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S59 \u2014 AFP \u2014 Le Premier ministre isra\u00e9lien Gadi Eisenkot rencontrera Donald Trump aux \u00c9tats-Unis mardi",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-228fcd94",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S60 \u2014 AFP \u2014 Les \u00c9tats-Unis, pays \u00ab le plus engag\u00e9 \u00bb au sein de l'OMS malgr\u00e9 leur retrait, assure le chef de l'organisation",
+      "ref": "D\u00e9p\u00eache AFP du 16/12/2026",
+      "fiabilite": 5,
+      "maj": "16/12/2026"
+    },
+    {
+      "label": "S61 \u2014 AFP \u2014 Apr\u00e8s le G20, P\u00e9kin loue ses relations avec Washington, malgr\u00e9 les tensions",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-93dab8cb",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S62 \u2014 AFP \u2014 Xi et Trump conviennent de coop\u00e9rer dans les puces \u00e9lectroniques, selon P\u00e9kin",
+      "ref": "D\u00e9p\u00eache AFP du 16/12/2026",
+      "fiabilite": 5,
+      "maj": "16/12/2026"
+    },
+    {
+      "label": "S63 \u2014 AFP \u2014 Au Tadjikistan, l'essor des voitures \u00e9lectriques port\u00e9 par les mod\u00e8les chinois",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261216-12121844",
+      "fiabilite": 5,
+      "maj": "16/12/2026"
+    },
+    {
+      "label": "S64 \u2014 AFP \u2014 La Russie est \u00ab pr\u00eate \u00bb \u00e0 se d\u00e9fendre contre toute attaque, r\u00e9p\u00e8te Poutine",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-ff5d829b",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S65 \u2014 AP \u2014 Putin outlines ambitious military modernization plans and vows to achieve goals in Ukraine (Belousov)",
+      "ref": "D\u00e9p\u00eache AP du 17/12/2026",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S66 \u2014 AFP \u2014 Ukraine : Loukachenko se dit \u00ab pr\u00eat \u00e0 faire tout son possible \u00bb pour la fin de la guerre",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-1fcb2e8f",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S67 \u2014 AFP \u2014 Enqu\u00eate sur l'ex-chroniqueuse pro-Kremlin Xenia Fedorova, non d\u00e9clar\u00e9e comme agent d'influence \u00e9trang\u00e8re",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-5eb59e9d",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S68 \u2014 AFP \u2014 L'Ukraine va franchir vendredi une nouvelle \u00e9tape dans son processus d'adh\u00e9sion \u00e0 l'UE (officiel)",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-623aa03e",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S69 \u2014 AFP \u2014 Entour\u00e9 des Europ\u00e9ens, Zelensky r\u00e9clame \u00ab la paix \u00bb pour 2027",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-01620f8d",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S70 \u2014 AFP \u2014 Les frappes russes sur Kiev provoquent une \u00ab nouvelle \u00bb vague de d\u00e9plac\u00e9s (OIM \u00e0 l'AFP)",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-d0055557",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S71 \u2014 AFP \u2014 Ukraine : Trump \u00ab prend le parti de la Russie \u00bb, estime Zelensky",
+      "ref": "D\u00e9p\u00eache AFP du 17/12/2026",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S72 \u2014 AFP \u2014 Philippines : la vice-pr\u00e9sidente Sara Duterte destitu\u00e9e par le S\u00e9nat",
+      "ref": "D\u00e9p\u00eache AFP du 17/12/2026",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S73 \u2014 AFP \u2014 La Roumanie abat un engin entr\u00e9 dans son espace a\u00e9rien",
+      "ref": "D\u00e9p\u00eache AFP du 16/12/2026",
+      "fiabilite": 5,
+      "maj": "16/12/2026"
+    },
+    {
+      "label": "S74 \u2014 AFP \u2014 La Cor\u00e9e du Nord tire plusieurs projectiles, dont des missiles balistiques (arm\u00e9e sud-cor\u00e9enne)",
+      "ref": "D\u00e9p\u00eache AFP du 16/12/2026",
+      "fiabilite": 5,
+      "maj": "16/12/2026"
+    },
+    {
+      "label": "S75 \u2014 AFP \u2014 CPI : deux responsables v\u00e9n\u00e9zu\u00e9liens vis\u00e9s par des mandats d'arr\u00eat",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-68debf70",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S76 \u2014 AFP \u2014 Andy Burnham annonce un projet de loi pour remplacer la Chambre des Lords par une assembl\u00e9e \u00e9lue",
+      "ref": "D\u00e9p\u00eache AFP du 17/12/2026",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S77 \u2014 AFP \u2014 Optimum Communications (ex-Altice USA) trouve un accord pour r\u00e9duire sa dette de pr\u00e8s de 18 milliards de dollars",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-c6a56c62",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S78 \u2014 AFP \u2014 Euro de handball : la France et la Norv\u00e8ge, des rivales de longue date (demi-finale vendredi 20h30)",
+      "ref": "D\u00e9p\u00eache AFP du 17/12/2026",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S79 \u2014 AFP \u2014 MotoGP : Ducati recrute Fernandez pour remplacer Marquez",
+      "ref": "D\u00e9p\u00eache AFP du 17/12/2026",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S80 \u2014 AFP \u2014 Cyclisme : Aur\u00e9lien Paret-Peintre, diagnostiqu\u00e9 d'un lymphome, prolonge jusqu'en 2029 avec son \u00e9quipe",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-7b2a3fc6",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S81 \u2014 AFP \u2014 Coupe de France : \u00ab No\u00ebl avant l'heure \u00bb pour une petite commune bretonne oppos\u00e9e au PSG",
+      "ref": "D\u00e9p\u00eache AFP du 16/12/2026",
+      "fiabilite": 5,
+      "maj": "16/12/2026"
+    },
+    {
+      "label": "S82 \u2014 AFP \u2014 Enqu\u00eates ouvertes apr\u00e8s des tirs policiers ayant fait trois bless\u00e9s lors d'un refus d'obtemp\u00e9rer pr\u00e8s de Toulon",
+      "ref": "D\u00e9p\u00eache AFP du 17/12/2026",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S83 \u2014 AFP \u2014 Conf\u00e9rence d'Andreas Malm : le risque de trouble \u00e0 l'ordre public \u00e9tait \u00ab av\u00e9r\u00e9 \u00bb, selon Baptiste",
+      "ref": "D\u00e9p\u00eache AFP du 17/12/2026",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S84 \u2014 AFP \u2014 Alpes 2030 : Salomon habillera les volontaires, le comit\u00e9 d'organisation et les porteurs de la flamme",
+      "ref": "D\u00e9p\u00eache AFP du 17/12/2026",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S85 \u2014 AFP \u2014 Le N\u00e9pal confirme 4.627 morts ou disparus dans la catastrophe d'ao\u00fbt",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261216-662803d8",
+      "fiabilite": 5,
+      "maj": "16/12/2026"
+    },
+    {
+      "label": "S86 \u2014 AFP \u2014 Paris-Nice : retour \u00e0 la tradition avec le contre-la-montre du col d'Eze en 2027",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261216-0f341a24",
+      "fiabilite": 5,
+      "maj": "16/12/2026"
+    },
+    {
+      "label": "S87 \u2014 AFP \u2014 Affaire Lyhanna, attentat de Trappes, C\u00e9line Dion \u00e0 Paris : 10 \u00e9v\u00e9nements marquants de 2026 en France",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-b5e538df",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S88 \u2014 AFP \u2014 Au G20, Trump affirme que Poutine veut la paix mais doute de Zelensky",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261215-66264a8a",
+      "fiabilite": 5,
+      "maj": "15/12/2026"
+    },
+    {
+      "label": "S89 \u2014 AFP \u2014 La promesse d\u00e9\u00e7ue d'Emmanuel Macron, pr\u00e9sident d'une France en crises",
+      "ref": "R\u00e9f\u00e9rence interne AFP : news-afp-20261217-afcec206",
+      "fiabilite": 5,
+      "maj": "17/12/2026"
+    },
+    {
+      "label": "S90 \u2014 AFP \u2014 Droits des travailleurs et IA : les syndicats pourfendent les propositions de Bruxelles",
+      "ref": "D\u00e9p\u00eache AFP du 16/12/2026",
+      "fiabilite": 5,
+      "maj": "16/12/2026"
+    }
+  ],
+  "hors_chapitres": [
+    "Sport \u2014 L'\u00e9quipe de France f\u00e9minine de handball d\u00e9fie la Norv\u00e8ge vendredi en demi-finale de l'Euro (20h30), une rivalit\u00e9 construite sur des affiches m\u00e9morables depuis la finale mondiale de 1999 \u00e0 Lillehammer ; \u00ab il faut arr\u00eater de les voir intouchables, sur un match tout peut arriver \u00bb, lance la Fran\u00e7aise Tamara Horacek (S78).",
+    "Sport \u2014 MotoGP : l'Espagnol Ra\u00fal Fern\u00e1ndez, 26 ans, rejoindra l'\u00e9curie officielle Ducati Lenovo aux c\u00f4t\u00e9s de Pedro Acosta pour les saisons 2027 et 2028, avec la lourde t\u00e2che de faire oublier Marc Marquez, parti \u00e0 la retraite apr\u00e8s son huiti\u00e8me titre mondial (S79).",
+    "Sport et sant\u00e9 \u2014 Le coureur Aur\u00e9lien Paret-Peintre, diagnostiqu\u00e9 d'un lymphome, a prolong\u00e9 jusqu'en 2029 avec son \u00e9quipe : un engagement fort de la formation \u00e0 ses c\u00f4t\u00e9s pendant et apr\u00e8s la maladie (S80).",
+    "Sport \u2014 Coupe de France : la petite commune bretonne de Saint-Pierre-Milizac, dont le budget municipal est 1 500 fois inf\u00e9rieur \u00e0 celui du PSG, vit \u00ab No\u00ebl avant l'heure \u00bb avant d'affronter le club parisien \u2014 \u00ab le match en lui-m\u00eame, c'est d\u00e9j\u00e0 presque de la science-fiction \u00bb, sourit une \u00e9lue locale (S81).",
+    "Jeux d'hiver \u2014 Premi\u00e8re pi\u00e8ce d'\u00e9quipementier pour Alpes 2030 : Salomon habillera les volontaires, les membres du comit\u00e9 d'organisation et les porteurs de la flamme des prochains Jeux d'hiver fran\u00e7ais, en attendant un partenaire pour les tenues officielles des Bleus (S84).",
+    "Soci\u00e9t\u00e9 \u2014 Trois personnes ont \u00e9t\u00e9 bless\u00e9es par des tirs policiers lors d'un refus d'obtemp\u00e9rer pr\u00e8s de Toulon ; deux enqu\u00eates sont ouvertes, le conducteur avait d\u00e9j\u00e0 \u00e9t\u00e9 condamn\u00e9 neuf fois pour des d\u00e9lits routiers, selon le procureur (S82).",
+    "Soci\u00e9t\u00e9 \u2014 Le ministre de l'Enseignement sup\u00e9rieur Philippe Baptiste assume l'annulation de la conf\u00e9rence du chercheur su\u00e9dois Andreas Malm : le risque de trouble \u00e0 l'ordre public \u00e9tait \u00ab av\u00e9r\u00e9 \u00bb, selon une r\u00e9union avec des journalistes (S83).",
+    "M\u00e9dias \u2014 Les t\u00e9l\u00e9visions locales fran\u00e7aises lanceront en janvier leur plateforme de streaming commune, port\u00e9e par une coop\u00e9rative financ\u00e9e par un abonnement de \u00ab moins de 1 000 euros par mois \u00bb par cha\u00eene, avant d'esp\u00e9rer des recettes publicitaires (S38).",
+    "Soci\u00e9t\u00e9 \u2014 Le N\u00e9pal a confirm\u00e9 4 627 morts ou disparus dans la catastrophe d'ao\u00fbt, un bilan consolid\u00e9 des pluies diluviennes et glissements de terrain qui avaient frapp\u00e9 le pays himalayen (S85).",
+    "Cyclisme \u2014 Paris-Nice renoue avec la tradition : le contre-la-montre du col d'Eze, figure classique de la course au soleil, fait son retour dans l'\u00e9dition 2027 (S86)."
+  ]
+}
