@@ -1,24 +1,24 @@
 {
   "date": "17/12/2026",
-  "heure": "09:42",
+  "heure": "19:42",
   "relevesOng": {
-    "rafraichis": 9,
+    "rafraichis": 0,
     "echecs": 1,
-    "publie": true
+    "publie": false
   },
   "lyceens": {
-    "nouvelles": 1,
-    "fusionnees": 0,
-    "moissonnes": 6,
+    "nouvelles": 0,
+    "fusionnees": 1,
+    "moissonnes": 4,
     "total": 16,
-    "publie": true
+    "publie": false
   },
   "etudiants": {
-    "items": 1,
-    "ajoutes": 1,
-    "chapitre": "c54",
-    "nouveauChapitre": true,
-    "publie": true
+    "items": 0,
+    "ajoutes": 0,
+    "chapitre": null,
+    "nouveauChapitre": false,
+    "publie": false
   },
   "verifs": [
     {
@@ -38,18 +38,18 @@
     },
     {
       "nom": "ong-releve.js",
-      "ok": true,
-      "detail": "9 rafraîchi(s), 1 échec(s) — relevé précédent conservé pour les sites muets"
+      "ok": false,
+      "detail": "0 rafraîchi(s), 1 échec(s) — relevé précédent conservé pour les sites muets"
     },
     {
       "nom": "lyceens.js",
       "ok": true,
-      "detail": "1 nouvelle(s) info, 0 fusionnée(s) sur 6 moissonnée(s) — 16 au total"
+      "detail": "0 nouvelle(s) info, 1 fusionnée(s) sur 4 moissonnée(s) — 16 au total"
     },
     {
       "nom": "etudiants.js",
       "ok": true,
-      "detail": "1 info(s) des dernières heures, 1 paragraphe(s) ajouté(s)"
+      "detail": "0 info(s) des dernières heures, 0 paragraphe(s) ajouté(s)"
     }
   ],
   "problemes": [],
