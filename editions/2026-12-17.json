@@ -1,11 +1,11 @@
 {
   "date": "2026-12-17",
-  "genere_le": "2026-12-17T23:36:41.659Z",
+  "genere_le": "2026-12-17T23:42:01.731Z",
   "html": "editions/2026-12-17.html",
   "resume_executif": [
     "France : Emmanuel Macron a rendu un hommage national \u00e0 Ginette Kolinka aux Invalides, \u00ab une voix contre l'oubli \u00bb, en pr\u00e9sence du RN venue malgr\u00e9 la famille ; Bayrou a \u00e9t\u00e9 relax\u00e9 en appel dans l'affaire des assistants MoDem, Parcoursup a ouvert sa carte des formations sous mobilisation \u00e9tudiante et Laurent Nu\u00f1ez annonce 70 000 policiers mobilis\u00e9s samedi (S1, S3, S51, S50, S2).",
     "Num\u00e9rique et IA : l'UE inflige \u00e0 TikTok une amende de pr\u00e8s de 2 milliards d'euros pour atteinte au bien-\u00eatre des utilisateurs, le projet de loi sur l'interdiction des r\u00e9seaux sociaux aux moins de 15 ans est pr\u00e9sent\u00e9 en Conseil des ministres (nouveaux comptes en avril, g\u00e9n\u00e9ralisation en ao\u00fbt), Nvidia s'enfonce dans le scandale des puces et les Bourses rebondissent port\u00e9es par l'IA (S11, S8, S16, S14).",
-    "\u00c9conomie : la BCE rel\u00e8ve son taux de d\u00e9p\u00f4t \u00e0 2,75 % (troisi\u00e8me hausse de 2026) face \u00e0 un choc \u00e9nerg\u00e9tique plus durable qu'anticip\u00e9 et voit plus d'inflation en 2027 (3,1 %) ; en France, le climat des affaires rebondit d'un point mais \u00ab reste morose \u00bb (95) et BoursoBank atteint 10 millions de clients (S27, S28, S31, S32).",
+    "\u00c9conomie : la BCE rel\u00e8ve son taux de d\u00e9p\u00f4t \u00e0 2,75 % (troisi\u00e8me hausse de 2026) face \u00e0 un choc \u00e9nerg\u00e9tique plus durable qu'anticip\u00e9 et voit plus d'inflation en 2027 (3,1 %) ; en France, le climat des affaires rebondit d'un point mais \u00ab reste morose \u00bb (S31) et BoursoBank atteint 10 millions de clients (S27, S28, S31, S32).",
     "Climat : le fonds international \u00ab pertes et dommages \u00bb a approuv\u00e9 ses premiers versements (83,6 millions de dollars \u00e0 cinq pays), une nouvelle plainte p\u00e9ruvienne vise le producteur d'\u00e9lectricit\u00e9 allemand RWE, la Cor\u00e9e du Sud annonce la fermeture de 60 centrales \u00e0 charbon d'ici 2040 et la France est condamn\u00e9e par la CJUE sur les nitrates (S45, S42, S43, S46).",
     "Monde : l'Ukraine et la Moldavie vont voir leurs derniers chapitres d'adh\u00e9sion \u00e0 l'UE ouverts vendredi, Poutine r\u00e9p\u00e8te que la Russie est \u00ab pr\u00eate \u00bb \u00e0 repousser toute agression, la vice-pr\u00e9sidente philippine Sara Duterte est destitu\u00e9e par le S\u00e9nat et les d\u00e9put\u00e9s am\u00e9ricains contournent le veto de Trump sur la loi Epstein (415 voix contre 5) (S68, S64, S72, S55)."
   ],
@@ -26,7 +26,7 @@
       "id": "economie-pour-les-nuls",
       "emoji": "\ud83d\udcb0",
       "nom": "L\u2019\u00c9conomie pour les nuls",
-      "resume": "C\u00f4t\u00e9 monde : la BCE rel\u00e8ve son taux de d\u00e9p\u00f4t \u00e0 2,75 %, troisi\u00e8me hausse de 2026, face \u00e0 un choc \u00e9nerg\u00e9tique plus durable qu'anticip\u00e9 \u2014 banque centrale, taux directeurs et inflation expliqu\u00e9s pas \u00e0 pas. C\u00f4t\u00e9 France : le climat des affaires rebondit d'un point en d\u00e9cembre mais \u00ab reste morose \u00bb (95) selon l'Insee, BoursoBank passe le cap des 10 millions de clients et l'AMF inflige 7 millions d'euros\u2026"
+      "resume": "C\u00f4t\u00e9 monde : la BCE rel\u00e8ve son taux de d\u00e9p\u00f4t \u00e0 2,75 %, troisi\u00e8me hausse de 2026, face \u00e0 un choc \u00e9nerg\u00e9tique plus durable qu'anticip\u00e9 \u2014 banque centrale, taux directeurs et inflation expliqu\u00e9s pas \u00e0 pas. C\u00f4t\u00e9 France : le climat des affaires rebondit d'un point en d\u00e9cembre mais \u00ab reste morose \u00bb (S31) selon l'Insee, BoursoBank passe le cap des 10 millions de clients et l'AMF inflige 7 millions\u2026"
     },
     {
       "id": "droit-pour-les-nuls",
