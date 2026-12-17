@@ -91,7 +91,7 @@
       "periode": "Chronique transverse — les revendications, mot à mot",
       "titre": "Ce qu'ils veulent — les revendications, mot à mot",
       "paragraphes": 24,
-      "octets": 22509
+      "octets": 22429
     },
     {
       "id": "c12",
@@ -435,7 +435,7 @@
       "periode": "17 décembre 2026 — suivi de la journée",
       "titre": "Le fil continue — 17 décembre 2026",
       "paragraphes": 1,
-      "octets": 976
+      "octets": 900
     }
   ],
   "releveSigs": [
@@ -821,7 +821,7 @@
           "periode": "17 décembre 2026 — suivi de la journée",
           "titre": "Le fil continue — 17 décembre 2026",
           "paragraphes": 1,
-          "octets": 976
+          "octets": 900
         },
         {
           "id": "c10",
@@ -837,7 +837,7 @@
           "periode": "Chronique transverse — les revendications, mot à mot",
           "titre": "Ce qu'ils veulent — les revendications, mot à mot",
           "paragraphes": 24,
-          "octets": 22509
+          "octets": 22429
         },
         {
           "id": "c12",
