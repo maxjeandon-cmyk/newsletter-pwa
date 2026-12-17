@@ -1,5 +1,5 @@
 {
-  "maj": "15/12/2026 16:23",
+  "maj": "17/12/2026 10:42",
   "titre": "Révolte lycéenne — France 2026",
   "intro": "Mouvement lycéen et étudiant : blocus des lycées, revendications sur les moyens de l'éducation, réponse du gouvernement. Quatre lectures ici : la chronique « Version des Lycéens » (le fil jour après jour, écrit du point de vue des élèves, chapitres transverses en fin de fil), la « Version du gouvernement », les « Faits multisources » (les seules informations corroborées par plusieurs médias indépendants) et la « Chronologie résumée » des jalons.",
   "note": "Badge ✅ vérifié : information corroborée par au moins deux médias indépendants. Badge ⚠️ non vérifié : une seule source à ce stade — une piste, pas un fait. Les déclarations sont attribuées à leurs auteurs, jamais reformulées.",
@@ -19,6 +19,19 @@
     "Mercredi 7 octobre (lendemain de l'acte III) : cours perturbés dans 459 lycées ; usage des grenades assourdissantes suspendu ; le policier auteur du tir tendu au visage d un élève est mis en examen ; à Lens, la mère du lycéen amputé annonce porter plainte ; Laurent Nuñez juge « excessif » de parler de répression policière."
   ],
   "version_gouvernement": [
+    {
+      "id": "amxrdf50z-d71f",
+      "date": "17/12/2026",
+      "titre": "Parcoursup : La plateforme ouvre ce jeudi, avec des changements et (normalement) pour la dernière fois",
+      "texte": "Critères de sélection détaillés, refus expliqués, lettres de motivation encadrées… La plateforme ouvre ce jeudi sa carte des formations pour la rentrée 2027, avec quelques changements",
+      "source": "20 minutes / La Croix",
+      "sources": [
+        "20 minutes",
+        "La Croix"
+      ],
+      "url": "https://www.20minutes.fr/societe/4270592-20261217-parcoursup-plateforme-ouvre-jeudi-changements-derniere-fois?at_medium=display&at_campaign=149",
+      "verifie": true
+    },
     {
       "id": "amxouptxy-7z0",
       "date": "15/12/2026",
@@ -179,19 +192,6 @@
         "L'Humanité"
       ],
       "url": "https://www.franceinfo.fr/societe/education/une-professeure-d-economie-de-grenoble-convoquee-le-26-novembre-au-rectorat-pour-recueillir-son-point-de-vue-apres-un-devoir-faisant-echo-au-mouvement-lyceen_8290589.html#xtor=RSS-3-%5Bfrance%5D",
-      "verifie": true
-    },
-    {
-      "id": "amwmp8mqx-foso",
-      "date": "18/11/2026",
-      "titre": "Mouvement lycéen : avec plus de 3 000 conseils de discipline en deux mois, le gouvernement sort un nouvel outil répress…",
-      "texte": "Le gouvernement met en œuvre tous les outils répressifs à sa disposition pour intimider les lycéens en lutte. Aux violences policières, aux fichages et aux gardes à vue s’ajoutent déjà 3 000 sanction…",
-      "source": "La Croix / L'Humanité",
-      "sources": [
-        "La Croix",
-        "L'Humanité"
-      ],
-      "url": "https://www.humanite.fr/societe/education-nationale/mouvement-lyceen-avec-plus-de-3-000-conseils-de-discipline-en-deux-mois-le-gouvernement-sort-un-nouvel-outil-repressif-de-sa-manche",
       "verifie": true
     }
   ],
