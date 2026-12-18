@@ -2,8 +2,8 @@
   "titre": "La version des lycéens — chronique de la révolte lycéenne 2026",
   "intro": "Chronique narrative du mouvement lycéen et étudiant de l'automne 2026, écrite du point de vue des élèves : de l'amorce de Créteil au dernier acte en date, le fil s'allonge d'un relevé automatique toutes les six heures, et les chapitres transverses — la voix de l'intérieur, les revendications mot à mot, la répression, la machine gouvernementale, la longue durée, le lexique, les figures — viennent fermer le fil. Sources : la presse au plus près du mouvement — Le Média, Blast, L'Humanité, Mediapart — et la voix des réseaux en direct : les fils Reddit (r/etudiants, r/enseignants, r/france), les serveurs Discord du mouvement ; les fils TikTok, Snapchat et Instagram restent en vitrine, repris dès qu'un post ou un commentaire y est cité ; Wikipédia en colonne vertébrale factuelle.",
   "note": "Méthode : chaque paragraphe cite ses sources. Les paragraphes marqués « auto » sont des relevés bruts ajoutés par le pipeline toutes les 6 h (faits sourcés, sans réécriture) ; la rédaction narrative approfondie est assurée lors des éditions de la newsletter. Badge ✅ (corroboré par au moins deux médias distincts) et ⚠️ (une seule source) : ces distinctions s'appliquent aux relevés automatiques.",
-  "maj": "17/12/2026",
-  "totalParagraphes": 223,
+  "maj": "18/12/2026",
+  "totalParagraphes": 225,
   "chapitres": [
     {
       "id": "c1",
@@ -90,8 +90,8 @@
       "fichier": "chapitres/11.json",
       "periode": "Chronique transverse — les revendications, mot à mot",
       "titre": "Ce qu'ils veulent — les revendications, mot à mot",
-      "paragraphes": 24,
-      "octets": 22429
+      "paragraphes": 25,
+      "octets": 23084
     },
     {
       "id": "c12",
@@ -436,10 +436,19 @@
       "titre": "Le fil continue — 17 décembre 2026",
       "paragraphes": 1,
       "octets": 900
+    },
+    {
+      "id": "c55",
+      "fichier": "chapitres/55.json",
+      "periode": "18 décembre 2026 — suivi de la journée",
+      "titre": "Le fil continue — 18 décembre 2026",
+      "paragraphes": 1,
+      "octets": 1358
     }
   ],
   "releveSigs": [
-    "apprent|medecin|parcour|sale#"
+    "entree|mois|parleme|serbie#",
+    "parcour|populai|quartie|reves#"
   ],
   "sections": [
     {
@@ -824,6 +833,14 @@
           "octets": 900
         },
         {
+          "id": "c55",
+          "fichier": "chapitres/55.json",
+          "periode": "18 décembre 2026 — suivi de la journée",
+          "titre": "Le fil continue — 18 décembre 2026",
+          "paragraphes": 1,
+          "octets": 1358
+        },
+        {
           "id": "c10",
           "fichier": "chapitres/10.json",
           "periode": "Chronique transverse — réseaux, voix et ressentis",
@@ -836,8 +853,8 @@
           "fichier": "chapitres/11.json",
           "periode": "Chronique transverse — les revendications, mot à mot",
           "titre": "Ce qu'ils veulent — les revendications, mot à mot",
-          "paragraphes": 24,
-          "octets": 22429
+          "paragraphes": 25,
+          "octets": 23084
         },
         {
           "id": "c12",
@@ -882,12 +899,12 @@
       ]
     }
   ],
-  "releveDate": "2026-12-17T09:42:50.444Z",
-  "releveCompteur": 70,
+  "releveDate": "2026-12-18T19:44:23.741Z",
+  "releveCompteur": 71,
   "chapitreJour": {
-    "id": "c54",
-    "fichier": "chapitres/54.json",
-    "date": "17/12/2026"
+    "id": "c55",
+    "fichier": "chapitres/55.json",
+    "date": "18/12/2026"
   },
   "discordInvites": {}
 }
