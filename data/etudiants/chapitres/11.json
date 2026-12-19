@@ -187,11 +187,10 @@
     },
     {
       "id": "c11p25",
-      "texte": "Les demandes des lycéens remontent, mot à mot : Parcoursup: que fait-on des rêves des jeunes des quartiers populaires? (1 media : Mediapart — non corrobore) — détail : Parcoursup va disparaître, pas les inégalités qui pèsent sur l’orientation des jeunes des quartiers populaires. Ambitions découragées, choi… (Volet automatique du 18 décembre 2026 à 20:44, chapitre « Ce qu'ils veulent — les revendications, mot à mot » — faits repris de la presse, des fils Reddit et des serveurs Discord, non reformulés.)",
+      "texte": "Le registre s'est encore enrichi au soir du 18 décembre : Mediapart y inscrit la question en une — « Parcoursup: que fait-on des rêves des jeunes des quartiers populaires? » — et son constat, mot à mot : « Parcoursup va disparaître, pas les inégalités qui pèsent sur l'orientation des jeunes des quartiers populaires. » Ambitions découragées, choix subis, solidarités éducatives : effacer la plateforme ne suffira pas tant que l'orientation des jeunes des quartiers populaires reste un parcours d'obstacles. Une seule voix sur ce point, non corroborée ; la revendication, elle, reste sur la liste.",
       "sources": [
         "Mediapart"
-      ],
-      "auto": true
+      ]
     }
   ]
 }
