@@ -1,5 +1,5 @@
 {
-  "maj": "19/12/2026 01:26",
+  "maj": "19/12/2026 15:58",
   "titre": "Révolte lycéenne — France 2026",
   "intro": "Mouvement lycéen et étudiant : blocus des lycées, revendications sur les moyens de l'éducation, réponse du gouvernement. Quatre lectures ici : la chronique « Version des Lycéens » (le fil jour après jour, écrit du point de vue des élèves, chapitres transverses en fin de fil), la « Version du gouvernement », les « Faits multisources » (les seules informations corroborées par plusieurs médias indépendants) et la « Chronologie résumée » des jalons.",
   "note": "Badge ✅ vérifié : information corroborée par au moins deux médias indépendants. Badge ⚠️ non vérifié : une seule source à ce stade — une piste, pas un fait. Les déclarations sont attribuées à leurs auteurs, jamais reformulées.",
@@ -182,6 +182,21 @@
     }
   ],
   "faits": [
+    {
+      "id": "amxujkpal-ktmn",
+      "date": "19/12/2026",
+      "titre": "Mouvement lycéen et mobilisation sociale : 457 enquêtes ouvertes selon le patron de l’IGPN",
+      "texte": "Depuis le début du mouvement lycéen mi-septembre et de la contestation sociale, 457 enquêtes judiciaires mettant en cause des policiers ont été ouvertes, dont 39 concernent « des blessures avec infir…",
+      "source": "Europe 1 / BFMTV / L'Humanité / Libération",
+      "sources": [
+        "Europe 1",
+        "BFMTV",
+        "L'Humanité",
+        "Libération"
+      ],
+      "url": "https://www.humanite.fr/-/-/mouvement-lyceen-et-mobilisation-sociale-457-enquetes-ouvertes-selon-le-patron-de-ligpn",
+      "verifie": true
+    },
     {
       "id": "amxouptxy-9al9",
       "date": "15/12/2026",
