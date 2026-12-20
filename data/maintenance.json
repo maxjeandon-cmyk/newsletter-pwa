@@ -1,15 +1,15 @@
 {
-  "date": "19/12/2026",
-  "heure": "23:51",
+  "date": "20/12/2026",
+  "heure": "09:16",
   "relevesOng": {
-    "rafraichis": 9,
+    "rafraichis": 0,
     "echecs": 1,
-    "publie": true
+    "publie": false
   },
   "lyceens": {
     "nouvelles": 0,
-    "fusionnees": 2,
-    "moissonnes": 8,
+    "fusionnees": 1,
+    "moissonnes": 6,
     "total": 16,
     "publie": false
   },
@@ -24,12 +24,12 @@
     {
       "nom": "validate-latest.js",
       "ok": true,
-      "detail": "\n[Cohérence]\n  ✅ date dans le HTML — recherche de « 16/12/2026 »\n\n48/48 contrôles passés (format 14 chapitres)\nÉdition conforme — publication validée. 🌱\n\nToutes les éditions récentes sont conformes. 🌱"
+      "detail": "\n[Cohérence]\n  ✅ date dans le HTML — recherche de « 17/12/2026 »\n\n48/48 contrôles passés (format 14 chapitres)\nÉdition conforme — publication validée. 🌱\n\nToutes les éditions récentes sont conformes. 🌱"
     },
     {
       "nom": "check-site.js",
       "ok": true,
-      "detail": "=== check-site ===\nℹ️  latest.json : 83 édition(s), plus récente 2026-12-18\nℹ️  édition 2026-12-18 : JSON OK, HTML 78931 octets, structure OK\nℹ️  site public joignable (1461 octets)\n\nSite et édition conformes. 🌱"
+      "detail": "=== check-site ===\nℹ️  latest.json : 84 édition(s), plus récente 2026-12-19\nℹ️  édition 2026-12-19 : JSON OK, HTML 74927 octets, structure OK\nℹ️  site public joignable (1461 octets)\n\nSite et édition conformes. 🌱"
     },
     {
       "nom": "sonde notifications",
@@ -38,13 +38,13 @@
     },
     {
       "nom": "ong-releve.js",
-      "ok": true,
-      "detail": "9 rafraîchi(s), 1 échec(s) — relevé précédent conservé pour les sites muets"
+      "ok": false,
+      "detail": "0 rafraîchi(s), 1 échec(s) — relevé précédent conservé pour les sites muets"
     },
     {
       "nom": "lyceens.js",
       "ok": true,
-      "detail": "0 nouvelle(s) info, 2 fusionnée(s) sur 8 moissonnée(s) — 16 au total"
+      "detail": "0 nouvelle(s) info, 1 fusionnée(s) sur 6 moissonnée(s) — 16 au total"
     },
     {
       "nom": "etudiants.js",
