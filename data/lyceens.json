@@ -1,5 +1,5 @@
 {
-  "maj": "19/12/2026 15:58",
+  "maj": "20/12/2026 20:20",
   "titre": "Révolte lycéenne — France 2026",
   "intro": "Mouvement lycéen et étudiant : blocus des lycées, revendications sur les moyens de l'éducation, réponse du gouvernement. Quatre lectures ici : la chronique « Version des Lycéens » (le fil jour après jour, écrit du point de vue des élèves, chapitres transverses en fin de fil), la « Version du gouvernement », les « Faits multisources » (les seules informations corroborées par plusieurs médias indépendants) et la « Chronologie résumée » des jalons.",
   "note": "Badge ✅ vérifié : information corroborée par au moins deux médias indépendants. Badge ⚠️ non vérifié : une seule source à ce stade — une piste, pas un fait. Les déclarations sont attribuées à leurs auteurs, jamais reformulées.",
@@ -20,14 +20,28 @@
   ],
   "version_gouvernement": [
     {
+      "id": "amxw8e3d5-8twr",
+      "date": "20/12/2026",
+      "titre": "\"Oh ça pique hein!\": Laurent Nuñez concède que les propos d'un policier enregistrés après qu'un lycéen a été éborgné à …",
+      "texte": "Le ministre de l'Intérieur Laurent Nuñez a estimé, ce dimanche, que les propos d'un policier après un tir de grenade ayant éborgné un mineur à Tours fin septembre, sont \"inappropriés\". Le policier di…",
+      "source": "BFMTV / RFI",
+      "sources": [
+        "BFMTV",
+        "RFI"
+      ],
+      "url": "https://www.bfmtv.com/politique/gouvernement/oh-ca-pique-hein-laurent-nunez-concede-que-les-propos-d-un-policier-enregistres-apres-qu-un-lyceen-a-ete-eborgne-a-tours-sont-inappropries_AD-202612200290.html",
+      "verifie": true
+    },
+    {
       "id": "amxteclpb-l4hl",
       "date": "18/12/2026",
       "titre": "Des lycéens français envoyés en voyage scolaire sur des bases militaires israéliennes, l’éducation nationale ouvre une …",
       "texte": "Les investigations devront permettre de savoir si ces voyages sont «ponctuels ou durables» et s’ils ont été organisés sur le temps scolaire, a précisé le ministre de l’Education nationale Edouard Gef…",
-      "source": "L'Humanité / Libération",
+      "source": "L'Humanité / Libération / La Croix",
       "sources": [
         "L'Humanité",
-        "Libération"
+        "Libération",
+        "La Croix"
       ],
       "url": "https://www.liberation.fr/societe/education/des-lyceens-francais-envoyes-en-voyage-scolaire-sur-des-bases-militaires-israeliennes-leducation-nationale-ouvre-une-enquete-20261218_O4I5MJFVXJGGJIZSPAI3STJ7SI/",
       "verifie": true
