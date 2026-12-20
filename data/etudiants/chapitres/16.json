@@ -62,6 +62,14 @@
       "sources": [
         "L'Humanité"
       ]
+    },
+    {
+      "id": "c16p8",
+      "texte": "Les visages de l'automne s'ajoutent au portrait croisé : Mobilisations lycéennes: à Montpellier, un collectif de parents dénonce un chantage à Parcoursup (1 media : Mediapart — non corrobore) — détail : Une quarantaine de parents d’élèves issus de quatre lycées de Montpellier ont formé un collectif pour dénoncer des abus disciplinaires et r… (Volet automatique du 20 décembre 2026 à 20:20, chapitre « Figures d'un automne — portraits croisés » — faits repris de la presse, des fils Reddit et des serveurs Discord, non reformulés.)",
+      "sources": [
+        "Mediapart"
+      ],
+      "auto": true
     }
   ]
 }
