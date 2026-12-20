@@ -2,8 +2,8 @@
   "titre": "La version des lycéens — chronique de la révolte lycéenne 2026",
   "intro": "Chronique narrative du mouvement lycéen et étudiant de l'automne 2026, écrite du point de vue des élèves : de l'amorce de Créteil au dernier acte en date, le fil s'allonge d'un relevé automatique toutes les six heures, et les chapitres transverses — la voix de l'intérieur, les revendications mot à mot, la répression, la machine gouvernementale, la longue durée, le lexique, les figures — viennent fermer le fil. Sources : la presse au plus près du mouvement — Le Média, Blast, L'Humanité, Mediapart — et la voix des réseaux en direct : les fils Reddit (r/etudiants, r/enseignants, r/france), les serveurs Discord du mouvement ; les fils TikTok, Snapchat et Instagram restent en vitrine, repris dès qu'un post ou un commentaire y est cité ; Wikipédia en colonne vertébrale factuelle.",
   "note": "Méthode : chaque paragraphe cite ses sources. Les paragraphes marqués « auto » sont des relevés bruts ajoutés par le pipeline toutes les 6 h (faits sourcés, sans réécriture) ; la rédaction narrative approfondie est assurée lors des éditions de la newsletter. Badge ✅ (corroboré par au moins deux médias distincts) et ⚠️ (une seule source) : ces distinctions s'appliquent aux relevés automatiques.",
-  "maj": "18/12/2026",
-  "totalParagraphes": 225,
+  "maj": "20/12/2026",
+  "totalParagraphes": 228,
   "chapitres": [
     {
       "id": "c1",
@@ -90,8 +90,8 @@
       "fichier": "chapitres/11.json",
       "periode": "Chronique transverse — les revendications, mot à mot",
       "titre": "Ce qu'ils veulent — les revendications, mot à mot",
-      "paragraphes": 25,
-      "octets": 23147
+      "paragraphes": 26,
+      "octets": 23839
     },
     {
       "id": "c12",
@@ -130,8 +130,8 @@
       "fichier": "chapitres/16.json",
       "periode": "Chronique transverse — les figures du mouvement",
       "titre": "Figures d'un automne — portraits croisés",
-      "paragraphes": 7,
-      "octets": 10337
+      "paragraphes": 8,
+      "octets": 11018
     },
     {
       "id": "c17",
@@ -444,11 +444,18 @@
       "titre": "Le fil continue — 18 décembre 2026",
       "paragraphes": 1,
       "octets": 1373
+    },
+    {
+      "id": "c56",
+      "fichier": "chapitres/56.json",
+      "periode": "20 décembre 2026 — suivi de la journée",
+      "titre": "Le fil continue — 20 décembre 2026",
+      "paragraphes": 1,
+      "octets": 1006
     }
   ],
   "releveSigs": [
-    "entree|mois|parleme|serbie#",
-    "parcour|populai|quartie|reves#"
+    "collect|lyceenn|mobilis|montpel#"
   ],
   "sections": [
     {
@@ -841,6 +848,14 @@
           "octets": 1373
         },
         {
+          "id": "c56",
+          "fichier": "chapitres/56.json",
+          "periode": "20 décembre 2026 — suivi de la journée",
+          "titre": "Le fil continue — 20 décembre 2026",
+          "paragraphes": 1,
+          "octets": 1006
+        },
+        {
           "id": "c10",
           "fichier": "chapitres/10.json",
           "periode": "Chronique transverse — réseaux, voix et ressentis",
@@ -853,8 +868,8 @@
           "fichier": "chapitres/11.json",
           "periode": "Chronique transverse — les revendications, mot à mot",
           "titre": "Ce qu'ils veulent — les revendications, mot à mot",
-          "paragraphes": 25,
-          "octets": 23147
+          "paragraphes": 26,
+          "octets": 23839
         },
         {
           "id": "c12",
@@ -893,18 +908,18 @@
           "fichier": "chapitres/16.json",
           "periode": "Chronique transverse — les figures du mouvement",
           "titre": "Figures d'un automne — portraits croisés",
-          "paragraphes": 7,
-          "octets": 10337
+          "paragraphes": 8,
+          "octets": 11018
         }
       ]
     }
   ],
-  "releveDate": "2026-12-18T19:44:23.741Z",
-  "releveCompteur": 71,
+  "releveDate": "2026-12-20T19:20:54.746Z",
+  "releveCompteur": 72,
   "chapitreJour": {
-    "id": "c55",
-    "fichier": "chapitres/55.json",
-    "date": "18/12/2026"
+    "id": "c56",
+    "fichier": "chapitres/56.json",
+    "date": "20/12/2026"
   },
   "discordInvites": {}
 }
