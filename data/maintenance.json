@@ -1,6 +1,6 @@
 {
   "date": "20/12/2026",
-  "heure": "09:16",
+  "heure": "15:15",
   "relevesOng": {
     "rafraichis": 0,
     "echecs": 1,
@@ -9,7 +9,7 @@
   "lyceens": {
     "nouvelles": 0,
     "fusionnees": 1,
-    "moissonnes": 6,
+    "moissonnes": 3,
     "total": 16,
     "publie": false
   },
@@ -44,7 +44,7 @@
     {
       "nom": "lyceens.js",
       "ok": true,
-      "detail": "0 nouvelle(s) info, 1 fusionnée(s) sur 6 moissonnée(s) — 16 au total"
+      "detail": "0 nouvelle(s) info, 1 fusionnée(s) sur 3 moissonnée(s) — 16 au total"
     },
     {
       "nom": "etudiants.js",
