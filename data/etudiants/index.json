@@ -91,7 +91,7 @@
       "periode": "Chronique transverse — les revendications, mot à mot",
       "titre": "Ce qu'ils veulent — les revendications, mot à mot",
       "paragraphes": 26,
-      "octets": 23839
+      "octets": 23742
     },
     {
       "id": "c12",
@@ -131,7 +131,7 @@
       "periode": "Chronique transverse — les figures du mouvement",
       "titre": "Figures d'un automne — portraits croisés",
       "paragraphes": 8,
-      "octets": 11018
+      "octets": 10997
     },
     {
       "id": "c17",
@@ -451,7 +451,7 @@
       "periode": "20 décembre 2026 — suivi de la journée",
       "titre": "Le fil continue — 20 décembre 2026",
       "paragraphes": 1,
-      "octets": 1006
+      "octets": 895
     }
   ],
   "releveSigs": [
@@ -853,7 +853,7 @@
           "periode": "20 décembre 2026 — suivi de la journée",
           "titre": "Le fil continue — 20 décembre 2026",
           "paragraphes": 1,
-          "octets": 1006
+          "octets": 895
         },
         {
           "id": "c10",
@@ -869,7 +869,7 @@
           "periode": "Chronique transverse — les revendications, mot à mot",
           "titre": "Ce qu'ils veulent — les revendications, mot à mot",
           "paragraphes": 26,
-          "octets": 23839
+          "octets": 23742
         },
         {
           "id": "c12",
@@ -909,7 +909,7 @@
           "periode": "Chronique transverse — les figures du mouvement",
           "titre": "Figures d'un automne — portraits croisés",
           "paragraphes": 8,
-          "octets": 11018
+          "octets": 10997
         }
       ]
     }
