@@ -1001,6 +1001,26 @@
       "ligne": "matériel, composants et tests"
     },
     {
+      "id": "igen",
+      "nom": "iGen",
+      "emoji": "📱",
+      "categorie": "Tech & numérique 💻",
+      "flux": [
+        "https://www.igen.fr/feed"
+      ],
+      "ligne": "actualités Apple et écosystème mobile"
+    },
+    {
+      "id": "generation-nt",
+      "nom": "GNT (Generation-NT)",
+      "emoji": "🖥️",
+      "categorie": "Tech & numérique 💻",
+      "flux": [
+        "https://www.generation-nt.com/rss.xml"
+      ],
+      "ligne": "actualités PC, logiciels et sécurité"
+    },
+    {
       "id": "futura-sciences",
       "nom": "Futura Sciences",
       "emoji": "🔭",
