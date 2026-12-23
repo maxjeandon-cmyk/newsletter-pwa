@@ -1,5 +1,5 @@
 {
-  "maj": "21/12/2026 01:22",
+  "maj": "23/12/2026 02:20",
   "titre": "Révolte lycéenne — France 2026",
   "intro": "Mouvement lycéen et étudiant : blocus des lycées, revendications sur les moyens de l'éducation, réponse du gouvernement. Quatre lectures ici : la chronique « Version des Lycéens » (le fil jour après jour, écrit du point de vue des élèves, chapitres transverses en fin de fil), la « Version du gouvernement », les « Faits multisources » (les seules informations corroborées par plusieurs médias indépendants) et la « Chronologie résumée » des jalons.",
   "note": "Badge ✅ vérifié : information corroborée par au moins deux médias indépendants. Badge ⚠️ non vérifié : une seule source à ce stade — une piste, pas un fait. Les déclarations sont attribuées à leurs auteurs, jamais reformulées.",
@@ -180,19 +180,6 @@
         "France Inter"
       ],
       "url": "https://www.liberation.fr/societe/education/plus-de-400-lyceens-definitivement-exclus-de-leur-etablissement-depuis-le-debut-de-la-mobilisation-20261125_AVZFGSRE7RAFBEAIX7Z3EJNGHA/",
-      "verifie": true
-    },
-    {
-      "id": "amwt8p87y-4lio",
-      "date": "23/11/2026",
-      "titre": "Colère des lycéens : Peu d’établissements bloqués mais davantage de violences avec 98 élèves blessés la semaine dernière",
-      "texte": "Le ministre de l’Éducation nationale, Édouard Geffray, a fait état ce lundi sur LCI de 98 élèves et d’une « trentaine » de professionnels blessés la semaine dernière",
-      "source": "20 minutes / Libération",
-      "sources": [
-        "20 minutes",
-        "Libération"
-      ],
-      "url": "https://www.20minutes.fr/societe/4265035-20261123-colere-lyceens-peu-etablissements-bloques-davantage-violences-98-eleves-blesses?at_medium=display&at_campaign=149",
       "verifie": true
     }
   ],
