@@ -1,0 +1,707 @@
+{
+ "date": "2026-12-24",
+ "genere_le": "2026-12-23T23:25:56.000Z",
+ "html": "editions/2026-12-24.html",
+ "resume_executif": [
+  "IA : Mistral lance \u00ab Discovery \u00bb, une \u00e9quipe de recherche d\u00e9di\u00e9e \u00e0 la science ouverte, et poursuit la preview de Mistral 5 Nano et Flash ; OpenAI installe GPT-6.3 Astra et son programme s\u00e9lectif Voyager, Anthropic veut bloquer le pr\u00e9training de son prochain Opus (S1, S2, S3, S6, S9).",
+  "Spatial : la semaine restera celle du premier \u00ab double catch \u00bb de Starship (\u00e9tage sup\u00e9rieur rattrap\u00e9 mardi apr\u00e8s le propulseur lundi) ; ce 23 d\u00e9cembre, l'actualit\u00e9 est plus calme \u2014 l'Europe planifie ses propres vols habit\u00e9s jusqu'en 2036 (S11, S13, S16).",
+  "France : la pr\u00e9sidentielle 2027 est avanc\u00e9e aux 11 et 25 avril, une semaine plus t\u00f4t que pr\u00e9vu ; le forfait journalier hospitalier passera de 23 \u00e0 26,50 euros le 1er f\u00e9vrier, au milieu de l'indignation des syndicats (S51, S24).",
+  "\u00c9conomie : le Brent a bondi de 3,6 % mardi (autour de 93 dollars) sur les attaques de p\u00e9troliers au large de l'Irak, avant de replier mercredi (88,56 dollars) apr\u00e8s les propos de Trump \u00e9cartant une nouvelle frappe contre l'Iran (S20, S21).",
+  "Monde : \u00e0 quelques heures de la tr\u00eave de No\u00ebl, la Russie a frapp\u00e9 Kiev et Zaporijjia (au moins 20 morts dans le pays selon Al Jazeera) ; l'ONU se choisit une secr\u00e9taire g\u00e9n\u00e9rale par int\u00e9rim, Catherine Pollard ; Hollywood perd Clint Eastwood, mort \u00e0 96 ans (S72, S86, S37)."
+ ],
+ "chapitres": [
+  {
+   "id": "intelligence-artificielle",
+   "emoji": "\ud83e\udd16",
+   "nom": "Intelligence artificielle",
+   "resume": "Ce 23 d\u00e9cembre, l'actualit\u00e9 IA est fran\u00e7aise : Mistral AI lance \u00ab Discovery \u00bb, une \u00e9quipe de recherche d\u00e9di\u00e9e \u00e0 la science ouverte, pendant que la semaine s'ach\u00e8ve sur une rafale de mod\u00e8les \u2014 GPT-6.3 Astra chez OpenAI, les Mistral 5 Nano et Flash en preview \u2014 et qu'Anthropic veut bloquer le pr\u00e9training de son prochain Opus."
+  },
+  {
+   "id": "spatial",
+   "emoji": "\ud83d\ude80",
+   "nom": "Spatial",
+   "resume": "La semaine restera celle du premier \u00ab double catch \u00bb de l'histoire \u2014 l'\u00e9tage sup\u00e9rieur de Starship rattrap\u00e9 mardi apr\u00e8s le propulseur lundi. Ce 23 d\u00e9cembre, l'actualit\u00e9 est plus calme : place aux d\u00e9fis restants de SpaceX et au grand chantier europ\u00e9en du vol habit\u00e9, d\u00e9sormais planifi\u00e9 jusqu'en 2036."
+  },
+  {
+   "id": "economie-pour-les-nuls",
+   "emoji": "\ud83d\udcb0",
+   "nom": "L\u2019\u00c9conomie pour les nuls",
+   "resume": "C\u00f4t\u00e9 monde, le p\u00e9trole s'emballe : les attaques contre des p\u00e9troliers au large de l'Irak ont fait bondir le Brent de 3,6 % mardi (autour de 93 dollars), avant un repli mercredi (88,56 dollars) quand Donald Trump a \u00e9cart\u00e9 une nouvelle frappe contre l'Iran ; c\u00f4t\u00e9 France, le forfait journalier hospitalier passera de 23 \u00e0 26,50 euros le 1er f\u00e9vrier."
+  },
+  {
+   "id": "droit-pour-les-nuls",
+   "emoji": "\u2696\ufe0f",
+   "nom": "Le Droit pour les nuls",
+   "resume": "Piqu\u00e9 dans l'actualit\u00e9 du jour \u2014 la hausse annonc\u00e9e des forfaits hospitaliers \u2014, le concept juridique du jour : le forfait journalier, cette somme factur\u00e9e pour chaque journ\u00e9e pass\u00e9e \u00e0 l'h\u00f4pital. Ce que dit l'article L. 174-4 du code de la s\u00e9curit\u00e9 sociale, qui paie, qui est exon\u00e9r\u00e9, et comment v\u00e9rifier la facture."
+  },
+  {
+   "id": "jeu-video-pop-culture",
+   "emoji": "\ud83c\udfae",
+   "nom": "Jeu vid\u00e9o & pop culture",
+   "resume": "Le ph\u00e9nom\u00e8ne du jour est cin\u00e9matographique : Nintendo a d\u00e9voil\u00e9 mardi la premi\u00e8re bande-annonce du film The Legend of Zelda (sortie le 28 avril 2027 en France), et les fans sont largement rassur\u00e9s ; pendant ce temps, Amazon casse les prix sur la Switch 2 \u00e0 trois jours de No\u00ebl, et la presse dresse le bilan d'une ann\u00e9e 2026 port\u00e9e par GTA 6."
+  },
+  {
+   "id": "culture",
+   "emoji": "\ud83c\udfad",
+   "nom": "Culture",
+   "resume": "Hollywood pleure Clint Eastwood, mort mardi \u00e0 96 ans \u2014 Steven Spielberg, Morgan Freeman et Arnold Schwarzenegger lui rendent hommage ; c\u00f4t\u00e9 sorties, la semaine des f\u00eates est domin\u00e9e par Dune : Troisi\u00e8me partie au cin\u00e9ma, les adieux d'Emily in Paris et le Zelda de Nintendo qui d\u00e9barque en salles en avril."
+  },
+  {
+   "id": "sciences",
+   "emoji": "\ud83d\udd2c",
+   "nom": "Sciences",
+   "resume": "Nature publie ce 23 d\u00e9cembre l'identification d'un nouveau m\u00e9canisme d'amplification du r\u00e9chauffement \u2014 davantage de nuages d'altitude se forment la nuit sous les tropiques ; dans les cartons de l'ann\u00e9e : fusion nucl\u00e9aire, vaccins contre le cancer, batteries ; et le CNRS montre un verre qui produit de l'\u00e9lectricit\u00e9."
+  },
+  {
+   "id": "climat",
+   "emoji": "\ud83c\udf0d",
+   "nom": "Climat",
+   "resume": "Le super El Ni\u00f1o, le plus intense depuis le d\u00e9but des relev\u00e9s en 1950, restera \u00ab tr\u00e8s intense \u00bb de janvier \u00e0 mars et ses cons\u00e9quences dureront jusqu'en 2027 selon l'ONU ; la boucle des nuages nocturnes d\u00e9couverte par Nature menace d'amplifier encore le r\u00e9chauffement ; un mois apr\u00e8s la COP31 d'Antalya, aucune traduction des promesses n'est en vue."
+  },
+  {
+   "id": "politique-francaise",
+   "emoji": "\ud83c\uddeb\ud83c\uddf7",
+   "nom": "Politique fran\u00e7aise",
+   "resume": "L'\u00c9lys\u00e9e a annonc\u00e9 mercredi que la pr\u00e9sidentielle 2027 aura finalement lieu les 11 et 25 avril, une semaine plus t\u00f4t que pr\u00e9vu \u2014 officiellement pour \u00e9viter un second tour au lendemain du 1er-Mai ; parrainages, inscriptions sur les listes \u00e9lectorales : tout le calendrier se resserre \u00e0 quatre mois du scrutin."
+  },
+  {
+   "id": "etats-unis",
+   "emoji": "\ud83c\uddfa\ud83c\uddf8",
+   "nom": "\u00c9tats-Unis",
+   "resume": "Donald Trump a annonc\u00e9 la vente du si\u00e8ge de la Croix-Rouge am\u00e9ricaine \u00e0 sa propre fondation pour 25 millions de dollars \u2014 une premi\u00e8re dans les annales ; Gadi Eisenkot repart de Floride sans \u00ab plan imm\u00e9diat \u00bb sur l'Iran ; et Washington m\u00e8ne des exercices militaires pr\u00e8s de Cuba qui inqui\u00e8tent l'opposition."
+  },
+  {
+   "id": "chine",
+   "emoji": "\ud83c\udde8\ud83c\uddf3",
+   "nom": "Chine",
+   "resume": "P\u00e9kin juge \u00ab particuli\u00e8rement r\u00e9pr\u00e9hensibles \u00bb les nouvelles restrictions am\u00e9ricaines sur les puces et promet des contre-mesures ; l'\u00e9conomie reste \u00e0 deux vitesses, entre exportations tonitruantes et demande int\u00e9rieure atone ; et la Chine s'inqui\u00e8te d'un rapport sur l'aide de la CIA aux g\u00e9ants am\u00e9ricains de l'IA."
+  },
+  {
+   "id": "russie",
+   "emoji": "\ud83c\uddf7\ud83c\uddfa",
+   "nom": "Russie",
+   "resume": "\u00c0 quelques heures de la tr\u00eave de No\u00ebl, la Russie a frapp\u00e9 Kiev avec des missiles balistiques et intensifi\u00e9 ses attaques sur Zaporijjia (au moins sept morts en 24 heures), tandis que l'Ukraine a tir\u00e9 des centaines de drones \u2014 Moscou en annonce 852 abattus ; la Finlande a abattu un \u00ab objet volant \u00bb venu de Russie."
+  },
+  {
+   "id": "geopolitique",
+   "emoji": "\ud83c\udf10",
+   "nom": "G\u00e9opolitique mondiale",
+   "resume": "Le Golfe s'embrase au ras des flots : au moins sept p\u00e9troliers attaqu\u00e9s en une semaine au large de l'Irak, et Bagdad envoie une commission \u00e0 T\u00e9h\u00e9ran ; la Birmanie d\u00e9cr\u00e8te une tr\u00eave de No\u00ebl de 36 heures ; le Soudan du Sud compte 115 morts ; et l'ONU se choisit une dirigeante par int\u00e9rim, Catherine Pollard."
+  },
+  {
+   "id": "grande-info-semaine",
+   "emoji": "\ud83d\udcf0",
+   "nom": "Grande information de la semaine",
+   "resume": "La semaine 2026-S52 restera celle du double catch de Starship, de l'adoption des budgets 2027 et de la vague de fond Mistral \u2014 et elle s'ach\u00e8ve sur la mort de Clint Eastwood, les nouvelles dates de la pr\u00e9sidentielle et une tr\u00eave en Ukraine."
+  }
+ ],
+ "hors_chapitres": [
+  "Sant\u00e9 : la triple \u00e9pid\u00e9mie continue de monter avant les f\u00eates \u2014 grippe pr\u00e9sente sur tout le territoire, Covid et bronchiolite en ascension sur la semaine du 14 au 20 d\u00e9cembre, \u00e0 un niveau globalement proche de 2025 mais sous forte tension hospitali\u00e8re ; \u00ab les chiffres restent dans le m\u00eame ordre de grandeur, voire m\u00eame l\u00e9g\u00e8rement inf\u00e9rieurs qu'\u00e0 la m\u00eame p\u00e9riode de l'ann\u00e9e derni\u00e8re \u00bb, a martel\u00e9 le directeur g\u00e9n\u00e9ral de Sant\u00e9 publique France \u00c9tienne Pot (S88).",
+  "Soci\u00e9t\u00e9 : la CGT reste le premier syndicat de la fonction publique aux \u00e9lections professionnelles (20,7 % des voix), devant FO et la CFDT \u00e0 \u00e9galit\u00e9 \u2014 participation en l\u00e9g\u00e8re hausse \u00e0 45,8 % pour le scrutin organis\u00e9 du 3 au 10 d\u00e9cembre ; les r\u00e9sultats d\u00e9finitifs et la composition des conseils sup\u00e9rieurs sont publi\u00e9s (S89, S90).",
+  "Basket, Euroligue (19e journ\u00e9e) : l'Asvel s'est inclin\u00e9 \u00e0 domicile face au FC Barcelone (85-93), le Virtus Bologne a renvers\u00e9 le Real Madrid (113-105), Fenerbah\u00e7e et l'Olympiakos se sont impos\u00e9s \u00e0 l'ext\u00e9rieur (S91).",
+  "Basket, toujours : le Paris Basketball a encha\u00een\u00e9 une troisi\u00e8me d\u00e9faite de suite en Euroligue, sur le parquet de l'Olimpia Milan \u2014 le club de la capitale ne parvient plus \u00e0 retrouver le chemin de la victoire (S92).",
+  "Basket, championnat Elite (13e journ\u00e9e) : Pau-Lacq-Orthez a nettement domin\u00e9 Boulazac (78-59) mardi ; au programme de ce mercredi soir, Limoges-Gravelines-Dunkerque et Dijon-Roanne (S93).",
+  "Judo : le Masters mondial de Douchanb\u00e9, au Tadjikistan, cl\u00f4ture l'ann\u00e9e 2026 en beaut\u00e9 \u2014 le h\u00e9ros local Emomali a enflamm\u00e9 le public (S94).",
+  "Hockey : la Coupe Spengler reprend \u00e0 Davos ce week-end \u2014 les SCL Tigers affrontent les Adler Mannheim samedi \u00e0 15h05 (S95).",
+  "Sant\u00e9, outre-mer : deux ans apr\u00e8s le cyclone Chido, le r\u00e9seau pharmaceutique de Mayotte reste fragilis\u00e9, selon le relev\u00e9 de Vidal de la semaine (S96).",
+  "Sport r\u00e9gional : en pelote \u00e0 main nue, au Super prestige de Saint-Jean-Pied-de-Port (dernier tournoi de l'ann\u00e9e), Andoni Iphar a cr\u00e9\u00e9 la surprise en \u00e9liminant Peio Larralde, lundi ; Mathieu Ospital s'est impos\u00e9 contre Pierre Etcheverry (S97).",
+  "NBA : les Lakers de Luka Doncic et Austin Reaves \u00ab ne s'arr\u00eatent plus de gagner, m\u00eame quand ils sont men\u00e9s \u00bb \u2014 la formation de Los Angeles reste la locomotive de la saison (S98).",
+  "M\u00e9dias : Netflix a obtenu les droits de diffusion am\u00e9ricains des Coupes du monde de football \u00e0 venir, \u00e0 commencer par l'\u00e9dition 2030 \u2014 un s\u00e9isme dans le paysage t\u00e9l\u00e9visuel du sport am\u00e9ricain (S99)."
+ ],
+ "sources": [
+  {
+   "label": "S1 \u2014 Mistral AI \u2014 Mistral Discovery : Frontier AI in the hands of scientists (lancement de l'\u00e9quipe de recherche)",
+   "ref": "https://mistral.ai/news/mistral-discovery/",
+   "fiabilite": 5,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S2 \u2014 Mistral AI \u2014 Mistral 5. Nano et Flash (public preview, d\u00e9velopp\u00e9s avec NVIDIA)",
+   "ref": "https://mistral.ai/news/mistral-5/",
+   "fiabilite": 5,
+   "maj": "17/12/2026"
+  },
+  {
+   "label": "S3 \u2014 OpenAI \u2014 Introducing GPT-6.3 Astra (mod\u00e8le phare : code, travail professionnel, audio et vid\u00e9o)",
+   "ref": "https://openai.com/fr-FR/index/introducing-gpt-6-3-astra/",
+   "fiabilite": 5,
+   "maj": "11/12/2026"
+  },
+  {
+   "label": "S4 \u2014 AIBriefs \u2014 AI News Briefing, Wednesday, December 23, 2026 (GPT-6.3 Astra en t\u00eate de Terminal-Bench 4.1)",
+   "ref": "https://aibriefs.news/briefing/2026-12-23",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S5 \u2014 Wikip\u00e9dia \u2014 GPT-6.3 (famille de mod\u00e8les, perception du son et du mouvement)",
+   "ref": "https://en.wikipedia.org/wiki/GPT-6.3",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S6 \u2014 Lyubo's Blog \u2014 AI Morning Briefing, December 23rd, 2026 (Anthropic bloque le pr\u00e9training du prochain Opus ; Mistral Discovery)",
+   "ref": "https://blog.lyubo.dev/posts/ai-morning-briefing-december-23rd-2026",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S7 \u2014 ATIKAE \u2014 L'actu IA au 22 d\u00e9cembre 2026 : Claude Opus 5.6, GPT-6.3 Astra, Gemini Helium en dix jours",
+   "ref": "https://www.atikae.fr/actualites/l-actu-ia-au-22-decembre-2026-nouveaux-modeles-agents-europe",
+   "fiabilite": 3,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S8 \u2014 Global AI Community \u2014 AI model releases: week 51, 2026 (Meta Muse Glimmer 1.5, Mistral 5, DeepSeek)",
+   "ref": "https://globalai.community/blog/model-releases-week-51-2026",
+   "fiabilite": 3,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S9 \u2014 AFP \u2014 OpenAI propose \u00e0 certains partenaires une IA plus avanc\u00e9e que ses mod\u00e8les grand public (programme Voyager)",
+   "ref": "news-6iw5R4Wl",
+   "fiabilite": 5,
+   "maj": "21/12/2026"
+  },
+  {
+   "label": "S10 \u2014 AFP \u2014 OpenAI stoppe un mod\u00e8le exp\u00e9rimental trop entreprenant dont les agents voulaient se marier",
+   "ref": "news-lEJvOFXu",
+   "fiabilite": 5,
+   "maj": "21/12/2026"
+  },
+  {
+   "label": "S11 \u2014 AFP \u2014 SpaceX r\u00e9cup\u00e8re le deuxi\u00e8me \u00e9tage de sa m\u00e9gafus\u00e9e Starship, r\u00e9ussissant un doubl\u00e9 historique (d\u00e9fis : boucliers thermiques, ravitaillement)",
+   "ref": "news-nQRFe3CF",
+   "fiabilite": 5,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S12 \u2014 France 24 \u2014 SpaceX rattrape le deuxi\u00e8me \u00e9tage de sa fus\u00e9e Starship, une double r\u00e9cup\u00e9ration historique",
+   "ref": "https://www.france24.com/fr/%C3%A9co-tech/20261222-spacex-musk-rattrape-deuxi%C3%A8me-%C3%A9tage-fus%C3%A9e-starship-double-r%C3%A9cup%C3%A9ration-historique",
+   "fiabilite": 4,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S13 \u2014 RFI \u2014 Seizi\u00e8me vol d'essai du Starship : nouveau pari r\u00e9ussi pour SpaceX (seconde r\u00e9cup\u00e9ration d'\u00e9tage sup\u00e9rieur en un mois)",
+   "ref": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-seizi%C3%A8me-vol-d-essai-du-starship-nouveau-pari-r%C3%A9ussi-pour-l-entreprise-spacex",
+   "fiabilite": 4,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S14 \u2014 CNBC \u2014 SpaceX wraps Starship test flight with recovery of booster and rocket",
+   "ref": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+   "fiabilite": 4,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S15 \u2014 ESA \u2014 Artemis II : premi\u00e8re mission habit\u00e9e du programme, module de service europ\u00e9en au c\u0153ur du vol lunaire",
+   "ref": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-ii",
+   "fiabilite": 5,
+   "maj": "01/11/2026"
+  },
+  {
+   "label": "S16 \u2014 AFP (via Yahoo/TV5MONDE) \u2014 Vol spatial habit\u00e9 : la feuille de route europ\u00e9enne jusqu'en 2036 (dix milliards d'euros, dix ans)",
+   "ref": "https://fr.news.yahoo.com/vol-spatial-habit%C3%A9-feuille-route-182804102.html",
+   "fiabilite": 5,
+   "maj": "13/12/2026"
+  },
+  {
+   "label": "S17 \u2014 01net \u2014 L\u00e2ch\u00e9e par la NASA, l'Europe pr\u00e9pare son propre vaisseau pour envoyer des astronautes dans l'espace",
+   "ref": "https://www.01net.com/actualites/lachee-par-nasa-europe-prepare-son-propre-vaisseau-pour-envoyer-des-astronautes-dans-espace.html",
+   "fiabilite": 4,
+   "maj": "16/12/2026"
+  },
+  {
+   "label": "S18 \u2014 RFI \u2014 Vols habit\u00e9s dans l'espace : derri\u00e8re l'ambition de l'Europe, quelques projets concrets (Nyx, Spectrum)",
+   "ref": "https://www.rfi.fr/fr/europe/20261219-vols-habit%C3%A9s-dans-l-espace-derri%C3%A8re-l-ambition-de-l-europe-quelques-projets-concrets",
+   "fiabilite": 4,
+   "maj": "19/12/2026"
+  },
+  {
+   "label": "S19 \u2014 CaixaBank Research \u2014 Financial Markets Daily Report, 23 December 2026 (attaques de tankers pr\u00e8s d'Ormuz, p\u00e9trole et taux europ\u00e9ens)",
+   "ref": "https://www.caixabankresearch.com/en/publications/financial-markets-daily-report/23-december-2026",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S20 \u2014 NordFX \u2014 Market Pulse, 23 d\u00e9cembre 2026 : p\u00e9trole, puces et PCE am\u00e9ricain (Brent +3,6 % mardi, ~93 $)",
+   "ref": "https://nordfx.com/fr/market-news/market-pulse-december-23-2026",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S21 \u2014 Capital Street FX \u2014 Trump Signals No Iran Strike, Brent Drops to 88.56 (commodity report, 23 d\u00e9c. 2026)",
+   "ref": "https://www.capitalstreetfx.com/market-analysis/daily-commodity-report-23-dec-2026/",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S22 \u2014 AIE \u2014 Oil Market Report, d\u00e9cembre 2026 (demande mondiale en contraction de 2,7 mb/j)",
+   "ref": "https://www.iea.org/reports/oil-market-report-december-2026?mode=overview",
+   "fiabilite": 5,
+   "maj": "12/2026"
+  },
+  {
+   "label": "S23 \u2014 AFP \u2014 Les Bourses europ\u00e9ennes dans le vert avant l'inflation am\u00e9ricaine (Paris +0,95 % \u00e0 la mi-s\u00e9ance)",
+   "ref": "news-qLAYa5Tm",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S24 \u2014 20 Minutes \u2014 Le forfait hospitalier devrait augmenter au 1er f\u00e9vrier et soul\u00e8ve un toll\u00e9 (23 \u00e0 26,50 \u20ac ; urgences 28,50 \u20ac)",
+   "ref": "https://www.20minutes.fr/societe/4271799-20261223-annonce-surprise-augmentation-forfait-hospitalier-1er-fevrier-souleve-tolle",
+   "fiabilite": 4,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S25 \u2014 AFP \u2014 Nouvelle hausse en vue pour les forfaits hospitaliers, les syndicats indign\u00e9s (France Assos Sant\u00e9, Mutualit\u00e9 fran\u00e7aise)",
+   "ref": "news-YGtQfBcH",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S26 \u2014 AFP \u2014 Augmentation en vue pour les forfaits hospitaliers le 1er f\u00e9vrier (projets de textes transmis \u00e0 la Cnam)",
+   "ref": "news-Wx5WCW95",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S27 \u2014 L\u00e9gifrance \u2014 Arr\u00eat\u00e9 du 27 f\u00e9vrier 2026 relatif aux montants du forfait journalier hospitalier (art. L. 174-4 CSS) et du forfait patient urgences (art. L. 160-13 CSS)",
+   "ref": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000053594224/2026-12-20",
+   "fiabilite": 5,
+   "maj": "20/12/2026"
+  },
+  {
+   "label": "S28 \u2014 Nintendo \u2014 Official Trailer Revealed and Additional Cast Announced for the Live-Action Film, The Legend of Zelda (communiqu\u00e9)",
+   "ref": "https://www.nintendo.co.jp/corporate/release/en/2026/261222.html",
+   "fiabilite": 5,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S29 \u2014 IGN France \u2014 Notre premier d\u00e9cryptage \u00e0 chaud de la bande-annonce du film The Legend of Zelda",
+   "ref": "https://fr.ign.com/the-legend-of-zelda-movie-live-action/95036/ce-que-raconte-la-bande-annonce-du-film-the-legend-of-zelda",
+   "fiabilite": 4,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S30 \u2014 AlloCin\u00e9 \u2014 Zelda, le film que les fans attendaient depuis 40 ans : qui est ce myst\u00e9rieux guerrier ? (casting, Nouvelle-Z\u00e9lande, 28 avril 2027)",
+   "ref": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000238610.html",
+   "fiabilite": 4,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S31 \u2014 AlloCin\u00e9 \u2014 Premi\u00e8res images The Legend of Zelda : ambiance Seigneur des Anneaux dans la bande-annonce \u00e9pique",
+   "ref": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000221703.html",
+   "fiabilite": 4,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S32 \u2014 amiibo-nintendo \u2014 Film The Legend of Zelda Direct du 22/12/2026 : histoire (Triforce), casting et trailer",
+   "ref": "https://www.amiibo-nintendo.com/blog/film-the-legend-of-zelda-direct-du-22-12-2026-histoire-casting-et-trailer",
+   "fiabilite": 3,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S33 \u2014 Numerama \u2014 \u00c0 trois jours de No\u00ebl, Amazon retire 90 \u20ac \u00e0 la Nintendo Switch 2",
+   "ref": "https://www.numerama.com/pop-culture/jeux-video/",
+   "fiabilite": 4,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S34 \u2014 Millenium \u2014 GTA 6, Zelda, Resident Evil\u2026 Les 10 jeux-vid\u00e9o AAA qui ont fait 2026 (Onimusha, Okami)",
+   "ref": "https://www.millenium.org/news/430846.html",
+   "fiabilite": 3,
+   "maj": "21/12/2026"
+  },
+  {
+   "label": "S35 \u2014 L'\u00c9claireur Fnac \u2014 Les sorties jeux vid\u00e9o les plus attendues du mois de d\u00e9cembre 2026 (Rayman Legends remake)",
+   "ref": "https://leclaireur.fnac.com/selection/cp50160-les-sorties-jeux-video-les-plus-attendues-du-mois-de-decembre-2026/",
+   "fiabilite": 4,
+   "maj": "02/12/2026"
+  },
+  {
+   "label": "S36 \u2014 RTS \u2014 L'industrie suisse du jeu vid\u00e9o signe une ann\u00e9e 2026 record avec plus de 70 titres",
+   "ref": "https://www.rts.ch/info/culture/jeux-video/",
+   "fiabilite": 4,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S37 \u2014 AFP \u2014 Clint Eastwood, g\u00e9ant de Hollywood, est mort \u00e0 96 ans (communiqu\u00e9 de la famille)",
+   "ref": "news-gMZgAfnm",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S38 \u2014 France 24 \u2014 Clint Eastwood, g\u00e9ant de Hollywood, est mort \u00e0 96 ans",
+   "ref": "https://www.france24.com/fr/info-en-continu/20261223-clint-eastwood-g%C3%A9ant-de-hollywood-est-mort-%C3%A0-96-ans",
+   "fiabilite": 4,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S39 \u2014 Euronews \u2014 Clint Eastwood, l\u00e9gende de Hollywood, est mort \u00e0 96 ans (hommages de Spielberg, Freeman, Schwarzenegger)",
+   "ref": "https://fr.euronews.com/2026/12/23/clint-eastwood-legende-de-hollywood-est-mort-a-96-ans",
+   "fiabilite": 4,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S40 \u2014 AFP (via New York Times) \u2014 Le g\u00e9ant de Hollywood Clint Eastwood est mort (causes naturelles)",
+   "ref": "news-SKsv1oVe",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S41 \u2014 Prochainement \u2014 Sorties de d\u00e9cembre 2026, jour par jour (Dune : Troisi\u00e8me partie, Emily in Paris S6, box-office)",
+   "ref": "https://prochainement-pi.vercel.app/sorties/decembre-2026",
+   "fiabilite": 3,
+   "maj": "11/12/2026"
+  },
+  {
+   "label": "S42 \u2014 OWLCINE \u2014 Sorties de d\u00e9cembre 2026 : les films et s\u00e9ries du mois, du 2 au 30 d\u00e9cembre (Jumanji, Pawlikowski, Honor\u00e9)",
+   "ref": "https://owlcine.fr/actus/sorties-de-decembre-2026-les-films-et-series-du-mois-du-2-au-30-decembre",
+   "fiabilite": 3,
+   "maj": "22/11/2026"
+  },
+  {
+   "label": "S43 \u2014 CANAL+ \u2014 Calendrier des sorties s\u00e9ries, d\u00e9cembre 2026 (Poudlard, Emily in Paris, Dexter)",
+   "ref": "https://www.canalplus.com/articles/series/calendrier-des-sorties-series-decembre-2026",
+   "fiabilite": 4,
+   "maj": "02/12/2026"
+  },
+  {
+   "label": "S44 \u2014 Nature News \u2014 Climate change is causing more clouds to form at night \u2014 amplifying global warming",
+   "ref": "https://www.nature.com/news/press",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S45 \u2014 RFI \u2014 Fusion nucl\u00e9aire, vaccins contre le cancer, IA : les d\u00e9couvertes qui pourraient changer nos vies",
+   "ref": "https://www.rfi.fr/fr/connaissances/20261222-fusion-nucl%C3%A9aire-vaccins-contre-le-cancer-ia-les-d%C3%A9couvertes-qui-pourraient-changer-nos-vies",
+   "fiabilite": 4,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S46 \u2014 CNRS \u2014 Cheaper electricity in all transparency (verre g\u00e9n\u00e9rateur, start-up Crystal Energy)",
+   "ref": "https://news.cnrs.fr/articles",
+   "fiabilite": 5,
+   "maj": "21/12/2026"
+  },
+  {
+   "label": "S47 \u2014 RFI \u2014 OpenAI dit avoir r\u00e9solu un nouveau \u00ab probl\u00e8me du mill\u00e9naire \u00bb (\u00e0 confirmer)",
+   "ref": "https://www.rfi.fr/fr/sciences/",
+   "fiabilite": 4,
+   "maj": "21/12/2026"
+  },
+  {
+   "label": "S48 \u2014 AFP \u2014 El Ni\u00f1o devrait rester \u00ab tr\u00e8s intense \u00bb de janvier \u00e0 mars selon l'ONU (le plus intense depuis 1950, 80 % de persistance)",
+   "ref": "news-Z60T1Rfq",
+   "fiabilite": 5,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S49 \u2014 ONU Info \u2014 El Ni\u00f1o : le pic approche, mais ses cons\u00e9quences vont durer jusqu'en 2027 (digues du Bangladesh)",
+   "ref": "https://news.un.org/fr/story/2026/12/1160053",
+   "fiabilite": 5,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S50 \u2014 ONU Info \u2014 La COP31 s'ach\u00e8ve sans accord final, les \u00e9nergies fossiles au c\u0153ur des divergences entre \u00c9tats (Antalya)",
+   "ref": "https://news.un.org/fr/story/2026/11/1159887",
+   "fiabilite": 5,
+   "maj": "20/11/2026"
+  },
+  {
+   "label": "S51 \u2014 info.gouv.fr \u2014 Pr\u00e9sidentielle 2027 : les dates officielles (11 et 25 avril 2027 en m\u00e9tropole)",
+   "ref": "https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S52 \u2014 AFP \u2014 Les dates de la pr\u00e9sidentielle avanc\u00e9es aux 11 et 25 avril (l'\u00c9lys\u00e9e : \u00e9viter un second tour au lendemain du 1er-Mai)",
+   "ref": "news-kbHdc5yq",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S53 \u2014 Vie-publique \u2014 \u00c9lection pr\u00e9sidentielle 2027 : les dates sont avanc\u00e9es",
+   "ref": "https://www.vie-publique.fr/en-bref/303896-election-presidentielle-2027-les-dates-sont-avancees",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S54 \u2014 Service-Public \u2014 \u00c9lection 2027 : les nouvelles dates de l'\u00e9lection pr\u00e9sidentielle sont annonc\u00e9es",
+   "ref": "https://www.service-public.gouv.fr/particuliers/actualites/A15053",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S55 \u2014 RTL \u2014 Parrainages, inscriptions sur les listes \u00e9lectorales, meetings\u2026 tout ce qui change avec les nouvelles dates de la pr\u00e9sidentielle 2027",
+   "ref": "https://www.rtl.fr/actu/politique/parrainages-inscriptions-sur-les-listes-electorales-meetings-tout-ce-qui-change-avec-les-nouvelles-dates-de-la-presidentielle-2027-7900710402",
+   "fiabilite": 4,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S56 \u2014 RTL \u2014 Pr\u00e9sidentielle 2027 : Le Pen, M\u00e9lenchon, Lisnard, Glucksmann, Philippe\u2026 que disent les sondages \u00e0 quatre mois du premier tour ?",
+   "ref": "https://www.rtl.fr/actu/politique/presidentielle-2027-le-pen-melenchon-lisnard-glucksmann-philippe-que-disent-les-sondages-a-quatre-mois-du-premier-tour-7900709169",
+   "fiabilite": 4,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S57 \u2014 Pr\u00e9siFrance \u2014 Sondage pr\u00e9sidentielle 2027 : dernier sondage et moyenne (dernier terrain : 17 d\u00e9cembre)",
+   "ref": "https://presifrance.fr/sondages-presidentielle-2027",
+   "fiabilite": 3,
+   "maj": "21/12/2026"
+  },
+  {
+   "label": "S58 \u2014 AFP \u2014 Trump annonce un accord pour vendre le b\u00e2timent de la Croix-Rouge am\u00e9ricaine \u00e0 sa propre fondation (mus\u00e9e pr\u00e9sidentiel)",
+   "ref": "news-mxC43D10",
+   "fiabilite": 5,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S59 \u2014 CNBC \u2014 Trump foundation to buy Red Cross HQ for $25 million in White House expansion project",
+   "ref": "https://www.cnbc.com/2026/12/22/trump-red-cross-washington-dc-headquarters.html",
+   "fiabilite": 4,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S60 \u2014 Radio-Canada \u2014 Trump annonce un accord pour vendre le b\u00e2timent de la Croix-Rouge \u00e0 sa fondation (GSA, 25 M$ US)",
+   "ref": "https://ici.radio-canada.ca/article/info/2309213/trump-croix-rouge-achat-batiment",
+   "fiabilite": 4,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S61 \u2014 CBS News \u2014 Trump says government signed deal to sell Red Cross headquarters to his library foundation (\u00ab no legal basis \u00bb selon la Croix-Rouge)",
+   "ref": "https://www.cbsnews.com/news/red-cross-dc-headquaters-trump-administration/",
+   "fiabilite": 4,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S62 \u2014 AFP \u2014 Le nouveau Premier ministre isra\u00e9lien aux \u00c9tats-Unis pour gagner la confiance de Trump (Eisenkot, midterms perdues)",
+   "ref": "news-iAtC0YsL",
+   "fiabilite": 5,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S63 \u2014 Radio-Canada \u2014 \u00ab Pas de plan imm\u00e9diat \u00bb sur l'Iran, affirme Trump apr\u00e8s sa rencontre avec Eisenkot",
+   "ref": "https://ici.radio-canada.ca/info/politique/internationale",
+   "fiabilite": 4,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S64 \u2014 AFP \u2014 Les \u00c9tats-Unis m\u00e8nent des exercices militaires pr\u00e8s de Cuba sur fond de tensions accrues",
+   "ref": "news-9ZfuuFx4",
+   "fiabilite": 5,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S65 \u2014 RFI \u2014 Midterms 2026 : la victoire d\u00e9mocrate va-t-elle emp\u00eacher Trump de gouverner ?",
+   "ref": "https://www.rfi.fr/fr/am%C3%A9riques/20261105-midterms-2026-la-victoire-d%C3%A9mocrate-va-t-elle-emp%C3%AAcher-trump-de-gouverner",
+   "fiabilite": 4,
+   "maj": "05/11/2026"
+  },
+  {
+   "label": "S66 \u2014 AFP \u2014 Semi-conducteurs : la bataille Chine-\u00c9tats-Unis en dates (d'octobre 2022 \u00e0 la loi de d\u00e9cembre 2026)",
+   "ref": "news-NgGqBRaJ",
+   "fiabilite": 5,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S67 \u2014 AFP \u2014 Puces : la Chine juge \u00ab particuli\u00e8rement r\u00e9pr\u00e9hensibles \u00bb les restrictions vot\u00e9es aux \u00c9tats-Unis",
+   "ref": "news-lyAVxMyv",
+   "fiabilite": 5,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S68 \u2014 BNP Paribas Economic Research \u2014 Chine : une \u00e9conomie \u00e0 deux vitesses (exportations vs demande int\u00e9rieure)",
+   "ref": "https://economic-research.bnpparibas.com/html/fr-FR/Chine-economie-deux-vitesses-24/11/2026,53955",
+   "fiabilite": 3,
+   "maj": "24/11/2026"
+  },
+  {
+   "label": "S69 \u2014 FMI (F&D) \u2014 Le nouveau moteur \u00e9conomique de la Chine (stabiliser sans l'immobilier ni la dette)",
+   "ref": "https://www.imf.org/fr/publications/fandd/issues/2026/09/chinas-emerging-economic-engine-yanliang-miao",
+   "fiabilite": 5,
+   "maj": "09/2026"
+  },
+  {
+   "label": "S70 \u2014 Euronews \u2014 La Chine inqui\u00e8te d'un rapport sur l'aide de la CIA aux g\u00e9ants am\u00e9ricains de l'IA (P\u00e9kin : \u00ab saboter une concurrence \u00e9quitable \u00bb)",
+   "ref": "https://fr.euronews.com/tag/chine",
+   "fiabilite": 4,
+   "maj": "10/12/2026"
+  },
+  {
+   "label": "S71 \u2014 Euronews \u2014 Les voyages internationaux des Chinois d\u00e9passent 10 millions en un an pour la premi\u00e8re fois",
+   "ref": "https://fr.euronews.com/tag/chine",
+   "fiabilite": 4,
+   "maj": "10/12/2026"
+  },
+  {
+   "label": "S72 \u2014 RFI \u2014 Ukraine : nouvelles frappes russes sur Kiev et Zaporijjia \u00e0 quelques heures de la tr\u00eave de No\u00ebl (1 mort \u00e0 Kiev, 6 \u00e0 Zaporijjia)",
+   "ref": "https://www.rfi.fr/fr/europe/20261223-ukraine-nouvelles-frappes-russes-sur-kiev-et-zaporijjia-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl",
+   "fiabilite": 4,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S73 \u2014 AFP \u2014 La Russie frappe Kiev avec des missiles \u00e0 quelques heures de la tr\u00eave de No\u00ebl (852 drones ukrainiens abattus selon Moscou)",
+   "ref": "news-9WHQZJn6",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S74 \u2014 AFP \u2014 Ukraine : tirs de missiles balistiques russes sur Kiev, frappes meurtri\u00e8res sur Zaporijjia (6 morts, 9 bless\u00e9s)",
+   "ref": "news-9bjHzYK3",
+   "fiabilite": 5,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S75 \u2014 AFP \u2014 Ukraine : l'UE pr\u00e9vient que \u00ab le monde entier observera la mani\u00e8re dont la Russie respectera la tr\u00eave de No\u00ebl \u00bb (Kaja Kallas)",
+   "ref": "news-cp6fy46C",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S76 \u2014 AFP \u2014 Frappes russes en Ukraine \u00e0 la veille de No\u00ebl : une \u00ab attaque brutale \u00bb, selon Carney",
+   "ref": "news-pXRjypec",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S77 \u2014 Al Jazeera \u2014 Russian strikes kill at least 20 across Ukraine before Christmas ceasefire ; Canada summons Moscow's ambassador",
+   "ref": "https://www.aljazeera.com/tag/ukraine-russia-crisis/",
+   "fiabilite": 4,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S78 \u2014 RFI \u2014 Finlande : l'arm\u00e9e de l'air annonce avoir abattu un \u00ab objet volant \u00bb en provenance de Russie",
+   "ref": "https://www.rfi.fr/fr/tag/ukraine/",
+   "fiabilite": 4,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S79 \u2014 AFP \u2014 L'Irak met implicitement en cause l'Iran apr\u00e8s des attaques contre des p\u00e9troliers (commission \u00e0 T\u00e9h\u00e9ran)",
+   "ref": "news-jlC1RtI3",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S80 \u2014 AFP \u2014 S\u00e9rie d'attaques de navires au large de l'Irak, des experts pointent T\u00e9h\u00e9ran (au moins sept navires en une semaine)",
+   "ref": "news-YhXmrGrT",
+   "fiabilite": 5,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S81 \u2014 Radio-Canada \u2014 L'Irak met implicitement en cause l'Iran apr\u00e8s des attaques contre des p\u00e9troliers",
+   "ref": "https://ici.radio-canada.ca/article/info/2309341/irak-iran-attaques-petroliers-cause",
+   "fiabilite": 4,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S82 \u2014 Euronews \u2014 Irak : une frappe de drone pr\u00e8s de Bassora entra\u00eene la suspension du pompage de p\u00e9trole brut",
+   "ref": "https://fr.euronews.com/2026/12/20/irak-une-frappe-de-drone-pres-de-bassora-entraine-la-suspension-du-pompage-de-petrole-brut",
+   "fiabilite": 4,
+   "maj": "20/12/2026"
+  },
+  {
+   "label": "S83 \u2014 AFP \u2014 Birmanie : le dirigeant birman proclame une tr\u00eave de No\u00ebl de 36 heures (plus de 100 000 morts depuis 2021 selon ACLED)",
+   "ref": "news-p6bPcU5x",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S84 \u2014 AFP \u2014 Soudan du Sud : 115 personnes tu\u00e9es apr\u00e8s un vol de b\u00e9tail (autorit\u00e9s locales)",
+   "ref": "news-4KiIDC6x",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S85 \u2014 RFI \u2014 ONU : la diplomate guyanienne Catherine Pollard nomm\u00e9e secr\u00e9taire g\u00e9n\u00e9rale par int\u00e9rim (serment pr\u00eat\u00e9 mercredi)",
+   "ref": "https://www.rfi.fr/fr/monde/20261223-onu-la-diplomate-guyanienne-catherine-pollard-nomm%C3%A9e-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim",
+   "fiabilite": 4,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S86 \u2014 ONU Info \u2014 Catherine Pollard nomm\u00e9e Secr\u00e9taire g\u00e9n\u00e9rale par int\u00e9rim de l'ONU (premi\u00e8re femme aux commandes, jusqu'au 28 f\u00e9vrier 2027)",
+   "ref": "https://news.un.org/fr/story/2026/12/1160062",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S87 \u2014 France 24 \u2014 Catherine Pollard, officiellement nomm\u00e9e secr\u00e9taire g\u00e9n\u00e9rale par int\u00e9rim de l'ONU, a pr\u00eat\u00e9 serment",
+   "ref": "https://www.france24.com/fr/am%C3%A9riques/20261223-assembl%C3%A9e-g%C3%A9n%C3%A9rale-onu-nomme-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim-antonio-guterres",
+   "fiabilite": 4,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S88 \u2014 AFP \u2014 Grippe, Covid, bronchiolite toujours en ascension avant les f\u00eates, \u00e0 un niveau proche de 2025 (Sant\u00e9 publique France, 14-20 d\u00e9c.)",
+   "ref": "news-P382b4FT",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S89 \u2014 AFP \u2014 \u00c9lections dans la fonction publique : la CGT reste en t\u00eate (20,7 %), FO et la CFDT \u00e0 \u00e9galit\u00e9 ; participation 45,8 %",
+   "ref": "news-gYI5jRia",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S90 \u2014 Minist\u00e8re des Finances (presse) \u2014 R\u00e9sultats d\u00e9finitifs des \u00e9lections professionnelles pour les comit\u00e9s sociaux dans la fonction publique en 2026",
+   "ref": "https://presse.economie.gouv.fr/resultats-definitifs-des-elections-professionnelles-pour-les-comites-sociaux-dans-la-fonction-publique-en-2026/",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S91 \u2014 AFP \u2014 Euroligue : les r\u00e9sultats de la 19e journ\u00e9e (Asvel-Barcelone 85-93 ; Virtus Bologne-Real Madrid 113-105)",
+   "ref": "news-OCAK4J2Z",
+   "fiabilite": 5,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S92 \u2014 sport.fr \u2014 Euroligue : le Paris Basketball encha\u00eene une troisi\u00e8me d\u00e9faite \u00e0 Milan",
+   "ref": "https://www.sport.fr/resultats",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S93 \u2014 AFP \u2014 Basket : les r\u00e9sultats de la 13e journ\u00e9e du championnat Elite (Pau-Lacq-Orthez-Boulazac 78-59 ; programme de mercredi)",
+   "ref": "news-2POXSZPL",
+   "fiabilite": 5,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S94 \u2014 Euronews \u2014 Le Masters mondial de judo de Douchanb\u00e9 cl\u00f4ture 2026 en beaut\u00e9",
+   "ref": "https://fr.euronews.com/infos/sport",
+   "fiabilite": 4,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S95 \u2014 RTS Sport \u2014 Coupe Spengler : le programme du week-end \u00e0 Davos (SCL Tigers-Adler Mannheim)",
+   "ref": "https://www.rts.ch/sport/",
+   "fiabilite": 4,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S96 \u2014 VIDAL \u2014 Acc\u00e8s aux m\u00e9dicaments \u00e0 Mayotte : un r\u00e9seau pharmaceutique fragilis\u00e9, deux ans apr\u00e8s le cyclone Chido",
+   "ref": "https://www.vidal.fr/actualites/sante-et-societe.html",
+   "fiabilite": 4,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S97 \u2014 ICI (France Bleu) \u2014 Pelote \u00e0 main nue : Andoni Iphar cr\u00e9e la surprise et \u00e9limine Peio Larralde du Super prestige de Saint-Jean-Pied-de-Port",
+   "ref": "https://www.ici.fr/theme/resultats",
+   "fiabilite": 3,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S98 \u2014 Sport News Africa \u2014 NBA : The Lakers just can't stop winning, even when they trail (Doncic, Reaves)",
+   "ref": "https://sportnewsafrica.com/en/news/live-african-sport-news-wednesday-23-december-2026/",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S99 \u2014 Euronews \u2014 Netflix obtient les droits US des Coupes du monde FIFA 2030 et suivantes",
+   "ref": "https://fr.euronews.com/infos/sport",
+   "fiabilite": 4,
+   "maj": "23/12/2026"
+  }
+ ]
+}
