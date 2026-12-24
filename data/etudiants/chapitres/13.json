@@ -134,6 +134,14 @@
       "sources": [
         "Mediapart"
       ]
+    },
+    {
+      "id": "c13p18",
+      "texte": "Vue d'en bas, la machine gouvernementale tourne : En Serbie, la Liste étudiante choisit son premier ministre, mais pas encore son cap (1 media : Mediapart — non corrobore) — détail : La Serbie retourne aux urnes dimanche pour une présidentielle sans surprise, alors que la Liste étudiante vient enfin de choisir son candid… (Volet automatique du 24 décembre 2026 à 11:14, chapitre « La machine gouvernementale, vue d'en bas » — faits repris de la presse, des fils Reddit et des serveurs Discord, non reformulés.)",
+      "sources": [
+        "Mediapart"
+      ],
+      "auto": true
     }
   ]
 }
