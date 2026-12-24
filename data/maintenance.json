@@ -1,6 +1,6 @@
 {
   "date": "24/12/2026",
-  "heure": "10:13",
+  "heure": "20:37",
   "relevesOng": {
     "rafraichis": 0,
     "echecs": 1,
@@ -9,16 +9,16 @@
   "lyceens": {
     "nouvelles": 0,
     "fusionnees": 0,
-    "moissonnes": 3,
+    "moissonnes": 2,
     "total": 16,
     "publie": false
   },
   "etudiants": {
-    "items": 1,
-    "ajoutes": 1,
-    "chapitre": "c58",
-    "nouveauChapitre": true,
-    "publie": true
+    "items": 0,
+    "ajoutes": 0,
+    "chapitre": null,
+    "nouveauChapitre": false,
+    "publie": false
   },
   "verifs": [
     {
@@ -44,12 +44,12 @@
     {
       "nom": "lyceens.js",
       "ok": true,
-      "detail": "0 nouvelle(s) info, 0 fusionnée(s) sur 3 moissonnée(s) — 16 au total"
+      "detail": "0 nouvelle(s) info, 0 fusionnée(s) sur 2 moissonnée(s) — 16 au total"
     },
     {
       "nom": "etudiants.js",
       "ok": true,
-      "detail": "1 info(s) des dernières heures, 1 paragraphe(s) ajouté(s)"
+      "detail": "0 info(s) des dernières heures, 0 paragraphe(s) ajouté(s)"
     }
   ],
   "problemes": [
