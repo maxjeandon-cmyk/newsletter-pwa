@@ -107,7 +107,7 @@
       "periode": "Chronique transverse — la réponse de l'État vue d'en bas",
       "titre": "La machine gouvernementale, vue d'en bas",
       "paragraphes": 18,
-      "octets": 17863
+      "octets": 17749
     },
     {
       "id": "c14",
@@ -467,7 +467,7 @@
       "periode": "24 décembre 2026 — suivi de la journée",
       "titre": "Le fil continue — 24 décembre 2026",
       "paragraphes": 1,
-      "octets": 964
+      "octets": 802
     }
   ],
   "releveSigs": [
@@ -885,7 +885,7 @@
           "periode": "24 décembre 2026 — suivi de la journée",
           "titre": "Le fil continue — 24 décembre 2026",
           "paragraphes": 1,
-          "octets": 964
+          "octets": 802
         },
         {
           "id": "c10",
@@ -917,7 +917,7 @@
           "periode": "Chronique transverse — la réponse de l'État vue d'en bas",
           "titre": "La machine gouvernementale, vue d'en bas",
           "paragraphes": 18,
-          "octets": 17863
+          "octets": 17749
         },
         {
           "id": "c14",
