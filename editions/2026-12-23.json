@@ -1,0 +1,593 @@
+{
+ "date": "2026-12-23",
+ "genere_le": "2026-12-24T01:15:49.192Z",
+ "html": "editions/2026-12-23.html",
+ "resume_executif": [
+  "Num\u00e9rique et IA : Mistral lance \u00ab Discovery \u00bb, une \u00e9quipe de recherche d\u00e9di\u00e9e \u00e0 la science ouverte ; OpenAI publie pour la premi\u00e8re fois ses \u00ab safety cases \u00bb et renforce son ChatGPT financier ; Anthropic met Claude 5.6 en production avec de nouveaux filtres et entre au Nasdaq-100, quand un rapport externe montre que la surveillance des agents reste en retard (S1, S2, S3, S4, S5).",
+  "Spatial : la semaine restera celle du premier \u00ab double catch \u00bb de Starship ; ce 23 d\u00e9cembre, Rocket Lab lance LOXSAT pour la NASA (104e vol d\u2019Electron) et la NASA pr\u00e9pare des sorties spatiales d\u2019urgence pour le r\u00e9veillon de No\u00ebl ; c\u00f4t\u00e9 europ\u00e9en, le lancement Vega C VV31 des satellites IRIDE glisse au lundi 28 d\u00e9cembre (S10, S14, S15, S11, S12).",
+  "France : l\u2019\u00c9lys\u00e9e avance la pr\u00e9sidentielle 2027 aux 11 et 25 avril pour \u00e9viter un second tour au lendemain du 1er-Mai ; le RN et le groupe EPR saisissent le Conseil constitutionnel contre le budget 2027 ; les commerces constatent une baisse de 40 % de chiffre d\u2019affaires sur le dernier samedi, et la triple \u00e9pid\u00e9mie grippe-Covid-bronchiolite monte avant les f\u00eates (S49, S40, S22, S41).",
+  "\u00c9conomie : le Brent vole autour de 93 dollars apr\u00e8s les attaques de tankers \u00e0 Ormuz, avant de replier quand Donald Trump \u00e9carte de nouvelles frappes contre l\u2019Iran ; la BCE est \u00e0 2,75 %, la dette fran\u00e7aise \u00e0 119,6 % du PIB \u00e0 la fin du troisi\u00e8me trimestre, et S&P d\u00e9grade Nvidia en AA\u2212 (S19, S20, S21, S18).",
+  "Monde : \u00e0 quelques heures de la tr\u00eave de No\u00ebl, la Russie frappe Kiev et Zaporijjia (au moins douze morts dans le pays, 330\u202f000 foyers priv\u00e9s d\u2019\u00e9lectricit\u00e9) ; les \u00c9tats-Unis et la Chine prolongent leur tr\u00eave commerciale jusqu\u2019au 10 juillet ; et le chapitre Droit de l\u2019\u00e9dition d\u00e9cortique la r\u00e9tractation des cadeaux de No\u00ebl (S68, S69, S64, S26)."
+ ],
+ "chapitres": [
+  {
+   "id": "intelligence-artificielle",
+   "emoji": "\ud83e\udd16",
+   "nom": "Intelligence artificielle",
+   "resume": "Ce 23 d\u00e9cembre, l\u2019actualit\u00e9 IA est double : les grands laboratoires publient leurs garde-fous \u2014 safety cases chez OpenAI, filtres par domaines chez Anthropic \u2014 pendant qu\u2019un rapport externe montre que la surveillance des agents reste en retard, et que Mistral AI cr\u00e9e \u00ab Discovery \u00bb, une \u00e9quipe d\u00e9di\u00e9e \u00e0 l\u2019IA scientifique ouverte avec le CNRS et Inria parmi ses partenaires."
+  },
+  {
+   "id": "spatial",
+   "emoji": "\ud83d\ude80",
+   "nom": "Spatial",
+   "resume": "La semaine restera celle du premier \u00ab double catch \u00bb de l\u2019histoire \u2014 l\u2019\u00e9tage sup\u00e9rieur de Starship rattrap\u00e9 mardi apr\u00e8s le propulseur lundi. Ce 23 d\u00e9cembre, Rocket Lab lance LOXSAT pour la NASA, la NASA pr\u00e9pare des sorties spatiales d\u2019urgence pour No\u00ebl, et le vol europ\u00e9en VV31 glisse au lundi 28 d\u00e9cembre."
+  },
+  {
+   "id": "economie-pour-les-nuls",
+   "emoji": "\ud83d\udcb0",
+   "nom": "L\u2019\u00c9conomie pour les nuls",
+   "resume": "C\u00f4t\u00e9 monde, le p\u00e9trole est devenu l\u2019otage du d\u00e9troit d\u2019Ormuz \u2014 le Brent autour de 93 dollars avant un repli quand Trump \u00e9carte de nouvelles frappes contre l\u2019Iran ; c\u00f4t\u00e9 France, les commerces peinent avant No\u00ebl, le Livret A se vide et l\u2019\u00c9tat s\u2019appr\u00eate \u00e0 emprunter un montant record \u2014 notions expliqu\u00e9es de z\u00e9ro."
+  },
+  {
+   "id": "droit-pour-les-nuls",
+   "emoji": "\u2696\ufe0f",
+   "nom": "Le Droit pour les nuls",
+   "resume": "Piqu\u00e9 dans l\u2019actualit\u00e9 des f\u00eates \u2014 les courses de No\u00ebl \u00e0 distance et les colis qui tardent \u2014, le concept juridique du jour : le droit de r\u00e9tractation de 14 jours, comment l\u2019utiliser, et surtout ses limites quand on ach\u00e8te en magasin ou qu\u2019on offre un cadeau."
+  },
+  {
+   "id": "jeu-video-pop-culture",
+   "emoji": "\ud83c\udfae",
+   "nom": "Jeu vid\u00e9o & pop culture",
+   "resume": "\u00c0 deux jours de No\u00ebl, l\u2019industrie encha\u00eene les annonces : Nintendo d\u00e9voile la premi\u00e8re bande-annonce du film The Legend of Zelda, Silksong promet une extension gratuite, Roblox vacille \u2014 et GTA 6 se retrouve en proc\u00e8s d\u2019opinion entre urgentistes et menaces de mort contre un acteur."
+  },
+  {
+   "id": "culture",
+   "emoji": "\ud83c\udfad",
+   "nom": "Culture",
+   "resume": "La semaine des f\u00eates sort 19 films en salles, dont le chapitre final de Jumanji et le biopic Rocky de Peter Farrelly ; Hollywood, elle, pleure encore Clint Eastwood, mort mardi \u00e0 96 ans, et les salles misent tout sur les vacances scolaires."
+  },
+  {
+   "id": "sciences",
+   "emoji": "\ud83d\udd2c",
+   "nom": "Sciences",
+   "resume": "Grippe, Covid, bronchiolite : la triple \u00e9pid\u00e9mie monte avant les f\u00eates, \u00e0 un niveau proche de 2025 mais sous forte tension hospitali\u00e8re ; c\u00f4t\u00e9 recherche, une nouvelle boucle de r\u00e9chauffement li\u00e9e aux nuages nocturnes tropicaux et un mois de d\u00e9cembre charg\u00e9 en math\u00e9matiques."
+  },
+  {
+   "id": "climat",
+   "emoji": "\ud83c\udf0d",
+   "nom": "Climat",
+   "resume": "2026 restera l\u2019ann\u00e9e la plus chaude jamais mesur\u00e9e en France (15 \u00b0C de moyenne, +3,3 \u00b0C au-dessus de l\u2019\u00e8re pr\u00e9industrielle) et le gouvernement planifie d\u00e9sormais l\u2019adaptation \u00e0 +4 \u00b0C : l\u2019\u00e9cart entre les promesses internationales et la trajectoire r\u00e9elle se creuse, un nouveau site public en fait la d\u00e9monstration locale."
+  },
+  {
+   "id": "politique-francaise",
+   "emoji": "\ud83c\uddeb\ud83c\uddf7",
+   "nom": "Politique fran\u00e7aise",
+   "resume": "L\u2019\u00c9lys\u00e9e a annonc\u00e9 mercredi que la pr\u00e9sidentielle 2027 aura finalement lieu les 11 et 25 avril, une semaine plus t\u00f4t que pr\u00e9vu \u2014 officiellement pour \u00e9viter un second tour au lendemain du 1er-Mai ; pendant ce temps, la campagne s\u2019intensifie et le budget 2027 passe devant le Conseil constitutionnel."
+  },
+  {
+   "id": "etats-unis",
+   "emoji": "\ud83c\uddfa\ud83c\uddf8",
+   "nom": "\u00c9tats-Unis",
+   "resume": "Apr\u00e8s sa rencontre \u00e0 Mar-a-Lago avec le Premier ministre isra\u00e9lien Gadi Eisenkot, Donald Trump \u00e9carte \u00ab tout projet imm\u00e9diat \u00bb de nouvelle action militaire contre l\u2019Iran \u2014 pendant que le Congr\u00e8s lui confie la plume sur les puces et qu\u2019une temp\u00eate hivernale paralyse le jour le plus charg\u00e9 de l\u2019ann\u00e9e dans les a\u00e9roports."
+  },
+  {
+   "id": "chine",
+   "emoji": "\ud83c\udde8\ud83c\uddf3",
+   "nom": "Chine",
+   "resume": "Malgr\u00e9 la bataille des puces, P\u00e9kin et Washington prolongent leur tr\u00eave commerciale jusqu\u2019au 10 juillet 2027 \u2014 pendant que Xi Jinping pilote les secours du s\u00e9isme du Gansu et que le minist\u00e8re du Commerce sanctionne des exportateurs japonais de gallium."
+  },
+  {
+   "id": "russie",
+   "emoji": "\ud83c\uddf7\ud83c\uddfa",
+   "nom": "Russie",
+   "resume": "La Russie a frapp\u00e9 massivement Kiev et Zaporijjia \u00e0 quelques heures de la tr\u00eave de No\u00ebl \u2014 au moins douze morts dans le pays et 330\u202f000 foyers priv\u00e9s d\u2019\u00e9lectricit\u00e9 \u2014 avant que le premier des trois cessez-le-feu de f\u00eates n\u2019entre en vigueur mercredi soir, sous m\u00e9diation am\u00e9ricaine et sous menace de r\u00e9pliques crois\u00e9es."
+  },
+  {
+   "id": "geopolitique",
+   "emoji": "\ud83c\udf10",
+   "nom": "G\u00e9opolitique mondiale",
+   "resume": "Le d\u00e9troit d\u2019Ormuz est devenu l\u2019\u00e9picentre du jour \u2014 attaques de tankers, blocus am\u00e9ricain de l\u2019Iran et frappes crois\u00e9es \u2014 pendant que le reste du monde s\u2019embrase par touches, du P\u00e9rou au Nigeria en passant par Sanaa et Beyrouth, et que l\u2019Ukraine tente ses tr\u00eaves de f\u00eates."
+  },
+  {
+   "id": "grande-info-semaine",
+   "emoji": "\ud83d\udcf0",
+   "nom": "Grande information de la semaine",
+   "resume": "Au-del\u00e0 des 24 heures, la semaine qui s\u2019ach\u00e8ve aura install\u00e9 trois grands mouvements : la r\u00e9cup\u00e9ration compl\u00e8te d\u2019un lanceur orbital, une \u00e9conomie mondiale \u00e0 nouveau sous tension \u00e9nerg\u00e9tique et financi\u00e8re, et un horizon politique fran\u00e7ais resserr\u00e9 \u00e0 cent jours de la pr\u00e9sidentielle."
+  }
+ ],
+ "hors_chapitres": [
+  "M\u00e9t\u00e9o \u2014 Polyn\u00e9sie fran\u00e7aise : quatre atolls du nord-ouest des Tuamotu sont en vigilance rouge \u00e0 l\u2019approche de la d\u00e9pression tropicale forte Zita \u2014 environ 350 personnes \u00e9vacu\u00e9es, des sites touristiques ferm\u00e9s, des rafales attendues jusqu\u2019\u00e0 150 km/h et des vagues de 6 \u00e0 8 m\u00e8tres ; Zita devrait s\u2019affaiblir en passant le 24 d\u00e9cembre \u00e0 l\u2019est de Tahiti (S74, S75, S76).",
+  "Sport \u2014 Ski : le Fran\u00e7ais Paco Rassat a domin\u00e9 sans trembler le slalom nocturne 3Tre de Madonna di Campiglio (Italie), sa premi\u00e8re victoire en Coupe du monde pr\u00e8s d\u2019un an apr\u00e8s ses premiers succ\u00e8s (S77).",
+  "Sport \u2014 Basket : la NBA a accord\u00e9 sa 31e franchise \u00e0 Las Vegas, attendue en 2029 (S78).",
+  "Sport \u2014 Handball : Brazzaville accueillera le tournoi africain qualificatif des JO 2028 (S78).",
+  "Sport \u2014 Handball : la Tunisie est sous la menace d\u2019une suspension \u00e0 quelques semaines du Mondial 2027 (S78).",
+  "Sport \u2014 Cyclisme : en intersaison, le mercato et les annonces des stars du peloton continuent d\u2019occuper l\u2019actualit\u00e9 (S79).",
+  "Soci\u00e9t\u00e9 \u2014 Paraguay : le pr\u00e9sident Pedro Alliana a d\u00e9cr\u00e9t\u00e9 mercredi l\u2019\u00e9tat de \u00ab catastrophe climatique \u00bb \u00e0 la suite des inondations (S76).",
+  "Soci\u00e9t\u00e9 \u2014 Animaux : la Fondation Brigitte Bardot a interpell\u00e9 le gouvernement islandais apr\u00e8s l\u2019abattage de deux ours sur l\u2019\u00eele, d\u00e9non\u00e7ant une \u00ab traque \u00bb et demandant de \u00ab renoncer au sacrifice syst\u00e9matique d\u2019animaux innocents \u00bb (S76).",
+  "Sport et soci\u00e9t\u00e9 \u2014 Le calendrier 2027 s\u2019\u00e9crit : la presse se demande si les nouvelles dates de la pr\u00e9sidentielle (11 et 25 avril) vont chambouler Paris-Roubaix (S80).",
+  "Sant\u00e9 \u2014 Kenya : le minist\u00e8re de la Sant\u00e9 a annonc\u00e9 la fin de l\u2019\u00e9pid\u00e9mie d\u2019Ebola, le pays \u00e9tant d\u00e9clar\u00e9 exempt de la maladie apr\u00e8s 42 jours sans nouveau cas (S40).",
+  "Culture et g\u00e9opolitique \u2014 L\u2019Espagne boycottera l\u2019Eurovision 2027 : le groupe audiovisuel public RTVE a annonc\u00e9 mercredi qu\u2019il ne participera pas au concours en raison de la pr\u00e9sence d\u2019Isra\u00ebl (S40)."
+ ],
+ "sources": [
+  {
+   "label": "S1 \u2014 Mistral AI \u2014 Mistral Discovery : l\u2019\u00e9quipe de recherche d\u00e9di\u00e9e \u00e0 la science ouverte",
+   "ref": "https://mistral.ai/news/mistral-discovery/",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S2 \u2014 IA Pratique \u2014 Radar IA du 23 d\u00e9cembre 2026 : projets Claude, Mistral Discovery et robots Figure",
+   "ref": "https://iapratique.com/radar-ia-23-decembre-2026-claude-mistral-figure/4244",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S3 \u2014 AIToolsRecap \u2014 AI News, 23 December 2026 : Two Labs Published Their Mistakes (Claude 5.6, filtres, Nasdaq-100, EIM1, Voyager)",
+   "ref": "https://aitoolsrecap.com/Blog/ai-news-december-23-2026",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S4 \u2014 TECH NOISY \u2014 Les annonces officielles IA du 23 d\u00e9cembre 2026 (safety cases OpenAI, ChatGPT for Financial Services, Mistral Discovery)",
+   "ref": "https://tech-noisy.com/2026/12/24/ai-daily-news-2026-12-23/",
+   "fiabilite": 3,
+   "maj": "24/12/2026"
+  },
+  {
+   "label": "S5 \u2014 IAnews24 \u2014 Morning AI Briefing, 23 December 2026 (agents sous surveillance, Mistral Discovery, puces US)",
+   "ref": "https://ianews24.com/en/articles/morning-ai-briefing-23-december-2026",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S6 \u2014 Gladiacteur \u2014 Dossier IA et d\u00e9couvertes scientifiques (Mistral Discovery, ~12 scientifiques, CNRS/Inria, recrutements 2027)",
+   "ref": "https://gladiacteur.com/dossier/ia-et-decouvertes-scientifiques/",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S7 \u2014 AI Weekly \u2014 The Daily AI Espresso, Wednesday, December 23, 2026 (OSS Scanner, Figure The Loop, Mistral 5 Flash \u00e0 l\u2019IMO)",
+   "ref": "https://aiweekly.co/fr/ai-news-today/edition/2026-12-23",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S8 \u2014 Le Monde F\u00e9minin \u2014 Revue presse IA : l\u2019essentiel du 23/12/2026 (Claude Opus 5.6, filtres, surveillance des agents)",
+   "ref": "https://www.lemondefeminin.com/revue-presse-intelligence-artificielle-23b/",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S9 \u2014 OpenAI \u2014 OpenAI safety cases update (Control Room, cas du mod\u00e8le IM2)",
+   "ref": "https://openai.com/index/openai-safety-cases-update/",
+   "fiabilite": 5,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S10 \u2014 Spaceflight Now \u2014 Double catch : historic milestone for SpaceX\u2019s revolutionary Starship launcher",
+   "ref": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+   "fiabilite": 4,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S11 \u2014 ESA \u2014 Watch live : Italy expands IRIDE constellation (lancement le 28 d\u00e9cembre, 10h44 CET)",
+   "ref": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/watch-live-italy-expands-iride-constellation",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S12 \u2014 CNES \u2014 VV31 : lancement de Vega-C avec 6 satellites du programme IRIDE (lundi 28 d\u00e9cembre)",
+   "ref": "https://cnes.fr/evenements/vv31-lancement-de-vega-c-6-satellites-programme-iride",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S13 \u2014 Avio \u2014 Avio to launch six Nimbus SAR satellites for the IRIDE program on December 23rd 2026 on Vega C",
+   "ref": "https://www.avio.com/press-release/avio-to-launch-six-nimbus-sar-satellites-for-the-iride-program-on-december-23rd-2026-on-vega-c",
+   "fiabilite": 5,
+   "maj": "15/12/2026"
+  },
+  {
+   "label": "S14 \u2014 Rocket Lab \u2014 Mission success : Rocket Lab delivers LOXSAT launch and spacecraft mission for Eta Space and NASA",
+   "ref": "https://rocketlabcorp.com/updates/mission-success-rocket-lab-delivers-loxsat-launch-and-spacecraft-mission-for-eta-space-and-nasa/",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S15 \u2014 Ars Technica \u2014 NASA schedules emergency spacewalks for space station due to thermal issue",
+   "ref": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+   "fiabilite": 4,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S16 \u2014 SpaceX France \u2014 Lancement Starlink 15-21 ce soir depuis Vandenberg (d\u00e8s 21h02, heure de Paris)",
+   "ref": "https://www.spacexfrance.com/falcon-9-starlink-15-21-lancement-ce-soir-23-decembre-heure/",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S17 \u2014 SpacEconomy \u2014 Space News Digest, 23 December 2026 (PLD Space TEPREL-C, ~22,5 h en orbite du Ship 43)",
+   "ref": "https://spaceconomy.fi/en/news_digest_23-12-2026",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S18 \u2014 France Statistiques \u2014 Les chiffres de la semaine (taux BCE 2,75 %, dette 119,6 % du PIB fin T3 2026, gazole 1,96 \u20ac)",
+   "ref": "https://france-statistiques.fr/chiffres-de-la-semaine/",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S19 \u2014 CaixaBank Research \u2014 Financial Markets Daily Report, 23 December 2026 (Ormuz, p\u00e9trole, rendements, \u00e9carts de taux fran\u00e7ais)",
+   "ref": "https://www.caixabankresearch.com/en/publications/financial-markets-daily-report/23-december-2026",
+   "fiabilite": 4,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S20 \u2014 FinBasis \u2014 World Markets Dec 23 : S&P cuts Nvidia to AA\u2212, Brent $93.22, Nasdaq 24\u202f746, BTC sous 45\u202f000 $",
+   "ref": "https://thefinbasis.com/news/world/world-markets-dec-23-sandp-cuts-nvidia-to-aa-brent-dollar9322-1000316",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S21 \u2014 BabyPips \u2014 Financial & Forex Market Recap, Dec 23, 2026 (PCE core 3,4 %, DXY +0,21 %, WTI \u22123,71 %)",
+   "ref": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S22 \u2014 Euronews \u2014 Entre crise et manifestations, les commerces fran\u00e7ais peinent \u00e0 atteindre leurs objectifs pour les f\u00eates (\u221240 % le dernier samedi)",
+   "ref": "https://fr.euronews.com/2026/12/23/entre-crise-et-manifestations-les-commerces-francais-peinent-a-atteindre-leurs-objectifs-p",
+   "fiabilite": 4,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S23 \u2014 Mundi Fact \u2014 France News, 23 December 2026 : Daily Briefing (emprunt record de 340 Md\u20ac en 2027, d\u00e9ficit 5 % du PIB)",
+   "ref": "https://mundifact.com/briefing/france/2026-12-23",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S24 \u2014 La finance pour tous \u2014 Les 7 \u00e9v\u00e9nements \u00e9conomiques de l\u2019ann\u00e9e 2026",
+   "ref": "https://www.lafinancepourtous.com/2026/12/23/les-7-evenements-economiques-de-lannee-2026/",
+   "fiabilite": 4,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S25 \u2014 Banque de France \u2014 Projections macro\u00e9conomiques \u2014 d\u00e9cembre 2026",
+   "ref": "https://www.banque-france.fr/fr/publications-and-statistics/publications/projections-macroeconomiques-decembre-2026",
+   "fiabilite": 5,
+   "maj": "18/12/2026"
+  },
+  {
+   "label": "S26 \u2014 Trouver-Avocats \u2014 Droit de r\u00e9tractation 14 jours : champ d\u2019application et exceptions 2026 (article L221-18)",
+   "ref": "https://www.trouver-avocats.fr/droit-de-la-consommation/droit-retractation-14-jours/",
+   "fiabilite": 3,
+   "maj": "10/12/2026"
+  },
+  {
+   "label": "S27 \u2014 Coliback \u2014 D\u00e9lai de retour apr\u00e8s No\u00ebl : les 3 d\u00e9lais \u00e0 conna\u00eetre en 2026 (article R221-3, version du 19 juin 2026)",
+   "ref": "https://www.coliback.blog/delai-retour-apres-noel/",
+   "fiabilite": 3,
+   "maj": "20/12/2026"
+  },
+  {
+   "label": "S28 \u2014 Lettre-R\u00e9siliation \u2014 Cadeaux de No\u00ebl 2026 : quels d\u00e9lais pour se r\u00e9tracter ? (L221-18, prorogation jour f\u00e9ri\u00e9)",
+   "ref": "https://www.lettre-resiliation.com/actualites/famille/cadeaux-noel-delai-retractation.html",
+   "fiabilite": 3,
+   "maj": "15/12/2026"
+  },
+  {
+   "label": "S29 \u2014 Exemple-de-lettre (EDL) \u2014 Achats de No\u00ebl : vos droits en cas de retard, de refus ou de panne",
+   "ref": "https://www.exemple-de-lettre.fr/dossiers/achats-noel-2026-livraison-retractation-garantie",
+   "fiabilite": 3,
+   "maj": "12/12/2026"
+  },
+  {
+   "label": "S30 \u2014 France en r\u00e8gle \u2014 Cadeaux No\u00ebl 2026 : retours, \u00e9changes, remboursements et garanties",
+   "ref": "https://franceenregle.com/cadeaux-noel-2026-retour-echange-remboursement-garantie/",
+   "fiabilite": 3,
+   "maj": "10/12/2026"
+  },
+  {
+   "label": "S31 \u2014 s2pmag \u2014 Actualit\u00e9 gaming du 23 d\u00e9cembre 2026 : Zelda d\u00e9voile son film, Silksong annonce une extension gratuite et Roblox dans la tourmente",
+   "ref": "https://s2pmag.ch/actualite-gaming-du-23-decembre-2026-zelda-devoile-son-film-silksong-annonce-une-extension-gratuite-et-roblox-dans-la-tourmente/",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S32 \u2014 Pro-Gamer \u2014 \u00ab Ce n\u2019est pas un jeu pour nous \u00bb : 38\u202f000 m\u00e9decins urgentistes demandent \u00e0 Rockstar de retirer la violence dans les h\u00f4pitaux de GTA 6",
+   "ref": "https://pro-gamer.fr/category/news/",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S33 \u2014 Journal du Geek \u2014 Jeux vid\u00e9o : GTA 6 (acteur menac\u00e9, bilan de l\u2019ann\u00e9e), Warcraft en s\u00e9rie",
+   "ref": "https://www.journaldugeek.com/category/jeux-video/",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S34 \u2014 Swil-News \u2014 Gaming & Entertainment Daily Digest, Dec 23, 2026 (PlatinumGames suspend Project G.G., panne Xbox Live du 22)",
+   "ref": "https://news.supwil.com/en/news/gaming/2026-12-23",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S35 \u2014 DailyWatch \u2014 Actu gaming du jour (23 d\u00e9cembre) : Switch 2 \u2014 les ventes s\u2019effondrent au Japon, Zelda se d\u00e9voile",
+   "ref": "https://dailywatch.video/watch/t0QUkwzg3Rs/actu-gaming-du-jour-23-decembreswitch-2-les-ventes-seffondrent-au-japon-zelda-se-dvoile",
+   "fiabilite": 2,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S36 \u2014 Cin\u00e9fil \u2014 Sorties cin\u00e9ma de la semaine du 23 au 29 d\u00e9cembre 2026 : 19 films",
+   "ref": "https://www.cinefil.com/sorties-cinema-de-la-semaine/jour-23-12-2026",
+   "fiabilite": 3,
+   "maj": "24/12/2026"
+  },
+  {
+   "label": "S37 \u2014 Cin\u00e9flix \u2014 Sorties cin\u00e9ma du mercredi 23 d\u00e9cembre 2026 : le guide (Jumanji, Angry Birds, Rocky, Cotillard-Mandico)",
+   "ref": "https://cine-flix.fr/sorties-cinema-23-decembre-2026",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S38 \u2014 AlloCin\u00e9 \u2014 Agenda cin\u00e9ma : films du 23 d\u00e9cembre 2026 (I Play Rocky, biopic de Peter Farrelly)",
+   "ref": "https://www.allocine.fr/film/agenda/",
+   "fiabilite": 4,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S39 \u2014 Cin\u00e9mas Studio \u2014 Programmation de la semaine du 23 au 29 d\u00e9cembre 2026 (Bar\u00e7a Zou, Carmen l\u2019oiseau rebelle)",
+   "ref": "https://www.studiocine.com/grille-des-programmes.html?Week_id=877",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S40 \u2014 cde.news \u2014 Le Bulletin, \u00e9dition France du mercredi 23 d\u00e9cembre 2026 (pr\u00e9sidentielle, budget, Livret A, Stellantis, Le Pen, Eurovision, Kenya, agents Anthropic)",
+   "ref": "https://cde.news/bulletin-fr-2026-12-23/",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S41 \u2014 Sant\u00e9 publique France \u2014 Infections respiratoires aigu\u00ebs (grippe, bronchiolite, Covid-19) \u2014 bulletin national du 23 d\u00e9cembre 2026 (semaine 51)",
+   "ref": "https://www.santepubliquefrance.fr/sites/default/files/2026-12/bullnat_ira_20261223.pdf",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S42 \u2014 AFP \u2014 Grippe, Covid, bronchiolite toujours en ascension avant les f\u00eates, \u00e0 un niveau proche de 2025 (declarations d\u2019\u00c9tienne Pot)",
+   "ref": "news-oqSWj3HA",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S43 \u2014 Vidal \u2014 Grippe : un impact croissant pr\u00e9vu sur les h\u00f4pitaux jusqu\u2019\u00e0 la fin d\u2019ann\u00e9e (mod\u00e9lisations Institut Pasteur / Sant\u00e9 publique France)",
+   "ref": "https://www.vidal.fr/actualites/38719-grippe-un-impact-croissant-prevu-sur-les-hopitaux-jusqu-a-fin-d-annee.html",
+   "fiabilite": 4,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S44 \u2014 Swil-News \u2014 Science & Research Daily Digest, Dec 23, 2026 (biom\u00e9decine, recherche climatique, Nature et les nuages nocturnes tropicaux)",
+   "ref": "https://news.supwil.com/en/news/science/2026-12-23",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S45 \u2014 Progresser en maths \u2014 Actualit\u00e9 math\u00e9matique de d\u00e9cembre 2026 : le bilan du mois",
+   "ref": "https://progresser-en-maths.com/actualite-mathematique-decembre-2026/",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S46 \u2014 notre-environnement.gouv.fr \u2014 Acc\u00e9l\u00e9ration du changement climatique : un nouveau site pour conna\u00eetre les effets au niveau local",
+   "ref": "https://www.notre-environnement.gouv.fr/actualites/breves/article/acceleration-du-changement-climatique-un-nouveau-site-pour-connaitre-les-effets",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S47 \u2014 EElink \u2014 Bilan climatique 2026 : chiffres de M\u00e9t\u00e9o-France et plan d\u2019adaptation \u00e0 +4 \u00b0C (15 \u00b0C de moyenne, +3,3 \u00b0C)",
+   "ref": "https://www.eelink.net/actualites-climat/bilan-climatique-2026-france-adaptation-4-degres/",
+   "fiabilite": 3,
+   "maj": "21/12/2026"
+  },
+  {
+   "label": "S48 \u2014 RFI \u2014 Changement climatique : produits de No\u00ebl menac\u00e9s, ONG aborig\u00e8ne australienne, pluies El Ni\u00f1o au Br\u00e9sil",
+   "ref": "https://www.rfi.fr/fr/tag/changement-climatique/",
+   "fiabilite": 4,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S49 \u2014 info.gouv \u2014 Pr\u00e9sidentielle 2027 : les dates officielles (11 et 25 avril 2027)",
+   "ref": "https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S50 \u2014 France 24 \u2014 Le premier tour de la pr\u00e9sidentielle avanc\u00e9 au 11 avril, le second tour au 25 avril",
+   "ref": "https://www.france24.com/fr/france/20261223-le-premier-tour-de-la-pr%C3%A9sidentielle-avanc%C3%A9-au-11-avril-le-second-tour-au-25-avril",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S51 \u2014 RFI \u2014 France : l\u2019\u00e9lection pr\u00e9sidentielle avanc\u00e9e aux 11 et 25 avril 2027",
+   "ref": "https://www.rfi.fr/fr/france/20261223-france-l-%C3%A9lection-pr%C3%A9sidentielle-avanc%C3%A9e-aux-11-et-25-avril",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S52 \u2014 Service-Public \u2014 \u00c9lection 2027 : les nouvelles dates de l\u2019\u00e9lection pr\u00e9sidentielle sont annonc\u00e9es",
+   "ref": "https://www.service-public.gouv.fr/particuliers/actualites/A15053",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S53 \u2014 AFP \u2014 Le scrutin est avanc\u00e9 : l\u2019\u00e9lection pr\u00e9sidentielle 2027 aura lieu les 11 et 25 avril (critiques de Jean-Luc M\u00e9lenchon, concertation du 15 d\u00e9cembre)",
+   "ref": "news-KQWZRwkT",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S54 \u2014 Polyfact \u2014 Pr\u00e9sidentielle 2027, mercredi 23 d\u00e9cembre 2026 : 13 candidats, 26 prises de parole (Glucksmann, Villepin, Dupont-Aignan, Tondelier)",
+   "ref": "https://www.polyfact.com/blog/presidentielle-2027/2026-12-23",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S55 \u2014 vie-publique.fr \u2014 L\u2019actualit\u00e9 des politiques publiques : calendrier \u00e9lectoral de la pr\u00e9sidentielle 2027",
+   "ref": "https://www.vie-publique.fr/actualites",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S56 \u2014 PolitiqueMatin \u2014 Interviews politiques du 23 d\u00e9cembre 2026 : les faits marquants",
+   "ref": "https://www.politiquematin.fr/invites-politiques-23-decembre-2026",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S57 \u2014 Euronews \u2014 Trump \u00e9carte de nouvelles frappes contre l\u2019Iran apr\u00e8s sa rencontre avec le Premier ministre isra\u00e9lien",
+   "ref": "https://fr.euronews.com/2026/12/23/trump-ecarte-de-nouvelles-frappes-contre-liran-apres-sa-rencontre-avec-le-premier-ministre",
+   "fiabilite": 4,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S58 \u2014 La Tribune \u2014 Pas de projet imm\u00e9diat de nouvelle action militaire contre l\u2019Iran, dit Trump (AP)",
+   "ref": "https://www.latribune.ca/monde/2026/12/23/pas-de-projet-immediat-de-nouvelle-action-militaire-contre-l-iran-dit-trump-A77F7JSOTFBBZNQR7LEDZFPIIE",
+   "fiabilite": 4,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S59 \u2014 Boursorama (AFP) \u2014 \u00ab Pas de plan imm\u00e9diat \u00bb sur l\u2019Iran, affirme Trump apr\u00e8s sa rencontre avec Eisenkot",
+   "ref": "https://www.boursorama.com/actualite-economique/actualites/pas-de-plan-immediat-sur-l-iran-affirme-trump-apres-sa-rencontre-avec-eisenkot-acf62c4dd1adfb4688243e4752b0247f",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S60 \u2014 AFP \u2014 USA : la mauvaise m\u00e9t\u00e9o perturbe les transports mercredi, jour le plus charg\u00e9 dans le ciel (NOAA)",
+   "ref": "news-ovLfnRcT",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S61 \u2014 Nasdaq (Zacks) \u2014 Stock Market News for Dec 23, 2026 (Dow \u2212 0,04 % \u00e0 49\u202f781,23 ; chip bill ; donn\u00e9es \u00e9conomiques faibles)",
+   "ref": "https://www.nasdaq.com/articles/stock-market-news-dec-23-2026",
+   "fiabilite": 4,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S62 \u2014 MarketPro \u2014 Global Markets Daily Brief, December 23, 2026 (Trump laisse ouverte sa d\u00e9cision sur les contr\u00f4les des puces)",
+   "ref": "https://www.marketpro.live/global-markets-daily-brief-december-23-2026.html",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S63 \u2014 Xinhua \u2014 Chine : actualit\u00e9 du 23 d\u00e9cembre 2026 (s\u00e9isme du Gansu, responsables retrait\u00e9s, Macao, Hong Kong, soins de sant\u00e9 militaires)",
+   "ref": "https://french.news.cn/chine/index.htm",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S64 \u2014 TVA Nouvelles (AFP) \u2014 Malgr\u00e9 les tensions, P\u00e9kin et Washington prolongent leur tr\u00eave commerciale (jusqu\u2019au 10 juillet 2027)",
+   "ref": "https://www.tvanouvelles.ca/2026/12/23/malgre-les-tensions-pekin-et-washington-prolongent-leur-treve-commerciale",
+   "fiabilite": 4,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S65 \u2014 RFI \u2014 Droits de douane : les \u00c9tats-Unis et la Chine prolongent leur tr\u00eave commerciale jusqu\u2019en juillet 2027 ; pourquoi les puces pour l\u2019IA ravivent les tensions",
+   "ref": "https://www.rfi.fr/fr/tag/chine/",
+   "fiabilite": 4,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S66 \u2014 Pollar \u2014 La Chine sanctionne des exportateurs japonais de gallium (amendes de 445 et 73,55 millions de yuans)",
+   "ref": "https://pollar.news/fr/evenement/la-chine-sanctionne-des-exportateurs-japonais-de-gallium",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S67 \u2014 China Daily Brief \u2014 Daily Brief, December 23, 2026 (700 normes nationales, commerce ext\u00e9rieur de Pudong +24,9 % en 11 mois)",
+   "ref": "https://chinadailybrief.com/news-archive/2026-12",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S68 \u2014 RFI \u2014 Ukraine : nouvelles frappes russes sur Kiev et Zaporijjia \u00e0 quelques heures de la tr\u00eave de No\u00ebl",
+   "ref": "https://www.rfi.fr/fr/europe/20261223-ukraine-nouvelles-frappes-russes-sur-kiev-et-zaporijjia-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S69 \u2014 France 24 \u2014 Ukraine : apr\u00e8s une journ\u00e9e de frappes russes massives, la tr\u00eave de No\u00ebl a commenc\u00e9",
+   "ref": "https://www.france24.com/fr/europe/20261223-ukraine-russie-debut-treve-noel-frappes-russes-massives-poutine-zelensky",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S70 \u2014 RFI \u2014 En direct : bombardements massifs en Ukraine, plus de 330\u202f000 foyers sans \u00e9lectricit\u00e9 apr\u00e8s les frappes sur Kiev",
+   "ref": "https://www.rfi.fr/fr/europe/20261223-en-direct-bombardements-massifs-en-ukraine-plus-de-330000-foyers-sans-%C3%A9lectricit%C3%A9-apr%C3%A8s-les-frappes-sur-kiev",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S71 \u2014 AFP \u2014 La Russie frappe Kiev \u00e0 quelques heures de la tr\u00eave de No\u00ebl (trois cessez-le-feu, menaces crois\u00e9es, Kaja Kallas)",
+   "ref": "news-cniXSkWp",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S72 \u2014 Global Watch \u2014 L\u2019essentiel du 23 d\u00e9cembre 2026 (P\u00e9rou, Nigeria, Y\u00e9men, Pakistan-Afghanistan, Kowe\u00eft, Irak, Soudan du Sud, Birmanie)",
+   "ref": "https://news.theater-strategy.org/fr/headlines/2026-12-23",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S73 \u2014 Amber Markets \u2014 Daily Report, December 23, 2026 (p\u00e9trole ~84,3 $, or sous 3\u202f600 $, EUR/USD 1,0684)",
+   "ref": "https://lc.ambermarkets.com/daily-report/dec-23rd-2026/",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S74 \u2014 Haut-commissariat de Polyn\u00e9sie fran\u00e7aise \u2014 D\u00e9pression tropicale ZITA : mise \u00e0 l\u2019abri imp\u00e9rative d\u00e8s 17 h (Rangiroa, Tikehau, Mataiva, Makatea)",
+   "ref": "https://www.polynesie-francaise.gouv.fr/Actualites/Communiques-de-presse/2026/Depression-tropicale-ZITA-les-habitants-de-Rangiroa-Tikehau-Mataiva-et-Makatea-doivent-se-mettre-imperativement-a-l-abri-des-17-h",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S75 \u2014 Journal de la M\u00e9t\u00e9o de l\u2019Ain \u2014 Polyn\u00e9sie fran\u00e7aise : la temp\u00eate Zita menace les Tuamotu, des rafales jusqu\u2019\u00e0 150 km/h et des vagues de 8 m\u00e8tres",
+   "ref": "https://www.lejma.fr/2026/12/23/polynesie-francaise-la-tempete-zita-menace-les-tuamotu-des-rafales-jusqua-150-km-h-et-des-vagues-de-8-metres/",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S76 \u2014 AFP \u2014 Actualit\u00e9s du mercredi 23 d\u00e9cembre 2026 (Zita et ~350 personnes \u00e9vacu\u00e9es, Paraguay, Fondation Brigitte Bardot)",
+   "ref": "news-jyW0VH5C",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S77 \u2014 France 24 (AFP) \u2014 Ski : Paco Rassat remporte sans trembler le slalom de Madonna di Campiglio",
+   "ref": "https://www.france24.com/fr/info-en-continu/20261223-sk-i-paco-rassat-remporte-sans-trembler-le-slalom-de-madonna-di-campiglio",
+   "fiabilite": 5,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S78 \u2014 Sport News Africa \u2014 Direct : le fil du sport africain, mercredi 23 d\u00e9cembre 2026 (NBA \u00e0 Las Vegas en 2029, Brazzaville JO 2028, Tunisie)",
+   "ref": "https://sportnewsafrica.com/actualites/en-direct-fil-sport-africain-23-decembre-2026/",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S79 \u2014 Le Mag du cyclisme \u2014 Mercato, annonces, stars du peloton : les 5 infos cyclisme du mercredi 23 d\u00e9cembre 2026",
+   "ref": "https://lemagducyclisme.fr/2026/12/23/mercato-annonces-stars-du-peloton-les-5-infos-cyclisme-du-mercredi-23-decembre-2026/",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S80 \u2014 L\u2019essentiel (LU) \u2014 Toutes les informations du 23.12.2026 (Paris-Roubaix et les nouvelles dates de la pr\u00e9sidentielle)",
+   "ref": "https://www.lessentiel.lu/fr/sitemap/2026/12/23",
+   "fiabilite": 3,
+   "maj": "23/12/2026"
+  }
+ ]
+}
