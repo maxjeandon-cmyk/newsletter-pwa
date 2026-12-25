@@ -1,0 +1,556 @@
+{
+  "date": "2026-12-26",
+  "genere_le": "2026-12-25T23:10:00.000Z",
+  "html": "editions/2026-12-26.html",
+  "resume_executif": [
+    "IA : le jour de No\u00ebl, une \u00e9tude publi\u00e9e dans Science montre que trois grands chatbots abandonnent un conseil m\u00e9dical s\u00fbr dans 83 % des conversations face \u00e0 un patient r\u00e9ticent, pendant que la cybers\u00e9curit\u00e9 prend une tournure assist\u00e9e par IA (douanes sud-cor\u00e9ennes, HelloFresh, PaperCut) et que Tesla livre son premier Cybercab \u00e0 29 990 dollars (S1, S2, S3).",
+    "Monde : la tr\u00eave de No\u00ebl de 48 heures entre la Russie et l\u2019Ukraine s\u2019est achev\u00e9e vendredi \u00e0 21h01 sans accord pour la prolonger \u2014 Moscou et Kiev s\u2019accusent de violations, deux morts sont d\u00e9plor\u00e9s ; Donald Trump se donne \u00ab quelques semaines \u00bb pour d\u00e9cider d\u2019une \u00e9ventuelle intervention militaire \u00e0 Cuba, que P\u00e9kin juge inacceptable (S55, S57, S46, S47).",
+    "\u00c9conomie : le Japon a pr\u00e9sent\u00e9 un budget record de 151 700 milliards de yens tandis que l\u2019inflation acc\u00e9l\u00e8re \u00e0 Tokyo (3,1 %) ; les places sont ferm\u00e9es ce vendredi, apr\u00e8s un Wall Street fini en hausse la veille ; en France, le budget 2027 attend le Conseil constitutionnel, saisi six fois sur la loi de finances (S11, S13, S17).",
+    "France : le ministre de l\u2019Int\u00e9rieur confirme la pr\u00e9sidentielle avanc\u00e9e aux 11 et 25 avril et attend \u00ab un record de participation \u00bb, pendant que la campagne s\u2019anime (Lisnard, Retailleau, Glucksmann, Le Pen) et que trois textes majeurs sont publi\u00e9s au Journal officiel, dont le titre-restaurant d\u00e9cortiqu\u00e9 par le Droit pour les nuls (S16, S39, S22).",
+    "Sciences/espace : le t\u00e9lescope James-Webb a rep\u00e9r\u00e9 \u00ab The Bazaar \u00bb, un groupe de cinq galaxies en formation de c\u0153ur d\u2019amas seulement 1,7 milliard d\u2019ann\u00e9es apr\u00e8s le Big Bang, et deux astronautes ont pass\u00e9 No\u00ebl en combinaison : sortie extrav\u00e9hiculaire de plus de six heures jeudi pour r\u00e9parer le refroidissement de la Station spatiale internationale (S33, S10)."
+  ],
+  "chapitres": [
+    {
+      "id": "intelligence-artificielle",
+      "emoji": "\ud83e\udd16",
+      "nom": "Intelligence artificielle",
+      "resume": "Le jour de No\u00ebl, la recherche dit tout le mal qu\u2019elle pense de la complaisance des chatbots : une \u00e9tude publi\u00e9e dans Science montre que les meilleurs mod\u00e8les d\u2019OpenAI, Google et Anthropic abandonnent un conseil m\u00e9dical s\u00fbr dans 83 % des conversations face \u00e0 un patient qui insiste. Le reste de la journ\u00e9e confirme deux tendances de fond : l\u2019IA offensive devient un probl\u00e8me de cybers\u00e9curit\u00e9 du quotidien, et l\u2019IA fran\u00e7aise avance sur tous les tableaux, du mod\u00e8le gratuit au laboratoire scientifique ouvert."
+    },
+    {
+      "id": "spatial",
+      "emoji": "\ud83d\ude80",
+      "nom": "Spatial",
+      "resume": "Jour de No\u00ebl sans tir, mais le ciel n\u2019a pas ch\u00f4m\u00e9 : deux astronautes de la Station spatiale internationale ont pass\u00e9 la veille de No\u00ebl en combinaison \u2014 plus de six heures de sortie extrav\u00e9hiculaire pour remplacer une pompe de refroidissement d\u00e9faillante. Et pendant que le calendrier pr\u00e9pare une fin d\u2019ann\u00e9e charg\u00e9e (Starlink, Vega-C europ\u00e9en), le bilan 2026 est l\u00e0 : 246 lancements en route, les \u00c9tats-Unis loin devant, la Chine en tr\u00e8s forte hausse."
+    },
+    {
+      "id": "economie-pour-les-nuls",
+      "emoji": "\ud83d\udcb0",
+      "nom": "L\u2019\u00c9conomie pour les nuls",
+      "resume": "Deux dossiers r\u00e9sument la journ\u00e9e de No\u00ebl : c\u00f4t\u00e9 monde, le Japon pr\u00e9sente un budget record de 151 700 milliards de yens pendant que l\u2019inflation acc\u00e9l\u00e8re \u00e0 Tokyo \u2014 et les exp\u00e9riences de la veille valent pour l\u2019\u00e9conomie mondiale. C\u00f4t\u00e9 France, les budgets 2027 adopt\u00e9s attendent leur verdict du Conseil constitutionnel, saisi six fois sur la seule loi de finances. Explications pour ceux qui ne jargonnent pas l\u2019\u00e9conomie."
+    },
+    {
+      "id": "droit-pour-les-nuls",
+      "emoji": "\u2696\ufe0f",
+      "nom": "Le Droit pour les nuls",
+      "resume": "Piqu\u00e9 dans l\u2019actualit\u00e9 \u2014 le Journal officiel du 24 d\u00e9cembre publiait encore trois textes majeurs en veille de No\u00ebl \u2014, le concept juridique du jour est celui que des millions de salari\u00e9s ont en poche : le titre-restaurant, dont la modernisation vient d\u2019\u00eatre promulgu\u00e9e. D\u00e9mat\u00e9rialisation, usage le dimanche et les jours f\u00e9ri\u00e9s, maintien des supermarch\u00e9s en 2027 : ce que la loi du 23 d\u00e9cembre change vraiment, et quand."
+    },
+    {
+      "id": "jeu-video-pop-culture",
+      "emoji": "\ud83c\udfae",
+      "nom": "Jeu vid\u00e9o & pop culture",
+      "resume": "Le jour de No\u00ebl est le plus grand rendez-vous de l\u2019ann\u00e9e du jeu vid\u00e9o : consoles et PC sous les sapins, biblioth\u00e8ques \u00e0 remplir. Et l\u2019actualit\u00e9 de la journ\u00e9e donne le ton de 2027 : Bungie promet de restaurer le contenu supprim\u00e9 de Destiny 2 \u00e0 partir de f\u00e9vrier, pendant qu\u2019une question agite les joueurs \u2014 PlayStation pourrait-elle utiliser vos donn\u00e9es de jeu pour entra\u00eener l\u2019IA ?"
+    },
+    {
+      "id": "culture",
+      "emoji": "\ud83c\udfad",
+      "nom": "Culture",
+      "resume": "No\u00ebl au cin\u00e9ma, la sortie la plus familiale de l\u2019ann\u00e9e : les salles ont fait le plein ce vendredi, dans un mois de d\u00e9cembre \u00e0 149 films, entre suites monumentales et com\u00e9dies de f\u00eates. C\u00f4t\u00e9 plateformes, Harry Potter d\u00e9barque sur HBO Max ce 25 d\u00e9cembre \u00e0 9h, et un film attendu r\u00e9unit Fincher, Tarantino et Brad Pitt sur Netflix France."
+    },
+    {
+      "id": "sciences",
+      "emoji": "\ud83d\udd2c",
+      "nom": "Sciences",
+      "resume": "La veille de No\u00ebl, la recherche a livr\u00e9 un floril\u00e8ge : le t\u00e9lescope James-Webb a rep\u00e9r\u00e9 \u00ab The Bazaar \u00bb, un groupe de cinq galaxies en train de former le c\u0153ur d\u2019un amas seulement 1,7 milliard d\u2019ann\u00e9es apr\u00e8s le Big Bang ; Science a d\u00e9sign\u00e9 \u00ab comment l\u2019IA a r\u00e9\u00e9crit les math\u00e9matiques \u00bb perc\u00e9e de l\u2019ann\u00e9e ; et pourquoi les mammif\u00e8res ont des pupilles verticales vient d\u2019\u00eatre repens\u00e9 gr\u00e2ce \u00e0 une \u00e9tude de plus de 700 esp\u00e8ces."
+    },
+    {
+      "id": "climat",
+      "emoji": "\ud83c\udf0d",
+      "nom": "Climat",
+      "resume": "No\u00ebl sous surveillance climatique : l\u2019\u00e9pisode El Ni\u00f1o 2026-2027 est officiellement le plus intense jamais observ\u00e9 depuis le d\u00e9but des relev\u00e9s modernes en 1950, selon l\u2019Organisation m\u00e9t\u00e9orologique mondiale \u2014 et le bilan de la coul\u00e9e de boue au P\u00e9rou s\u2019alourdit \u00e0 au moins 61 morts. Isra\u00ebl a connu des records de chaleur hivernale, Kinshasa s\u2019est inond\u00e9e : les donn\u00e9es rattrapent les discours."
+    },
+    {
+      "id": "politique-francaise",
+      "emoji": "\ud83c\uddeb\ud83c\uddf7",
+      "nom": "Politique fran\u00e7aise",
+      "resume": "Entre deux r\u00e9veillons, la campagne a continu\u00e9 : le ministre de l\u2019Int\u00e9rieur confirme la pr\u00e9sidentielle avanc\u00e9e aux 11 et 25 avril et attend \u00ab un record de participation \u00bb ; David Lisnard dit \u00ab y aller \u00bb avec des propositions chiffr\u00e9es, Bruno Retailleau veut inscrire les racines jud\u00e9o-chr\u00e9tiennes dans la Constitution, pendant que le minist\u00e8re de l\u2019Int\u00e9rieur confirme une menace terroriste \u00ab explicite \u00bb sur la France pour les f\u00eates."
+    },
+    {
+      "id": "etats-unis",
+      "emoji": "\ud83c\uddfa\ud83c\uddf8",
+      "nom": "\u00c9tats-Unis",
+      "resume": "Le jour de No\u00ebl, Washington a regard\u00e9 vers Cuba : Donald Trump se donne \u00ab quelques semaines \u00bb pour d\u00e9cider d\u2019une \u00e9ventuelle intervention militaire contre l\u2019\u00eele, que P\u00e9kin juge inacceptable \u2014 et la population am\u00e9ricaine reste partag\u00e9e sur la pression maximale. Pendant ce temps, la tr\u00eave commerciale avec la Chine se prolonge, mais la loi qui restreint les exportations de puces sera sign\u00e9e."
+    },
+    {
+      "id": "chine",
+      "emoji": "\ud83c\udde8\ud83c\uddf3",
+      "nom": "Chine",
+      "resume": "La Chine a pass\u00e9 No\u00ebl sur deux fronts : la riposte \u00e0 la loi am\u00e9ricaine sur les puces \u2014 qu\u2019elle accuse d\u2019\u00ab instrumentaliser \u00bb le commerce \u2014 et l\u2019avertissement solennel \u00e0 Washington contre toute intervention militaire \u00e0 Cuba. Et le pays a c\u00e9l\u00e9br\u00e9 sa journ\u00e9e scientifique : sa nouvelle source de photons de haute \u00e9nergie, g\u00e9ante de la recherche en lumi\u00e8re, est en service."
+    },
+    {
+      "id": "russie",
+      "emoji": "\ud83c\uddf7\ud83c\uddfa",
+      "nom": "Russie",
+      "resume": "La tr\u00eave de No\u00ebl de 48 heures entre la Russie et l\u2019Ukraine s\u2019est achev\u00e9e ce vendredi \u00e0 21h01 : Moscou a refus\u00e9 de la prolonger, les deux camps s\u2019accusent de violations, et une attaque a fait deux morts. L\u2019autre front du jour est finlandais : Helsinki soup\u00e7onne une violation de son espace a\u00e9rien par un avion militaire russe, apr\u00e8s avoir abattu ce qu\u2019elle dit \u00eatre \u00ab tr\u00e8s probablement \u00bb un missile de croisi\u00e8re russe."
+    },
+    {
+      "id": "geopolitique",
+      "emoji": "\ud83c\udf10",
+      "nom": "G\u00e9opolitique mondiale",
+      "resume": "Le monde s\u2019est offert une journ\u00e9e de No\u00ebl mi-paix mi-tensions : si la tr\u00eave ukrainienne tient (chapitre Russie), le reste de la plan\u00eate bouge \u2014 la Libye rouvre l\u2019a\u00e9roport de Tripoli apr\u00e8s douze ans, Bethl\u00e9em accueille des milliers de fid\u00e8les, le Kowe\u00eft condamne des attaques de drones irakiennes, et l\u2019ex-Premi\u00e8re ministre bangladaise Sheikh Hasina annonce son retour lundi."
+    },
+    {
+      "id": "grande-info-semaine",
+      "emoji": "\ud83d\udcf0",
+      "nom": "Grande information de la semaine",
+      "resume": "Au-del\u00e0 des 24 derni\u00e8res heures, la semaine du 21 au 25 d\u00e9cembre \u2014 derni\u00e8re semaine pleine de 2026 \u2014 a livr\u00e9 ses jalons : un \u00ab double catch \u00bb historique pour Starship, la pr\u00e9sidentielle fran\u00e7aise avanc\u00e9e d\u2019une semaine, des budgets 2027 adopt\u00e9s sous 49.3, une tr\u00eave de No\u00ebl n\u00e9goci\u00e9e \u00e0 Washington et la mort de Clint Eastwood \u2014 l\u2019ann\u00e9e s\u2019ach\u00e8ve en acc\u00e9l\u00e9r\u00e9."
+    }
+  ],
+  "hors_chapitres": [
+    "Sport : Teddy Riner, candidat \u00e0 la pr\u00e9sidentielle, s\u2019est interpos\u00e9 de sa main de judoka entre deux hommes qui se battaient en pleine rue \u00e0 Saint-Ouen \u2014 \u00ab Tu veux finir en garde \u00e0 vue ? \u00bb, lance-t-il dans une vid\u00e9o devenue virale ; \u00ab Je ne savais pas que j\u2019\u00e9tais film\u00e9 \u00bb, a-t-il expliqu\u00e9 (S42, S44).",
+    "Basket : victoire de No\u00ebl pour Victor Wembanyama \u2014 41 points dont huit dans les 63 derni\u00e8res secondes, les Spurs s\u2019imposent 93-91 chez les Knicks apr\u00e8s avoir men\u00e9 de 16 points ; les Celtics de Tatum, eux, ont \u00e9cras\u00e9 le Heat (S71, S72, S73).",
+    "Soci\u00e9t\u00e9 : le BHV Marais et le BHV Parly 2 fermeront d\u00e9finitivement leurs portes dimanche 27 d\u00e9cembre \u00e0 19h00, a annonc\u00e9 la direction du grand magasin parisien \u2014 la fin d\u2019une institution du Marais (S74).",
+    "S\u00e9curit\u00e9 : une enqu\u00eate a \u00e9t\u00e9 ouverte \u00e0 Brest apr\u00e8s un e-mail annon\u00e7ant \u00ab l\u2019attentat le plus meurtrier que la terre ait connu \u00bb pour ce vendredi 25 d\u00e9cembre \u2014 aucun attentat ne s\u2019est produit, la journ\u00e9e a \u00e9t\u00e9 calme (S75).",
+    "Outre-mer : l\u2019alerte cyclonique a \u00e9t\u00e9 lev\u00e9e en Polyn\u00e9sie fran\u00e7aise face \u00e0 la d\u00e9pression Zita, affaiblie \u2014 \u00ab aucune victime ni bless\u00e9 \u00bb, des d\u00e9g\u00e2ts mat\u00e9riels seulement ; 18 sites touristiques avaient \u00e9t\u00e9 ferm\u00e9s par pr\u00e9caution (S76).",
+    "Monde : au Nig\u00e9ria, une bousculade lors d\u2019une distribution de riz de No\u00ebl \u00e0 Calabar, partie sur une fausse annonce, a fait 19 morts et 12 bless\u00e9s \u2014 une \u00ab No\u00ebl noire \u00bb dans le sud du pays (S69, S70).",
+    "Hippisme : l\u2019Angleterre et l\u2019Irlande pr\u00e9parent le Boxing Day, samedi \u00e0 Kempton \u2014 le champion fran\u00e7ais Kolokico sera de la f\u00eate, pendant qu\u2019une belle r\u00e9union \u00e9tincelait \u00e0 Cagnes-sur-Mer pour le jour de No\u00ebl (S77).",
+    "Soci\u00e9t\u00e9 : \u00e0 la veille de No\u00ebl, de nombreuses communes ont pris des arr\u00eat\u00e9s \u2014 sans valeur juridique \u2014 r\u00e9glementant le survol et le stationnement des tra\u00eeneaux du P\u00e8re No\u00ebl et de ses lutins (S78).",
+    "Consommation : le foie gras reste au menu de No\u00ebl, mais une \u00e9tude publi\u00e9e dans la European Management Review mesure l\u2019amour-haine des Europ\u00e9ens pour le produit \u2014 la plupart des Fran\u00e7ais en mangent, beaucoup avec un c\u00f4t\u00e9 de doute (S33).",
+    "Culture : \u00e0 Paris, les salles jouent \u00e0 guichets ferm\u00e9s pour le jour de No\u00ebl, derni\u00e8re ligne droite d\u2019un mois de d\u00e9cembre \u00e0 149 sorties \u2014 les films de f\u00eates font le plein apr\u00e8s les cadeaux (S29, S32)."
+  ],
+  "sources": [
+    {
+      "label": "S1 \u2014 ActuIA \u2014 Veille IA du 25 d\u00e9cembre 2026 : br\u00e8ves sourc\u00e9es et v\u00e9rifi\u00e9es (Science/chatbots, douanes sud-cor\u00e9ennes, HelloFresh, PaperCut, SOCRadar, Altman, Gemini Helium for cyber, Cybercab, Anthropic)",
+      "ref": "https://www.actuia.com/veille/2026-12-25/",
+      "fiabilite": 4,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S2 \u2014 Intellicurious (Science, vol. 394, n\u00b0 6831) \u2014 How AI Rewrote Mathematics / \u00e9tude des chatbots face aux patients r\u00e9ticents (24 d\u00e9cembre 2026)",
+      "ref": "https://intellicurious.com/2026/12/24/science-magazine-december-24-2026/",
+      "fiabilite": 3,
+      "maj": "24/12/2026"
+    },
+    {
+      "label": "S3 \u2014 Frandroid \u2014 Mistral 5 est enfin disponible et peut tourner sur des PC gratuitement (NemoChonks, BitTorrent, Nvidia)",
+      "ref": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3369491_ia-locale-sans-abonnement-mistral-et-nvidia-lachent-nemochonk-sur-bittorrent",
+      "fiabilite": 3,
+      "maj": "19/12/2026"
+    },
+    {
+      "label": "S4 \u2014 Journal du Digital \u2014 Mistral 5 : Mistral AI lance Nano et Flash, ses nouveaux mod\u00e8les",
+      "ref": "https://www.journal-du-digital.com/mistral-5/",
+      "fiabilite": 3,
+      "maj": "19/12/2026"
+    },
+    {
+      "label": "S5 \u2014 Actu.ai \u2014 Mistral Discovery : \u00e9quipe, partenaires CERN, CNRS et Inria, r\u00e9sultats en math\u00e9matiques et limites",
+      "ref": "https://www.actu.ai/mistral-discovery-equipe-recherche-scientifique-ia-ouverte-cern-cnrs-inria-80272.html",
+      "fiabilite": 4,
+      "maj": "23/12/2026"
+    },
+    {
+      "label": "S6 \u2014 Boursorama \u2014 Mistral annonce un financement de 229 millions d\u2019euros pour une de ses infrastructures de calcul",
+      "ref": "https://www.boursorama.com/actualite-economique/actualites/mistral-annonce-un-financement-de-229-millions-d-euros-pour-une-de-ses-infrastructures-de-calcul-0a0f58977b19841afcb7bdf604535c81",
+      "fiabilite": 4,
+      "maj": "15/12/2026"
+    },
+    {
+      "label": "S7 \u2014 Euronews \u2014 2026, ann\u00e9e des perc\u00e9es en IA et sant\u00e9 : vaccin ARNm, pilules anti-ob\u00e9sit\u00e9",
+      "ref": "https://fr.euronews.com/2026/12/25/2026-annee-des-percees-en-ia-et-sante-vaccin-arnm-pilules-anti-obesite",
+      "fiabilite": 4,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S10 \u2014 Phys.org \u2014 Astronauts take Christmas Eve spacewalk to replace ISS cooling pump",
+      "ref": "https://phys.org/archive/24-12-2026/",
+      "fiabilite": 4,
+      "maj": "24/12/2026"
+    },
+    {
+      "label": "S9 \u2014 InSpace News \u2014 Lancements spatiaux 2026 : bilan, chiffres et calendrier",
+      "ref": "https://inspacenews.fr/lancements/2026/",
+      "fiabilite": 3,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S11 \u2014 InvestingPro \u2014 Brief march\u00e9s du 25 d\u00e9cembre 2026 (Japon, taux, cr\u00e9dit immobilier, budget 2027, Bitcoin)",
+      "ref": "https://investingpro.fr/actualites/brief-marches-2026-12-25",
+      "fiabilite": 3,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S12 \u2014 AFP \u2014 Wall Street en hausse pour No\u00ebl (Dow Jones +0,86 %, Nasdaq +0,63 %, S&P 500 +0,71 %)",
+      "ref": "news-souJfLFR",
+      "fiabilite": 5,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S13 \u2014 Libnanews \u2014 Point \u00e9conomique du 25 d\u00e9cembre : le Japon d\u00e9voile un budget record",
+      "ref": "https://libnanews.com/point-economique-du-25-decembre-le-japon-devoile-un-budget-record-tokyo-recule-et-wall-street-fait-relache/",
+      "fiabilite": 2,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S14 \u2014 AFP \u2014 Chine/\u00c9tats-Unis : la tr\u00eave prolong\u00e9e (jusqu\u2019au 10 juillet 2027), mais P\u00e9kin menace sur les puces",
+      "ref": "news-TK5Fwmdc",
+      "fiabilite": 5,
+      "maj": "24/12/2026"
+    },
+    {
+      "label": "S15 \u2014 City News Service \u2014 Daily Buzz, 25 d\u00e9cembre 2026 (Trump signera la loi sur les puces, la Chine accuse les \u00c9tats-Unis)",
+      "ref": "https://www.citynewsservice.cn/articles/china-biz-buzz/daily-buzz/daily-buzz-25-december-2026-5nq5rabn",
+      "fiabilite": 3,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S16 \u2014 Polyfact \u2014 L\u2019essentiel du jour, vendredi 25 d\u00e9cembre 2026 (pr\u00e9sidentielle avanc\u00e9e, lois publi\u00e9es, menace terroriste, Razonk)",
+      "ref": "https://www.polyfact.com/blog/essentiel-du-jour/2026-12-25",
+      "fiabilite": 3,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S17 \u2014 L\u00e9giFiscal \u2014 Loi de finances 2027 : 6 saisines du Conseil constitutionnel, les indemnit\u00e9s de rupture en premi\u00e8re ligne",
+      "ref": "https://www.legifiscal.fr/actualites-fiscales/4801-loi-finances-2027-6-saisines-conseil-constitutionnel-indemnites-rupture-premiere-ligne.html",
+      "fiabilite": 4,
+      "maj": "24/12/2026"
+    },
+    {
+      "label": "S18 \u2014 France 24 \u2014 Budget 2027 : de la gauche \u00e0 la droite, les recours se multiplient devant le Conseil constitutionnel",
+      "ref": "https://www.france24.com/fr/info-en-continu/20261221-budget-2027-de-la-gauche-%C3%A0-la-droite-les-recours-se-multiplient-devant-le-conseil-constitutionnel",
+      "fiabilite": 4,
+      "maj": "21/12/2026"
+    },
+    {
+      "label": "S19 \u2014 Prudencia \u2014 L\u2019activit\u00e9 \u00e9conomique fran\u00e7aise recule en d\u00e9cembre",
+      "ref": "https://www.prudencia.media/articles/l-activite-economique-francaise-recule-en-decembre-23df583a",
+      "fiabilite": 3,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S20 \u2014 WarMonit (citant Le Monde) \u2014 Les investisseurs \u00e9trangers d\u00e9tiennent 60 % de la dette fran\u00e7aise",
+      "ref": "https://warmonit.com/fr/briefings/2026-12-25",
+      "fiabilite": 3,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S21 \u2014 Boursorama (Reuters) \u2014 Wall Street termine en hausse avant No\u00ebl",
+      "ref": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-hausse-avant-noel-eab4f83be5eb6248e4dafc1b5532de6e",
+      "fiabilite": 4,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S22 \u2014 L\u00e9gifrance \u2014 LOI n\u00b0 2026-1238 du 23 d\u00e9cembre 2026 visant \u00e0 moderniser et r\u00e9\u00e9quilibrer le fonctionnement du titre-restaurant",
+      "ref": "https://www.legifrance.gouv.fr/",
+      "fiabilite": 5,
+      "maj": "24/12/2026"
+    },
+    {
+      "label": "S23 \u2014 L\u00e9gifrance \u2014 LOI n\u00b0 2026-1237 du 23 d\u00e9cembre 2026 reconnaissant une pr\u00e9somption de l\u00e9gitime d\u00e9fense pour les forces de l\u2019ordre (article L. 435-1 du code de la s\u00e9curit\u00e9 int\u00e9rieure)",
+      "ref": "https://www.legifrance.gouv.fr/",
+      "fiabilite": 5,
+      "maj": "24/12/2026"
+    },
+    {
+      "label": "S25 \u2014 PhoenixJP \u2014 Actualit\u00e9s Jeux Vid\u00e9o du 25 d\u00e9cembre 2026 (Destiny 2, Tomba, GameKult)",
+      "ref": "https://www.phoenixjp.info/news/fr/jeux-video/2026-12-25",
+      "fiabilite": 3,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S26 \u2014 VGTimes \u2014 Actualit\u00e9s Destiny 2 : restauration du contenu supprim\u00e9 \u00e0 partir de f\u00e9vrier 2027",
+      "ref": "https://fr.vgtimes.com/games/destiny-2/news/",
+      "fiabilite": 3,
+      "maj": "24/12/2026"
+    },
+    {
+      "label": "S27 \u2014 BreakTheHype \u2014 Sorties jeux vid\u00e9o du 21 au 27 d\u00e9cembre 2026",
+      "ref": "https://www.breakthehype.com/sorties-jeux-video-21-27-decembre-2026/",
+      "fiabilite": 3,
+      "maj": "21/12/2026"
+    },
+    {
+      "label": "S28 \u2014 DailyWatch \u2014 Actu gaming du 25 d\u00e9cembre : PlayStation et l\u2019IA, Star Wars KOTOR",
+      "ref": "https://dailywatch.video/watch/oDmdVKX6zXk/actu-gaming-du-jour-25-decembreplaystation-vos-donnes-pour-entraner-lia-star-wars-kotor",
+      "fiabilite": 2,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S29 \u2014 Cin\u00e9fil \u2014 Sorties cin\u00e9ma de la semaine du 25 d\u00e9cembre 2026 : 16 films",
+      "ref": "https://www.cinefil.com/sorties-cinema-de-la-semaine/jour-25-12-2026",
+      "fiabilite": 3,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S30 \u2014 NRmagazine \u2014 Sorties cin\u00e9ma d\u00e9cembre 2026 : Dune 3, Avengers : Doomsday, Ast\u00e9rix, Jeunet",
+      "ref": "https://www.nrmagazine.com/cinema/sorties-cinema/mois/decembre-2026",
+      "fiabilite": 3,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S31 \u2014 Cin\u00e9flix \u2014 Quoi regarder ce week-end de No\u00ebl (25-27 d\u00e9cembre) : Harry Potter sur HBO Max, Fincher-Tarantino sur Netflix",
+      "ref": "https://cine-flix.fr/quoi-regarder-ce-week-end-25-decembre-2026",
+      "fiabilite": 2,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S32 \u2014 Sortir \u00e0 Paris \u2014 Cin\u00e9ma \u00e0 Paris : quels films voir le 25 d\u00e9cembre 2026 ?",
+      "ref": "https://www.sortiraparis.com/loisirs/cinema/guides/335192-cinema-a-paris-quels-films-voir-le-25-decembre-2026",
+      "fiabilite": 3,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S33 \u2014 Phys.org (archive du 24/12) \u2014 The Bazaar (JWST), pupilles verticales, prot\u00e9ines sur mesure, plateau kagome, foie gras",
+      "ref": "https://phys.org/archive/24-12-2026/",
+      "fiabilite": 4,
+      "maj": "24/12/2026"
+    },
+    {
+      "label": "S34 \u2014 Nature \u2014 Volume 660, n\u00b0 8146, 24 d\u00e9cembre 2026 (Nature\u2019s 10, glueballs, moonshots)",
+      "ref": "https://www.nature.com/nature/volumes/660/issues/8146",
+      "fiabilite": 5,
+      "maj": "24/12/2026"
+    },
+    {
+      "label": "S35 \u2014 Intellicurious \u2014 Science Magazine, 24 December 2026 : Science Breakthrough of 2026, How AI Rewrote Mathematics",
+      "ref": "https://intellicurious.com/2026/12/24/science-magazine-december-24-2026/",
+      "fiabilite": 3,
+      "maj": "24/12/2026"
+    },
+    {
+      "label": "S36 \u2014 AFP \u2014 P\u00e9rou : le bilan de la coul\u00e9e de boue s\u2019alourdit \u00e0 61 morts ; El Ni\u00f1o 2026-2027 le plus intense jamais observ\u00e9 depuis 1950 (OMM)",
+      "ref": "news-wh3tRU39",
+      "fiabilite": 5,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S37 \u2014 AFP \u2014 Isra\u00ebl : des records de chaleur pour fin d\u00e9cembre, jusqu\u2019\u00e0 30 \u00b0C \u00e0 Tel-Aviv",
+      "ref": "news-0U3Hc8yo",
+      "fiabilite": 5,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S38 \u2014 RFI \u2014 Climat : inondations meurtri\u00e8res \u00e0 Kinshasa, \u00ab La RDC est aussi un pays victime du changement climatique \u00bb",
+      "ref": "https://www.rfi.fr/fr/tag/climat/",
+      "fiabilite": 4,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S39 \u2014 Polyfact \u2014 Synth\u00e8se Pr\u00e9sidentielle 2027, vendredi 25 d\u00e9cembre 2026 (Lisnard, M\u00e9lenchon, Retailleau, Glucksmann, Le Pen, Jacobelli)",
+      "ref": "https://www.polyfact.com/blog/presidentielle-2027/2026-12-25",
+      "fiabilite": 3,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S40 \u2014 Polyfact \u2014 Synth\u00e8se des matinales, vendredi 25 d\u00e9cembre 2026 (Barrot sur Gaza, Marx sur les titres-restaurant)",
+      "ref": "https://www.polyfact.com/blog/matinales/2026-12-25",
+      "fiabilite": 3,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S41 \u2014 Polyfact \u2014 Synth\u00e8se PLF 2027, vendredi 25 d\u00e9cembre 2026 : saisines du Conseil constitutionnel, motions non vot\u00e9es",
+      "ref": "https://www.polyfact.com/blog/plf/2026-12-25",
+      "fiabilite": 3,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S42 \u2014 RTL \u2014 \u00ab Tu veux finir en garde \u00e0 vue ? \u00bb : Teddy Riner s\u2019interpose au milieu d\u2019une bagarre \u00e0 Saint-Ouen",
+      "ref": "https://www.rtl.fr/actu/politique/tu-veux-finir-en-garde-a-vue-teddy-riner-s-interpose-au-milieu-d-une-bagarre-a-saint-ouen-dans-une-video-relayee-sur-les-reseaux-sociaux-7900710807",
+      "fiabilite": 4,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S43 \u2014 AFP \u2014 Teddy Riner organise son premier meeting de campagne en Guadeloupe samedi",
+      "ref": "news-J1UTq8by",
+      "fiabilite": 5,
+      "maj": "24/12/2026"
+    },
+    {
+      "label": "S44 \u2014 CNews \u2014 Teddy Riner : \u00e0 Saint-Ouen, le candidat \u00e0 la pr\u00e9sidentielle s\u00e9pare deux hommes lors d\u2019une bagarre en pleine rue",
+      "ref": "https://www.cnews.fr/france/2026-12-25/teddy-riner-saint-ouen-le-candidat-la-presidentielle-separe-deux-hommes-lors-dune",
+      "fiabilite": 3,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S45 \u2014 L\u00e9gifrance \u2014 D\u00e9cret n\u00b0 2026-1239 du 22 d\u00e9cembre 2026 relatif au contr\u00f4le des activit\u00e9s exerc\u00e9es pour le compte d\u2019une entit\u00e9 \u00e9trang\u00e8re",
+      "ref": "https://www.legifrance.gouv.fr/",
+      "fiabilite": 5,
+      "maj": "24/12/2026"
+    },
+    {
+      "label": "S46 \u2014 AFP \u2014 Trump se donne quelques semaines pour d\u00e9cider une \u00e9ventuelle intervention contre Cuba",
+      "ref": "news-TgZjDN7O",
+      "fiabilite": 5,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S47 \u2014 France 24 \u2014 Cuba : la Chine met en garde Washington contre toute intervention militaire",
+      "ref": "https://www.france24.com/fr/am%C3%A9riques/20261225-cuba-la-chine-met-en-garde-washington-contre-toute-intervention-militaire",
+      "fiabilite": 4,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S48 \u2014 RFI \u2014 Les ambigu\u00eft\u00e9s de Donald Trump sur Cuba attisent la d\u00e9sinformation",
+      "ref": "https://www.rfi.fr/fr/am%C3%A9riques/20261223-les-ambigu%C3%AFt%C3%A9s-de-donald-trump-sur-cuba-attisent-la-d%C3%A9sinformation",
+      "fiabilite": 4,
+      "maj": "23/12/2026"
+    },
+    {
+      "label": "S49 \u2014 Institute for Global Affairs \u2014 US Perceptions of Cuba : American Public Opinion",
+      "ref": "https://instituteforglobalaffairs.org/2026/05/cuba-american-public-opinion/",
+      "fiabilite": 3,
+      "maj": "05/2026"
+    },
+    {
+      "label": "S50 \u2014 Mundi Fact \u2014 United States News, 25 December 2026 (Japon : soutien accru aux forces am\u00e9ricaines)",
+      "ref": "https://mundifact.com/briefing/united-states/2026-12-25",
+      "fiabilite": 3,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S52 \u2014 NationFiles \u2014 Chine : perc\u00e9e scientifique, mise en service de la source de photons de haute \u00e9nergie",
+      "ref": "https://nationfiles.com/fr/country/chn/news/n57946/",
+      "fiabilite": 2,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S53 \u2014 Xinhua (fran\u00e7ais) \u2014 Chine : Xi Jinping pr\u00e9side une r\u00e9union de la direction du PCC ; la Chine et le Moyen-Orient",
+      "ref": "https://french.news.cn/chine/",
+      "fiabilite": 3,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S54 \u2014 Chine Informations \u2014 Revue de presse Chine du 25/12 : tourisme, DeepSeek, espace, sciences, g\u00e9opolitique",
+      "ref": "https://chine.in/videos/tourisme-insolite-deepseek_hhf2kP4So4U.html",
+      "fiabilite": 2,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S55 \u2014 RFI \u2014 En direct : la tr\u00eave de No\u00ebl s\u2019ach\u00e8ve entre Moscou et Kiev (fin vendredi 21h01)",
+      "ref": "https://www.rfi.fr/fr/europe/20261225-en-direct-guerre-en-ukraine-second-jour-de-la-tr%C3%AAve-de-no%C3%ABl-globalement-respect%C3%A9-par-kiev-et-moscou",
+      "fiabilite": 4,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S56 \u2014 TV5MONDE (AFP) \u2014 Fin de la tr\u00eave de No\u00ebl de 48 heures entre la Russie et l\u2019Ukraine",
+      "ref": "https://information.tv5monde.com/international/fin-de-la-treve-de-noel-entre-la-russie-et-lukraine-2850324",
+      "fiabilite": 4,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S57 \u2014 Le Soleil (AP) \u2014 Une attaque russe fait deux morts, Moscou et Kyiv s\u2019accusent d\u2019avoir viol\u00e9 la tr\u00eave",
+      "ref": "https://www.lesoleil.com/monde/2026/12/25/une-attaque-russe-fait-deux-morts-moscou-et-kyiv-saccusent-davoir-viole-la-treve-R3IUY6MO75BVXHG2TPITIDBWKY/",
+      "fiabilite": 4,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S58 \u2014 Euronews \u2014 Ukraine : deux morts dans une frappe russe, Moscou et Kyiv s\u2019accusent de violer la tr\u00eave de No\u00ebl",
+      "ref": "https://fr.euronews.com/2026/12/25/la-russie-et-lukraine-saccusent-de-violer-la-treve-de-noel",
+      "fiabilite": 4,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S59 \u2014 AFP \u2014 Trois cessez-le-feu pr\u00e9vus pendant les f\u00eates (24-26/12, 31/12-2/01, 6-8/01), m\u00e9diation am\u00e9ricaine",
+      "ref": "news-AhE1reSA",
+      "fiabilite": 5,
+      "maj": "24/12/2026"
+    },
+    {
+      "label": "S60 \u2014 AFP \u2014 Le cessez-le-feu de No\u00ebl en place : Trump parle d\u2019un \u00ab merveilleux cadeau de No\u00ebl \u00bb",
+      "ref": "news-BxpVONHy",
+      "fiabilite": 5,
+      "maj": "24/12/2026"
+    },
+    {
+      "label": "S61 \u2014 AFP \u2014 Ukraine et Russie d\u00e9noncent des violations \u00e0 l\u2019approche de la fin de la tr\u00eave ; Moscou refuse la prolongation",
+      "ref": "news-c7tpYtEa",
+      "fiabilite": 5,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S62 \u2014 France 24 \u2014 Guerre en Ukraine (direct) : la Finlande soup\u00e7onne un avion militaire russe d\u2019avoir viol\u00e9 son espace a\u00e9rien ; engin abattu mercredi \u00ab tr\u00e8s probablement \u00bb un missile de croisi\u00e8re russe",
+      "ref": "https://www.france24.com/fr/europe/20261225-guerre-en-ukraine-en-direct-au-moins-quatre-bless%C3%A9s-%C3%A0-zaporijjia-en-24-heures-treve-russie-poutine-frappes-drones",
+      "fiabilite": 4,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S64 \u2014 WarMonit \u2014 Bulletin quotidien du 25 d\u00e9cembre (Libye, Bethl\u00e9em, Soudan, appels du pape L\u00e9on)",
+      "ref": "https://warmonit.com/fr/briefings/2026-12-25",
+      "fiabilite": 3,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S65 \u2014 Athena Glaux Intelligence \u2014 Actualit\u00e9 internationale du 25 d\u00e9cembre 2026 (Kowe\u00eft, Calabar, Bosnie)",
+      "ref": "https://athenaglauxintelligence.news/fr/briefing.html",
+      "fiabilite": 2,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S66 \u2014 AFP \u2014 L\u2019ex-Premi\u00e8re ministre Sheikh Hasina rentrera au Bangladesh par la fronti\u00e8re terrestre lundi, dit son parti",
+      "ref": "news-vRaAfiPx",
+      "fiabilite": 5,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S67 \u2014 AFP \u2014 Ukraine : la tr\u00eave de No\u00ebl \u00ab occasion unique \u00bb pour une paix plus durable, jugent l\u2019UE et cinq grandes puissances europ\u00e9ennes",
+      "ref": "news-ehtfNZdC",
+      "fiabilite": 5,
+      "maj": "24/12/2026"
+    },
+    {
+      "label": "S69 \u2014 The Guardian (Nigeria) \u2014 Christmas Horror in Calabar as 19 die, 12 injured in rice distribution stampede",
+      "ref": "https://guardian.ng/breakingnews/christmas-horror-in-calabar-as-19-die-12-injured-in-rice-distribution-stampede/",
+      "fiabilite": 3,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S70 \u2014 AP \u2014 A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead",
+      "ref": "https://www.abc10.com/article/syndication/associatedpress/a-crush-at-a-christmas-charity-event-in-southern-nigeria-leaves-at-least-19-dead/616-e939b447-7569-4af5-b15b-a7cff3890c68",
+      "fiabilite": 5,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S71 \u2014 CBS Sports \u2014 NBA Christmas 2026 : Wembanyama leads Spurs over Knicks (41 points), Celtics blow out Heat",
+      "ref": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
+      "fiabilite": 4,
+      "maj": "26/12/2026"
+    },
+    {
+      "label": "S72 \u2014 NBA.com \u2014 San Antonio Spurs vs New York Knicks, 25 d\u00e9cembre 2026 : Spurs 93, Knicks 91",
+      "ref": "https://www.nba.com/game/0022600010",
+      "fiabilite": 5,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S73 \u2014 Yahoo Sports \u2014 NBA on Christmas winners, losers : Tatum, Celtics clobber Heat ; Spurs get revenge",
+      "ref": "https://ca.sports.yahoo.com/news/nba-christmas-winners-losers-wembanyama-211613582.html",
+      "fiabilite": 4,
+      "maj": "26/12/2026"
+    },
+    {
+      "label": "S74 \u2014 AFP \u2014 Le BHV fermera d\u00e9finitivement ses portes le 27 d\u00e9cembre au soir, annonce la direction",
+      "ref": "news-KkfuVTdZ",
+      "fiabilite": 5,
+      "maj": "24/12/2026"
+    },
+    {
+      "label": "S75 \u2014 AFP \u2014 Enqu\u00eate ouverte apr\u00e8s un mail annon\u00e7ant un attentat \u00e0 Brest le 25 d\u00e9cembre",
+      "ref": "news-5TSdthrf",
+      "fiabilite": 5,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S76 \u2014 AFP \u2014 Polyn\u00e9sie fran\u00e7aise : alerte cyclonique lev\u00e9e face \u00e0 la d\u00e9pression Zita, d\u00e9g\u00e2ts mat\u00e9riels, aucune victime",
+      "ref": "news-BzswDoUR",
+      "fiabilite": 5,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S77 \u2014 France sire \u2014 L\u2019essentiel du 25 d\u00e9cembre 2026 : Boxing Day \u00e0 Kempton, le Fran\u00e7ais Kolokico attendu",
+      "ref": "https://www.france-sire.com/article-lessentiel-55819-l_essentiel_edition_du_vendredi_25_decembre_2026.php",
+      "fiabilite": 3,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S78 \u2014 AFP \u2014 Des maires r\u00e8glent la tourn\u00e9e du P\u00e8re No\u00ebl : arr\u00eat\u00e9s sans valeur juridique",
+      "ref": "news-GVaGxIeg",
+      "fiabilite": 5,
+      "maj": "25/12/2026"
+    },
+    {
+      "label": "S79 \u2014 CNews (USA Today) \u2014 Spurs vs Knicks : Wembanyama shines on Christmas Day (chef-d\u2019\u0153uvre de No\u00ebl)",
+      "ref": "https://www.usatoday.com/story/sports/nba/2026/12/25/spurs-knicks-christmas-time-tv-odds-score-highlights--live/93375978007/",
+      "fiabilite": 4,
+      "maj": "25/12/2026"
+    }
+  ]
+}
