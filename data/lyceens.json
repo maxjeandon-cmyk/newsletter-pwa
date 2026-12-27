@@ -1,5 +1,5 @@
 {
-  "maj": "26/12/2026 02:07",
+  "maj": "27/12/2026 11:10",
   "titre": "Révolte lycéenne — France 2026",
   "intro": "Mouvement lycéen et étudiant : blocus des lycées, revendications sur les moyens de l'éducation, réponse du gouvernement. Quatre lectures ici : la chronique « Version des Lycéens » (le fil jour après jour, écrit du point de vue des élèves, chapitres transverses en fin de fil), la « Version du gouvernement », les « Faits multisources » (les seules informations corroborées par plusieurs médias indépendants) et la « Chronologie résumée » des jalons.",
   "note": "Badge ✅ vérifié : information corroborée par au moins deux médias indépendants. Badge ⚠️ non vérifié : une seule source à ce stade — une piste, pas un fait. Les déclarations sont attribuées à leurs auteurs, jamais reformulées.",
@@ -19,6 +19,19 @@
     "Mercredi 7 octobre (lendemain de l'acte III) : cours perturbés dans 459 lycées ; usage des grenades assourdissantes suspendu ; le policier auteur du tir tendu au visage d un élève est mis en examen ; à Lens, la mère du lycéen amputé annonce porter plainte ; Laurent Nuñez juge « excessif » de parler de répression policière."
   ],
   "version_gouvernement": [
+    {
+      "id": "amy5otdrz-b97g",
+      "date": "27/12/2026",
+      "titre": "Le Hezbollah confirme la mort de son chef militaire dans une frappe israélienne au sud de Beyrouth et annonce lever le …",
+      "texte": "Le Hezbollah a confirmé dimanche la mort de son chef militaire dans une frappe israélienne au sud de Beyrouth, la première aussi près de la capitale libanaise depuis l'arrivée au pouvoir du Premier m…",
+      "source": "Le Figaro / BFMTV",
+      "sources": [
+        "Le Figaro",
+        "BFMTV"
+      ],
+      "url": "https://www.bfmtv.com/international/moyen-orient/israel/video-le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-israelienne-au-sud-de-beyrouth-et-annonce-lever-le-blocage-de-l-aeroport_VN-202612270037.html",
+      "verifie": true
+    },
     {
       "id": "amxw8e3d5-8twr",
       "date": "20/12/2026",
