@@ -269,6 +269,46 @@
         "https://www.radiofrance.fr/francemusique/rss"
       ],
       "ligne": "musique classique, jazz et création, radio publique"
+    },
+    {
+      "id": "medical-xpress",
+      "nom": "Medical Xpress",
+      "emoji": "🩺",
+      "categorie": "Sciences 🔬",
+      "ligne": "sante et medecine, recherche mondiale",
+      "flux": [
+        "https://medicalxpress.com/rss-feed/"
+      ]
+    },
+    {
+      "id": "tech-xplore",
+      "nom": "Tech Xplore",
+      "emoji": "⚙️",
+      "categorie": "Tech & numérique 💻",
+      "ligne": "technologie et gadgets, recherche",
+      "flux": [
+        "https://techxplore.com/rss-feed/"
+      ]
+    },
+    {
+      "id": "phys-org-espace",
+      "nom": "Phys.org — Espace",
+      "emoji": "🛰️",
+      "categorie": "Spatial 🚀",
+      "ligne": "astronomie et actualite spatiale",
+      "flux": [
+        "https://phys.org/rss-feed/space-news/"
+      ]
+    },
+    {
+      "id": "phys-org-terre",
+      "nom": "Phys.org — Terre",
+      "emoji": "🌍",
+      "categorie": "Écologie & climat 🌿",
+      "ligne": "terre, environnement et climat",
+      "flux": [
+        "https://phys.org/rss-feed/earth-news/"
+      ]
     }
   ]
 }
