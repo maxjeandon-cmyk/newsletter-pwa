@@ -1,17 +1,17 @@
 {
-  "date": "28/12/2026",
-  "heure": "11:17",
+  "date": "29/12/2026",
+  "heure": "00:10",
   "relevesOng": {
-    "rafraichis": 0,
+    "rafraichis": 9,
     "echecs": 1,
-    "publie": false
+    "publie": true
   },
   "lyceens": {
     "nouvelles": 0,
     "fusionnees": 0,
-    "moissonnes": 2,
-    "total": 14,
-    "publie": false
+    "moissonnes": 4,
+    "total": 13,
+    "publie": true
   },
   "etudiants": {
     "items": 0,
@@ -24,12 +24,12 @@
     {
       "nom": "validate-latest.js",
       "ok": true,
-      "detail": "\n[Cohérence]\n  ✅ date dans le HTML — recherche de « 25/12/2026 »\n\n48/48 contrôles passés (format 14 chapitres)\nÉdition conforme — publication validée. 🌱\n\nToutes les éditions récentes sont conformes. 🌱"
+      "detail": "\n[Cohérence]\n  ✅ date dans le HTML — recherche de « 26/12/2026 »\n\n48/48 contrôles passés (format 14 chapitres)\nÉdition conforme — publication validée. 🌱\n\nToutes les éditions récentes sont conformes. 🌱"
     },
     {
       "nom": "check-site.js",
       "ok": true,
-      "detail": "=== check-site ===\nℹ️  latest.json : 92 édition(s), plus récente 2026-12-27\nℹ️  édition 2026-12-27 : JSON OK, HTML 95723 octets, structure OK\nℹ️  site public joignable (1461 octets)\n\nSite et édition conformes. 🌱"
+      "detail": "=== check-site ===\nℹ️  latest.json : 93 édition(s), plus récente 2026-12-29\nℹ️  édition 2026-12-29 : JSON OK, HTML 88295 octets, structure OK\nℹ️  site public joignable (1461 octets)\n\nSite et édition conformes. 🌱"
     },
     {
       "nom": "sonde notifications",
@@ -38,13 +38,13 @@
     },
     {
       "nom": "ong-releve.js",
-      "ok": false,
-      "detail": "0 rafraîchi(s), 1 échec(s) — relevé précédent conservé pour les sites muets"
+      "ok": true,
+      "detail": "9 rafraîchi(s), 1 échec(s) — relevé précédent conservé pour les sites muets"
     },
     {
       "nom": "lyceens.js",
       "ok": true,
-      "detail": "0 nouvelle(s) info, 0 fusionnée(s) sur 2 moissonnée(s) — 14 au total"
+      "detail": "0 nouvelle(s) info, 0 fusionnée(s) sur 4 moissonnée(s) — 13 au total"
     },
     {
       "nom": "etudiants.js",
