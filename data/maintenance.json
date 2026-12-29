@@ -1,17 +1,17 @@
 {
   "date": "29/12/2026",
-  "heure": "10:51",
+  "heure": "21:48",
   "relevesOng": {
     "rafraichis": 0,
     "echecs": 1,
     "publie": false
   },
   "lyceens": {
-    "nouvelles": 1,
-    "fusionnees": 0,
-    "moissonnes": 7,
+    "nouvelles": 0,
+    "fusionnees": 1,
+    "moissonnes": 3,
     "total": 14,
-    "publie": true
+    "publie": false
   },
   "etudiants": {
     "items": 0,
@@ -44,7 +44,7 @@
     {
       "nom": "lyceens.js",
       "ok": true,
-      "detail": "1 nouvelle(s) info, 0 fusionnée(s) sur 7 moissonnée(s) — 14 au total"
+      "detail": "0 nouvelle(s) info, 1 fusionnée(s) sur 3 moissonnée(s) — 14 au total"
     },
     {
       "nom": "etudiants.js",
