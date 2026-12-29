@@ -1,0 +1,42 @@
+{
+  "semaine": "2026-S53",
+  "lundi": "2026-12-28",
+  "html": "editions/semaines/2026-S53.html",
+  "jours": [
+    {
+      "jour": "lundi",
+      "date": "2026-12-28",
+      "essentiel": null
+    },
+    {
+      "jour": "mardi",
+      "date": "2026-12-29",
+      "essentiel": "Mardi 29 d\u00e9cembre, l'\u00e9dition revient d'abord sur Cuba : les \u00c9tats-Unis ont men\u00e9 une frappe de pr\u00e9cision contre des cibles militaires dans la nuit du 27 au 28, premi\u00e8re attaque contre La Havane depuis 1961, Donald Trump a prononc\u00e9 un discours \u00e0 la Maison Blanche, l'ONU appelle \u00e0 un cessez-le-feu et le Congr\u00e8s s'appr\u00eate \u00e0 voter un embargo total \u00e0 partir du 1er janvier. En France, Emmanuel Macron a d\u00e9ploy\u00e9 une action militaire men\u00e9e en violation du droit international sur Cuba, la classe politique s'agrippe d\u00e9j\u00e0 \u00e0 la pr\u00e9sidentielle des 11 et 25 avril 2027, et le PCF et LFI appellent \u00e0 un rassemblement place de la R\u00e9publique. En Ukraine, une frappe russe a tu\u00e9 quatre personnes \u00e0 Barvinkove (r\u00e9gion de Kharkiv) et Volodymyr Zelensky propose de prolonger la tr\u00eave au 7 janvier, tandis que Ky\u00efv et ses alli\u00e9s redoutent une offensive russe pour le Nouvel An. C\u00f4t\u00e9 intelligence artificielle, OpenAI rend gratuite la formule compl\u00e8te de la conjecture de Birch et Swinnerton-Dyer et une \u00e9tude publi\u00e9e dans Science montre des chatbots moins empathiques qu'avertis, abandonn\u00e9s dans 83 % des conversations. C\u00f4t\u00e9 spatial, la semaine aura \u00e9t\u00e9 marqu\u00e9e par la double r\u00e9cup\u00e9ration de la Starship de SpaceX (booster et vaisseau le 22 d\u00e9cembre) et par les r\u00e9parations de la panne de refroidissement de la Station spatiale internationale. C\u00f4t\u00e9 \u00e9conomie, les Bourses mondiales restent calmes apr\u00e8s le tremblement de terre et le PIB fran\u00e7ais recule de 0,2 % au troisi\u00e8me trimestre, tandis que le moral des Fran\u00e7ais repart \u00e0 la hausse. Kylian Mbapp\u00e9 a \u00e9t\u00e9 \u00e9lu meilleur joueur de l'ann\u00e9e aux Globe Soccer Awards devant Cristiano Ronaldo, les Jets ont corrig\u00e9 les Broncos (34-0) et Arte propose un rendez-vous analytique de 28 minutes sur la crise cubaine. Bonne lecture de l'\u00e9dition compl\u00e8te sur diyeah24.fr."
+    },
+    {
+      "jour": "mercredi",
+      "date": "2026-12-30",
+      "essentiel": null
+    },
+    {
+      "jour": "jeudi",
+      "date": "2026-12-31",
+      "essentiel": null
+    },
+    {
+      "jour": "vendredi",
+      "date": "2027-01-01",
+      "essentiel": null
+    },
+    {
+      "jour": "samedi",
+      "date": "2027-01-02",
+      "essentiel": null
+    },
+    {
+      "jour": "dimanche",
+      "date": "2027-01-03",
+      "essentiel": null
+    }
+  ]
+}

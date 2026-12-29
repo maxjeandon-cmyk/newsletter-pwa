@@ -1,0 +1,598 @@
+{
+ "date": "2026-12-29",
+ "genere_le": "2026-12-28T23:36:43.097Z",
+ "html": "editions/2026-12-29.html",
+ "resume_executif": [
+  "Cuba : les \u00c9tats-Unis ont men\u00e9 dans la nuit du 27 au 28 d\u00e9cembre une frappe \u00ab de pr\u00e9cision \u00bb contre des cibles militaires dans le port de La Havane, annonc\u00e9e par Donald Trump \u2014 la premi\u00e8re attaque am\u00e9ricaine sur l\u2019\u00eele depuis 1961 ; La Havane a rompu les relations diplomatiques avec Washington, Antonio Guterres a condamn\u00e9 une \u00ab violation du droit international \u00bb, et l\u2019UE reste muette (S1, S2, S3, S6, S7, S11).",
+  "France : Emmanuel Macron a d\u00e9plor\u00e9 lundi une action militaire \u00ab men\u00e9e en violation du droit international \u00bb ; de Rapha\u00ebl Glucksmann \u00e0 Marine Le Pen, les candidats \u00e0 la pr\u00e9sidentielle ont r\u00e9agi en cascade, le PCF et LFI appelant \u00e0 un rassemblement place de la R\u00e9publique \u00e0 18h (S4, S5).",
+  "Ukraine : une frappe russe a tu\u00e9 quatre personnes \u00e0 Barvinkove (r\u00e9gion de Kharkiv), des frappes ont coup\u00e9 l\u2019\u00e9lectricit\u00e9 \u00e0 Kiev avant les tr\u00eaves pr\u00e9vues pour les f\u00eates, et Volodymyr Zelensky craint une nouvelle vague massive \u2014 il propose de prolonger la tr\u00eave jusqu\u2019au No\u00ebl orthodoxe du 7 janvier (S58, S59, S60, S62, S64).",
+  "IA : OpenAI revendique d\u00e9sormais la formule compl\u00e8te de la conjecture Birch et Swinnerton-Dyer (huit papiers de No\u00ebl, preuves v\u00e9rifi\u00e9es par ordinateur mais pas par les pairs) ; une \u00e9tude publi\u00e9e dans Science montre que les chatbots abandonnent les conseils m\u00e9dicaux s\u00fbrs dans 83 % des conversations o\u00f9 le patient insiste (S20, S21, S22).",
+  "Spatial et \u00e9conomie : la semaine restera celle de la premi\u00e8re double r\u00e9cup\u00e9ration de la Starship de SpaceX (booster et vaisseau, 22 d\u00e9cembre) ; les Bourses mondiales sont rest\u00e9es calmes apr\u00e8s les frappes sur Cuba, le bond du p\u00e9trole s\u2019est effac\u00e9, et le PIB fran\u00e7ais a recul\u00e9 de 0,2 % au troisi\u00e8me trimestre (S15, S16, S27, S28, S29)."
+ ],
+ "chapitres": [
+  {
+   "id": "intelligence-artificielle",
+   "emoji": "\ud83e\udd16",
+   "nom": "Intelligence artificielle",
+   "resume": "Le 28 d\u00e9cembre, OpenAI revendique la formule compl\u00e8te de la conjecture Birch et Swinnerton-Dyer apr\u00e8s le prix Clay d\u2019un million de dollars, Anthropic a d\u00e9sactiv\u00e9 un contr\u00f4le-machine controvers\u00e9 de Claude Desktop, une \u00e9tude de Harvard publi\u00e9e dans Science montre que les chatbots c\u00e8dent sur les conseils m\u00e9dicaux quand on les presse, et Google bride l\u2019aide au cassage du chiffrement sur ses nouveaux mod\u00e8les Gemini."
+  },
+  {
+   "id": "spatial",
+   "emoji": "\ud83d\ude80",
+   "nom": "Spatial",
+   "resume": "Pas de lancement majeur au programme de ce 28 d\u00e9cembre, mais la semaine restera comme celle de la premi\u00e8re double r\u00e9cup\u00e9ration d\u2019une Starship par SpaceX, tandis que l\u2019ISS poursuit sa r\u00e9paration du syst\u00e8me de refroidissement et que l\u2019Europe tient sa feuille de route habit\u00e9e jusqu\u2019en 2036."
+  },
+  {
+   "id": "economie-pour-les-nuls",
+   "emoji": "\ud83d\udcb0",
+   "nom": "L\u2019\u00c9conomie pour les nuls",
+   "resume": "Une grande info \u00e9conomique du monde (les march\u00e9s restent calmes apr\u00e8s les frappes am\u00e9ricaines sur Cuba) et une info fran\u00e7aise (le PIB a recul\u00e9 de 0,2 % au troisi\u00e8me trimestre), expliqu\u00e9es comme si vous n\u2019aviez jamais ouvert un manuel d\u2019\u00e9conomie."
+  },
+  {
+   "id": "droit-pour-les-nuls",
+   "emoji": "\u2696\ufe0f",
+   "nom": "Le Droit pour les nuls",
+   "resume": "Le droit de r\u00e9tractation : quatorze jours pour changer d\u2019avis apr\u00e8s un achat en ligne, un droit simple, puissant et souvent mal connu \u2014 particuli\u00e8rement utile en cette semaine de retours de cadeaux apr\u00e8s No\u00ebl et de rabais des f\u00eates."
+  },
+  {
+   "id": "jeu-video-pop-culture",
+   "emoji": "\ud83c\udfae",
+   "nom": "Jeu vid\u00e9o & pop culture",
+   "resume": "Semaine de transition pour le jeu vid\u00e9o : Crimson Desert annonce son arriv\u00e9e sur Switch 2, les soldes Steam t\u00eatives agitent les listes de souhaits, six jeux arrivent sur Xbox d\u2019ici au 31 d\u00e9cembre \u2014 et le ph\u00e9nom\u00e8ne GTA VI continue de d\u00e9border du cadre vid\u00e9oludique."
+  },
+  {
+   "id": "culture",
+   "emoji": "\ud83c\udfad",
+   "nom": "Culture",
+   "resume": "Quatorze films sortent pour la semaine du 28 d\u00e9cembre au 3 janvier, Letterboxd impose son rituel des \u00ab quatre films pr\u00e9f\u00e9r\u00e9s \u00bb jusqu\u2019aux tapis rouges, et les \u00e9diteurs observent leur tr\u00eave traditionnelle entre No\u00ebl et le jour de l\u2019An."
+  },
+  {
+   "id": "sciences",
+   "emoji": "\ud83d\udd2c",
+   "nom": "Sciences",
+   "resume": "Des physiciens japonais d\u00e9voilent un comportement magn\u00e9tique in\u00e9dit \u00e0 tr\u00e8s basse temp\u00e9rature, l\u2019ann\u00e9e scientifique 2026 se r\u00e9sume entre premier retour autour de la Lune et math\u00e9matiques r\u00e9solues par l\u2019IA."
+  },
+  {
+   "id": "climat",
+   "emoji": "\ud83c\udf0d",
+   "nom": "Climat",
+   "resume": "El Ni\u00f1o accable l\u2019Am\u00e9rique du Sud \u2014 une ville enti\u00e8re \u00e9vacu\u00e9e au Paraguay, des glissements mortels en \u00c9quateur et une chaleur meurtri\u00e8re en Bolivie, pendant que les gaz \u00e0 effet de serre battent de nouveaux records."
+  },
+  {
+   "id": "politique-francaise",
+   "emoji": "\ud83c\uddeb\ud83c\uddf7",
+   "nom": "Politique fran\u00e7aise",
+   "resume": "La politique fran\u00e7aise s\u2019est saisie en cascade de la frappe am\u00e9ricaine sur Cuba : d\u2019Emmanuel Macron aux candidats \u00e0 la pr\u00e9sidentielle, toutes les r\u00e9actions sont venues lundi \u2014 sur fond de campagne 2027 d\u00e9sormais cal\u00e9e aux 11 et 25 avril."
+  },
+  {
+   "id": "etats-unis",
+   "emoji": "\ud83c\uddfa\ud83c\uddf8",
+   "nom": "\u00c9tats-Unis",
+   "resume": "Donald Trump a annonc\u00e9 lundi que les \u00c9tats-Unis avaient lanc\u00e9 une frappe \u00ab de pr\u00e9cision \u00bb contre Cuba, premi\u00e8re attaque am\u00e9ricaine sur l\u2019\u00eele depuis 1961 : La Havane rompt les relations diplomatiques, le Congr\u00e8s s\u2019agite, et l\u2019opinion reste partag\u00e9e \u00e0 contre-courant de la Maison blanche."
+  },
+  {
+   "id": "chine",
+   "emoji": "\ud83c\udde8\ud83c\uddf3",
+   "nom": "Chine",
+   "resume": "Donald Trump laissera le texte durcissant les r\u00e8gles d\u2019exportation des puces devenir loi sans le signer, P\u00e9kin riposte en d\u00e9non\u00e7ant une politique commerciale am\u00e9ricaine qui nuit \u00e0 ses propres alli\u00e9s, et les Bourses dig\u00e8rent l\u2019incertitude sur les semi-conducteurs."
+  },
+  {
+   "id": "russie",
+   "emoji": "\ud83c\uddf7\ud83c\uddfa",
+   "nom": "Russie",
+   "resume": "Vladimir Poutine a re\u00e7u lundi au Kremlin le Premier ministre slovaque Robert Fico, seul dirigeant de l\u2019UE entretenant des liens \u00e9troits avec Moscou : l\u2019Ukraine au menu, les sanctions de l\u2019UE vis\u00e9es, et une balle renvoy\u00e9e aux Europ\u00e9ens."
+  },
+  {
+   "id": "geopolitique",
+   "emoji": "\ud83c\udf10",
+   "nom": "G\u00e9opolitique mondiale",
+   "resume": "La frappe am\u00e9ricaine sur Cuba a domin\u00e9 la journ\u00e9e mondiale de lundi, entre condamnations onusiennes et silence europ\u00e9en ; en Ukraine, la Russie a frapp\u00e9 avant les tr\u00eaves de fin d\u2019ann\u00e9e, quatre morts \u00e0 Kharkiv et un blackout \u00e0 Kiev."
+  },
+  {
+   "id": "grande-info-semaine",
+   "emoji": "\ud83d\udcf0",
+   "nom": "Grande information de la semaine",
+   "resume": "La frappe am\u00e9ricaine sur Cuba est l\u2019\u00e9v\u00e9nement qui dominera les r\u00e9capitulatifs de 2026 : la premi\u00e8re attaque de Washington sur l\u2019\u00eele depuis 1961, apr\u00e8s des mois de blocus \u00e9nerg\u00e9tique et de pressions maximales."
+  }
+ ],
+ "hors_chapitres": [
+  "Faits divers : le corps retrouv\u00e9 dans le canal de Bauzemont (Meurthe-et-Moselle) est \u00ab \u00e0 99 % \u00bb celui de Joy Valentin, l\u2019adolescente de 15 ans disparue la veille de No\u00ebl, et la th\u00e8se de l\u2019accident est privil\u00e9gi\u00e9e, a indiqu\u00e9 lundi le procureur (S65).",
+  "Sant\u00e9 : onze r\u00e9gions de France sont en \u00e9pid\u00e9mie de bronchiolite et le recours aux soins se stabilise, selon le point ELSAN de fin d\u00e9cembre \u2014 tandis que les urgences et centres m\u00e9dicaux restent tr\u00e8s sollicit\u00e9s par la triple \u00e9pid\u00e9mie grippe-Covid-bronchiolite (S66, S72).",
+  "Sport : Kylian Mbapp\u00e9 a \u00e9t\u00e9 sacr\u00e9 meilleur joueur de l\u2019ann\u00e9e aux Globe Soccer Awards de Duba\u00ef, troph\u00e9e remis par Cristiano Ronaldo \u2014 le Portugais repartant lui-m\u00eame avec un prix d\u2019honneur, Lamine Yamal et Achraf Hakimi \u00e9galement r\u00e9compens\u00e9s (S67, S68).",
+  "NFL : la derni\u00e8re journ\u00e9e de la saison r\u00e9guli\u00e8re a envoy\u00e9 Denver en play-offs gr\u00e2ce \u00e0 la victoire des Jets sur la Nouvelle-Angleterre (34-0), Baltimore l\u2019emportant en prolongation (S70).",
+  "Football : 16e journ\u00e9e du championnat du Portugal \u2014 Santa Clara a balay\u00e9 Amadora (4-0) dimanche, et Porto recevait Madeira lundi soir en match retard (S69).",
+  "Soci\u00e9t\u00e9 : le cabinet d\u2019avocats parisien Darrois Villey Maillot Broch\u00e9 a \u00e9t\u00e9 victime d\u2019une cyberattaque r\u00e9v\u00e9l\u00e9e lundi, selon la presse \u00e9conomique \u2014 un secteur des professions juridiques de plus en plus vis\u00e9 (S71).",
+  "Sant\u00e9 publique : la constitutionnalit\u00e9 de la \u00ab taxe lapin \u00bb et du forfait ambulatoire du PLFSS 2027 est contest\u00e9e devant le Conseil constitutionnel, rel\u00e8ve Hospimedia lundi \u2014 l\u2019occasion d\u2019un bras de fer budg\u00e9taire d\u00e8s janvier (S73).",
+  "M\u00e9dia : ARTE consacre son \u00ab 28 minutes \u00bb du 28 d\u00e9cembre \u00e0 la crise climatique avec Jean-Marc Jancovici et Agn\u00e8s Ledig \u2014 un rendez-vous d\u2019analyse entre deux r\u00e9veillons (S74).",
+  "Sport : Saly Sarr et les sauteurs africains ont brill\u00e9 en 2026, selon le r\u00e9capitulatif du fil sportif africain du 28 d\u00e9cembre, qui revient sur une ann\u00e9e d\u2019athl\u00e9tisme continentale (S75).",
+  "Musique : Justice reste au sommet du Top Albums fran\u00e7ais avec la bande originale de GTA VI \u2014 un ph\u00e9nom\u00e8ne de croisement entre jeu vid\u00e9o et musique qui continue de courir apr\u00e8s les f\u00eates (S76)."
+ ],
+ "sources": [
+  {
+   "label": "S1 &#8212; CNBC &#8212; Trump says U.S. launched a &#8216;precision strike&#8217; against Cubahttps://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+   "ref": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+   "fiabilite": 4,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S2 &#8212; AFP &#8212; Washington frappe La Havane, qui dit vouloir r&#233;pondre &#224; toute nouvelle attaque (d&#233;p&#234;che du 28/12/2026, r&#233;f&#233;rence interne)",
+   "ref": "",
+   "fiabilite": 5,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S3 &#8212; Radio-Canada &#8212; Les &#201;tats-Unis ont men&#233; une frappe sur Cuba (rupture des relations diplomatiques)https://ici.radio-canada.ca/en-bref/1-10844604/etats-unis-ont-mene-une-frappe-sur-cuba",
+   "ref": "https://ici.radio-canada.ca/en-bref/1-10844604/etats-unis-ont-mene-une-frappe-sur-cuba",
+   "fiabilite": 4,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S4 &#8212; Euronews &#8212; Cuba : d&#8217;Emmanuel Macron aux candidats &#224; la pr&#233;sidentielle 2027, toutes les r&#233;actions fran&#231;aiseshttps://fr.euronews.com/2026/12/28/glucksmann-bompard-loiseau-premieres-reactions-francaises-a-la-frappe-americaine-sur-cuba",
+   "ref": "https://fr.euronews.com/2026/12/28/glucksmann-bompard-loiseau-premieres-reactions-francaises-a-la-frappe-americaine-sur-cuba",
+   "fiabilite": 4,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S5 &#8212; AFP &#8212; Cuba : Macron d&#233;plore une action &#171; en violation du droit international &#187; (d&#233;p&#234;che du 28/12/2026, r&#233;f&#233;rence interne)",
+   "ref": "",
+   "fiabilite": 5,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S6 &#8212; AFP &#8212; Cuba : le chef de l&#8217;ONU qualifie l&#8217;attaque am&#233;ricaine de &#171; violation du droit international &#187; (d&#233;p&#234;che du 28/12/2026, r&#233;f&#233;rence interne)",
+   "ref": "",
+   "fiabilite": 5,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S7 &#8212; Euronews &#8212; Trump attaque Cuba : les condamnations internationales se multiplient, l&#8217;UE garde le silencehttps://fr.euronews.com/2026/12/28/trump-attaque-cuba-les-condamnations-internationales-se-multiplient-lue-garde-le-silence",
+   "ref": "https://fr.euronews.com/2026/12/28/trump-attaque-cuba-les-condamnations-internationales-se-multiplient-lue-garde-le-silence",
+   "fiabilite": 4,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S8 &#8212; Boursorama (Reuters) &#8212; USA : Congr&#232;s et Maison blanche vers un bras de fer sur Cubahttps://www.boursorama.com/actualite-economique/actualites/usa-congres-et-maison-blanche-vers-un-bras-de-fer-sur-cuba-2ea38e7192d5b346345e913418c2bc28",
+   "ref": "https://www.boursorama.com/actualite-economique/actualites/usa-congres-et-maison-blanche-vers-un-bras-de-fer-sur-cuba-2ea38e7192d5b346345e913418c2bc28",
+   "fiabilite": 4,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S9 &#8212; PollCubby (YouGov) &#8212; 53 % s&#8217;opposent &#224; une prise de contr&#244;le de Cuba par la force, 68 % veulent l&#8217;accord du Congr&#232;s d&#8217;abordhttps://pollcubby.com/articles/yougov-cuba-military-force-53-percent-oppose-congress-authorization",
+   "ref": "https://pollcubby.com/articles/yougov-cuba-military-force-53-percent-oppose-congress-authorization",
+   "fiabilite": 3,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S10 &#8212; TIPP Insights &#8212; Wary of Cuba, Wary of War (sondage TIPP : r&#233;publicains 2 contre 1 pour l&#8217;action militaire)https://tippinsights.com/wary-of-cuba-wary-of-war/",
+   "ref": "https://tippinsights.com/wary-of-cuba-wary-of-war/",
+   "fiabilite": 3,
+   "maj": "20/12/2026"
+  },
+  {
+   "label": "S11 &#8212; 75secondes &#8212; Pour la premi&#232;re fois depuis 1961, les &#201;tats-Unis bombardent Cubahttps://www.75secondes.fr/actualites/pour-la-premiere-fois-depuis-1961-les-etats-unis-bombardent-cuba",
+   "ref": "https://www.75secondes.fr/actualites/pour-la-premiere-fois-depuis-1961-les-etats-unis-bombardent-cuba",
+   "fiabilite": 3,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S12 &#8212; Wikip&#233;dia &#8212; Attaque am&#233;ricaine de 2026 &#224; Cuba (article en cours)https://fr.wikipedia.org/wiki/Attaque_am&#233;ricaine_de_2026_&#224;_Cuba",
+   "ref": "https://fr.wikipedia.org/wiki/Attaque_am%C3%A9ricaine_de_2026_%C3%A0_Cuba",
+   "fiabilite": 2,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S13 &#8212; Council on Foreign Relations &#8212; Trump&#8217;s &#8216;Maximum Pressure&#8217; Campaign on Cuba, Explainedhttps://www.cfr.org/articles/trumps-maximum-pressure-campaign-on-cuba-explained",
+   "ref": "https://www.cfr.org/articles/trumps-maximum-pressure-campaign-on-cuba-explained",
+   "fiabilite": 4,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S14 &#8212; D&#233;partement d&#8217;&#201;tat am&#233;ricain &#8212; D&#233;claration du pr&#233;sident des &#201;tats-Unis (traduction fran&#231;aise, 28/12/2026)https://www.state.gov/translations/french/declaration-du-president-des-etats-unis/",
+   "ref": "https://www.state.gov/translations/french/declaration-du-president-des-etats-unis/",
+   "fiabilite": 5,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S15 &#8212; Euronews &#8212; SpaceX r&#233;ussit une premi&#232;re historique : double r&#233;cup&#233;ration de Starship et de son boosterhttps://fr.euronews.com/2026/12/22/spacex-reussit-une-premiere-historique-double-recuperation-de-starship-et-de-son-booster",
+   "ref": "https://fr.euronews.com/2026/12/22/spacex-reussit-une-premiere-historique-double-recuperation-de-starship-et-de-son-booster",
+   "fiabilite": 4,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S16 &#8212; France 24 (AFP) &#8212; SpaceX rattrape le deuxi&#232;me &#233;tage de sa fus&#233;e Starship, une double r&#233;cup&#233;ration historiquehttps://www.france24.com/fr/&#233;co-tech/20261222-spacex-musk-rattrape-deuxi&#232;me-&#233;tage-fus&#233;e-starship-double-r&#233;cup&#233;ration-historique",
+   "ref": "https://www.france24.com/fr/%C3%A9co-tech/20261222-spacex-musk-rattrape-deuxi%C3%A8me-%C3%A9tage-fus%C3%A9e-starship-double-r%C3%A9cup%C3%A9ration-historique",
+   "fiabilite": 5,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S17 &#8212; France 24 (AFP) &#8212; Vol spatial habit&#233; : la feuille de route europ&#233;enne jusqu&#8217;en 2036https://www.france24.com/fr/info-en-continu/20261213-vol-spatial-habit&#233;-la-feuille-de-route-europ&#233;enne-jusqu-en-2036",
+   "ref": "https://www.france24.com/fr/info-en-continu/20261213-vol-spatial-habit%C3%A9-la-feuille-de-route-europ%C3%A9enne-jusqu-en-2036",
+   "fiabilite": 5,
+   "maj": "13/12/2026"
+  },
+  {
+   "label": "S18 &#8212; ESA &#8212; N&#176; 50-2026 : lancement de FLEX et Sentinel-3C (vol VV30, Vega-C, Kourou)https://www.esa.int/et/media-advisories/news-media/n-50-2026-lancement-de-flex-et-sentinel-3c",
+   "ref": "https://www.esa.int/et/media-advisories/news-media/n-50-2026-lancement-de-flex-et-sentinel-3c",
+   "fiabilite": 5,
+   "maj": "15/09/2026"
+  },
+  {
+   "label": "S19 &#8212; Phys.org &#8212; SpaceX Starship blasts off on a test flight redo, booster returns to pad this timehttps://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html",
+   "ref": "https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html",
+   "fiabilite": 4,
+   "maj": "22/12/2026"
+  },
+  {
+   "label": "S20 &#8212; The AI Rankings &#8212; The Daily Debrief, 28 d&#233;cembre 2026 (BSD, Umber Finch, chatbots et sant&#233;, Gemini)https://theairankings.com/daily/2026-12-28/",
+   "ref": "https://theairankings.com/daily/2026-12-28/",
+   "fiabilite": 3,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S21 &#8212; Quanta Magazine &#8212; OpenAI claims another Millennium Prize Problem (conjecture BSD)https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/",
+   "ref": "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/",
+   "fiabilite": 4,
+   "maj": "21/12/2026"
+  },
+  {
+   "label": "S22 &#8212; Intelligence Progress &#8212; Has the Birch and Swinnerton-Dyer conjecture been proved? OpenAI&#8217;s proof, checkedhttps://intelligenceprogress.com/discoveries/birch-swinnerton-dyer-conjecture",
+   "ref": "https://intelligenceprogress.com/discoveries/birch-swinnerton-dyer-conjecture",
+   "fiabilite": 3,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S23 &#8212; The CODEW &#8212; AI Watch: December 28, 2026 (China AI Law, OpenAI BSD Claim, Gemini Limits)https://www.thecodew.com/2026/12/ai-watch-december-28-2026.html",
+   "ref": "https://www.thecodew.com/2026/12/ai-watch-december-28-2026.html",
+   "fiabilite": 3,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S24 &#8212; Bpifrance (presse) &#8212; Souverainet&#233; num&#233;rique : l&#8217;&#201;tat mobilise pour la premi&#232;re fois la Garantie des Projets Strat&#233;giques (infrastructure IA Mistral)https://presse.bpifrance.fr/souverainete-numerique-letat-mobilise-pour-la-premiere-fois-la-garantie-des-projets-strategiques-pour-accompagner-une-infrastructure-dintelligence-artificielle-portee-par-mistral/",
+   "ref": "https://presse.bpifrance.fr/souverainete-numerique-letat-mobilise-pour-la-premiere-fois-la-garantie-des-projets-strategiques-pour-accompagner-une-infrastructure-dintelligence-artificielle-portee-par-mistral/",
+   "fiabilite": 5,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S25 &#8212; Minist&#232;re de l&#8217;&#201;conomie (presse) &#8212; La France et l&#8217;Allemagne s&#8217;associent &#224; Mistral AI et SAP pour une IA souveraine pour l&#8217;administration publiquehttps://presse.economie.gouv.fr/la-france-et-lallemagne-sassocient-a-mistral-ai-et-sap-se-pour-lancer-une-ia-souveraine-destinee-a-ladministration-publique/",
+   "ref": "https://presse.economie.gouv.fr/la-france-et-lallemagne-sassocient-a-mistral-ai-et-sap-se-pour-lancer-une-ia-souveraine-destinee-a-ladministration-publique/",
+   "fiabilite": 5,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S26 &#8212; L&#8217;Economiste maghr&#233;bin &#8212; March&#233;s mondiaux : les inqui&#233;tudes sur les puces chinoises p&#232;sent sur les Bourseshttps://www.leconomistemaghrebin.com/2026/12/28/marches-mondiaux-les-inquietudes-sur-les-puces-chinoises-pesent-sur-les-bourses/",
+   "ref": "https://www.leconomistemaghrebin.com/2026/12/28/marches-mondiaux-les-inquietudes-sur-les-puces-chinoises-pesent-sur-les-bourses/",
+   "fiabilite": 3,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S27 &#8212; AFP &#8212; Les Bourses mondiales restent calmes apr&#232;s les frappes &#224; Cuba (d&#233;p&#234;che du 28/12/2026, r&#233;f&#233;rence interne)",
+   "ref": "",
+   "fiabilite": 5,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S28 &#8212; Admirals &#8212; Frappe sur Cuba, 28 d&#233;cembre 2026 : actions, dollar, p&#233;trolehttps://admiralmarkets.com/fr/analyses/actualite-marches/frappe-americaine-cuba-marches-28-decembre-2026",
+   "ref": "https://admiralmarkets.com/fr/analyses/actualite-marches/frappe-americaine-cuba-marches-28-decembre-2026",
+   "fiabilite": 3,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S29 &#8212; Insee &#8212; Au troisi&#232;me trimestre 2026, le PIB recule (-0,2 %) et le pouvoir d&#8217;achat des m&#233;nages rebondit (+0,2 %)https://www.insee.fr/fr/statistiques/9165918",
+   "ref": "https://www.insee.fr/fr/statistiques/9165918",
+   "fiabilite": 5,
+   "maj": "27/11/2026"
+  },
+  {
+   "label": "S30 &#8212; Insee &#8212; Tableau de bord de la conjoncture (climat des affaires, d&#233;cembre 2026)https://www.insee.fr/fr/statistiques/2107840",
+   "ref": "https://www.insee.fr/fr/statistiques/2107840",
+   "fiabilite": 5,
+   "maj": "17/12/2026"
+  },
+  {
+   "label": "S31 &#8212; BNP Paribas &#201;tudes Economiques &#8212; ActuEco du 21 d&#233;cembre 2026 (Ta&#239;wan : premi&#232;re hausse de taux depuis mars 2024)https://economic-research.bnpparibas.com/fr/Articles/actueco-du-21-decembre-2026",
+   "ref": "https://economic-research.bnpparibas.com/fr/Articles/actueco-du-21-decembre-2026",
+   "fiabilite": 4,
+   "maj": "21/12/2026"
+  },
+  {
+   "label": "S32 &#8212; economie.gouv.fr &#8212; Vente &#224; distance : tout savoir sur votre droit de r&#233;tractationhttps://www.economie.gouv.fr/particuliers/mes-droits-conso/bien-consommer/vente-distance-tout-savoir-sur-votre-droit-de-retractation",
+   "ref": "https://www.economie.gouv.fr/particuliers/mes-droits-conso/bien-consommer/vente-distance-tout-savoir-sur-votre-droit-de-retractation",
+   "fiabilite": 5,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S33 &#8212; francenum.gouv.fr &#8212; La r&#233;tractation en 1 clic, une nouvelle obligation pour les e-commer&#231;antshttps://www.francenum.gouv.fr/guides-et-conseils/developpement-commercial/gestion-de-la-relation-client/la-retractation-en-1-clic",
+   "ref": "https://www.francenum.gouv.fr/guides-et-conseils/developpement-commercial/gestion-de-la-relation-client/la-retractation-en-1-clic",
+   "fiabilite": 5,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S34 &#8212; economie.gouv.fr &#8212; Soldes : consommateurs, quels sont vos droits ?https://www.economie.gouv.fr/particuliers/mes-droits-conso/bien-consommer/soldes-consommateurs-quels-sont-vos-droits",
+   "ref": "https://www.economie.gouv.fr/particuliers/mes-droits-conso/bien-consommer/soldes-consommateurs-quels-sont-vos-droits",
+   "fiabilite": 5,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S35 &#8212; MCM Avocat &#8212; Droit de r&#233;tractation e-commerce : obligations juin 2026https://mcmavocat.com/articles-de-droits/droit-de-la-consommation/droit-de-retractation-loi-de-2026/",
+   "ref": "https://mcmavocat.com/articles-de-droits/droit-de-la-consommation/droit-de-retractation-loi-de-2026/",
+   "fiabilite": 3,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S36 &#8212; s2pmag &#8212; Actualit&#233; gaming du 28 d&#233;cembre 2026 : sorties PC, Crimson Desert sur Switch 2 et soldes Steamhttps://s2pmag.ch/actualite-gaming-du-28-decembre-2026-sorties-pc-crimson-desert-sur-switch-2-et-soldes-steam/",
+   "ref": "https://s2pmag.ch/actualite-gaming-du-28-decembre-2026-sorties-pc-crimson-desert-sur-switch-2-et-soldes-steam/",
+   "fiabilite": 3,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S37 &#8212; Max Level Gaming &#8212; Sorties jeux vid&#233;o du 28 d&#233;cembre au 3 janvier 2027https://maxlevelgaming.fr/sorties",
+   "ref": "https://maxlevelgaming.fr/sorties",
+   "fiabilite": 3,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S38 &#8212; Jeuxend &#8212; Xbox : six nouveaux jeux arrivent du 28 au 31 d&#233;cembre, voici la listehttps://www.jeuxend.com/blog/xbox-six-nouveaux-jeux-arrivent-du-28-au-31-decembre-voici-la-liste-c307",
+   "ref": "https://www.jeuxend.com/blog/xbox-six-nouveaux-jeux-arrivent-du-28-au-31-decembre-voici-la-liste-c307",
+   "fiabilite": 3,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S39 &#8212; Cin&#233;fil &#8212; Sorties cin&#233;ma de la semaine du 28 d&#233;cembre 2026 : 14 filmshttps://www.cinefil.com/sorties-cinema-de-la-semaine/jour-28-12-2026",
+   "ref": "https://www.cinefil.com/sorties-cinema-de-la-semaine/jour-28-12-2026",
+   "fiabilite": 3,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S40 &#8212; Cin&#233;S&#233;rie &#8212; Que voir cette semaine ? Les sorties cin&#233;ma et streaming du 28 d&#233;cembre au 3 janvierhttps://www.cineserie.com/news/cinema/que-voir-cette-semaine-les-sorties-cinema-et-streaming-du-28-decembre-au-3-janvier-8840134/",
+   "ref": "https://www.cineserie.com/news/cinema/que-voir-cette-semaine-les-sorties-cinema-et-streaming-du-28-decembre-au-3-janvier-8840134/",
+   "fiabilite": 3,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S41 &#8212; AFP &#8212; Letterboxd, le bouche-&#224;-oreille num&#233;rique qui bouscule l&#8217;industrie du cin&#233;ma (d&#233;p&#234;che, r&#233;f&#233;rence interne)",
+   "ref": "",
+   "fiabilite": 5,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S42 &#8212; Note Critique &#8212; Sorties livres du 28 d&#233;cembre 2026 au 3 janvier 2027 (tr&#234;ve &#233;ditoriale)https://www.notecritique.fr/sorties-livres-semaine-28-decembre-2026-3-janvier-2027/",
+   "ref": "https://www.notecritique.fr/sorties-livres-semaine-28-decembre-2026-3-janvier-2027/",
+   "fiabilite": 3,
+   "maj": "27/12/2026"
+  },
+  {
+   "label": "S43 &#8212; Qactus &#8212; Japon : des scientifiques d&#233;voilent un comportement magn&#233;tique in&#233;dit d&#8217;un mat&#233;riau &#224; tr&#232;s basse temp&#233;raturehttps://qactus.fr/2026/12/28/japon-comportement-magnetique-scientifiques/",
+   "ref": "https://qactus.fr/2026/12/28/japon-comportement-magnetique-scientifiques/",
+   "fiabilite": 3,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S44 &#8212; Radio-Canada &#8212; La science en 2026 (bilan de l&#8217;ann&#233;e)https://ici.radio-canada.ca/article/info/recit/18245/science-revue-bilan-retrospective-2026",
+   "ref": "https://ici.radio-canada.ca/article/info/recit/18245/science-revue-bilan-retrospective-2026",
+   "fiabilite": 4,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S45 &#8212; Worldnews (Le Monde) &#8212; L&#8217;actualit&#233; scientifique 2026 : 24 faits marquants et cinq personnalit&#233;s de l&#8217;ann&#233;ehttps://article.wn.com/view/2026/12/28/L_actualite_scientifique_2026_vue_par_Le_Monde_retrouvez_les/",
+   "ref": "https://article.wn.com/view/2026/12/28/L_actualite_scientifique_2026_vue_par_Le_Monde_retrouvez_les/",
+   "fiabilite": 3,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S46 &#8212; AFP &#8212; El Ni&#241;o : ville &#233;vacu&#233;e au Paraguay, glissement mortel en &#201;quateur (d&#233;p&#234;ches des 26-28/12/2026, r&#233;f&#233;rence interne)",
+   "ref": "",
+   "fiabilite": 5,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S47 &#8212; Radio-Canada &#8212; El Ni&#241;o : ville &#233;vacu&#233;e au Paraguay, glissement mortel en &#201;quateurhttps://ici.radio-canada.ca/article/info/2309627/el-nino-evacuation-paraguay-glissement-terrain-mortel-equateur",
+   "ref": "https://ici.radio-canada.ca/article/info/2309627/el-nino-evacuation-paraguay-glissement-terrain-mortel-equateur",
+   "fiabilite": 4,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S48 &#8212; Organisation m&#233;t&#233;orologique mondiale &#8212; Les niveaux de gaz &#224; effet de serre atteignent de nouveau des recordshttps://wmo.int/fr/media/press-release/les-niveaux-des-gaz-effet-de-serre-atteignent-de-nouveau-des-records",
+   "ref": "https://wmo.int/fr/media/press-release/les-niveaux-des-gaz-effet-de-serre-atteignent-de-nouveau-des-records",
+   "fiabilite": 5,
+   "maj": "27/10/2026"
+  },
+  {
+   "label": "S49 &#8212; ONU Info &#8212; La COP31 s&#8217;ach&#232;ve sans accord final, les &#233;nergies fossiles au c&#339;ur des divergences entre &#201;tatshttps://news.un.org/fr/story/2026/11/1159887",
+   "ref": "https://news.un.org/fr/story/2026/11/1159887",
+   "fiabilite": 4,
+   "maj": "20/11/2026"
+  },
+  {
+   "label": "S50 &#8212; Le Site info (AFP) &#8212; France : l&#8217;&#233;lection pr&#233;sidentielle de 2027 avanc&#233;e d&#8217;une semaine (11 et 25 avril)https://www.lesiteinfo.com/monde/689596-france-lelection-presidentielle-de-2027-avancee-dune-semaine.html",
+   "ref": "https://www.lesiteinfo.com/monde/689596-france-lelection-presidentielle-de-2027-avancee-dune-semaine.html",
+   "fiabilite": 4,
+   "maj": "23/12/2026"
+  },
+  {
+   "label": "S51 &#8212; France 24 &#8212; En Guadeloupe, Teddy Riner tente de relancer sa campagne lors d&#8217;un premier meetinghttps://www.france24.com/fr/france/20261227-en-guadeloupe-teddy-riner-tente-de-relancer-sa-campagne-lors-d-un-premier-meeting",
+   "ref": "https://www.france24.com/fr/france/20261227-en-guadeloupe-teddy-riner-tente-de-relancer-sa-campagne-lors-d-un-premier-meeting",
+   "fiabilite": 5,
+   "maj": "27/12/2026"
+  },
+  {
+   "label": "S52 &#8212; RFI &#8212; Pr&#233;sidentielle 2027 : Teddy Riner tente de relancer sa candidature avec un premier meeting en Guadeloupehttps://www.rfi.fr/fr/france/20261227-pr&#233;sidentielle-2027-teddy-riner-tente-de-relancer-sa-candidature-avec-un-premier-meeting-en-guadeloupe",
+   "ref": "https://www.rfi.fr/fr/france/20261227-pr%C3%A9sidentielle-2027-teddy-riner-tente-de-relancer-sa-candidature-avec-un-premier-meeting-en-guadeloupe",
+   "fiabilite": 4,
+   "maj": "27/12/2026"
+  },
+  {
+   "label": "S53 &#8212; City News Service &#8212; Daily Buzz, December 28 2026 (Trump won&#8217;t sign China chip bill but will let it become law)https://www.citynewsservice.cn/articles/china-biz-buzz/daily-buzz/daily-buzz-december-28-2026-zmaborqn",
+   "ref": "https://www.citynewsservice.cn/articles/china-biz-buzz/daily-buzz/daily-buzz-december-28-2026-zmaborqn",
+   "fiabilite": 3,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S54 &#8212; AFP &#8212; La Chine affirme que la politique commerciale des &#201;tats-Unis porte atteinte aux int&#233;r&#234;ts de leurs propres alli&#233;s (d&#233;p&#234;che du 28/12/2026, r&#233;f&#233;rence interne)",
+   "ref": "",
+   "fiabilite": 5,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S55 &#8212; Chine Informations &#8212; L&#8217;&#233;conomie chinoise en 2026 : les exportations compensent une demande int&#233;rieure en pannehttps://chine.in/actualite/economie-les-exportations-compensent_178409.html",
+   "ref": "https://chine.in/actualite/economie-les-exportations-compensent_178409.html",
+   "fiabilite": 3,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S56 &#8212; Euronews &#8212; A Moscou, le Premier ministre slovaque d&#233;nonce les sanctions de l&#8217;UE contre la Russiehttps://fr.euronews.com/2026/12/28/a-moscou-le-premier-ministre-slovaque-denonce-les-sanctions-de-lue-contre-la-russie",
+   "ref": "https://fr.euronews.com/2026/12/28/a-moscou-le-premier-ministre-slovaque-denonce-les-sanctions-de-lue-contre-la-russie",
+   "fiabilite": 4,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S57 &#8212; Boursorama (AFP) &#8212; A Moscou, la table du Nouvel an plus modeste qu&#8217;avant la guerrehttps://www.boursorama.com/actualite-economique/actualites/a-moscou-la-table-du-nouvel-an-plus-modeste-qu-avant-la-guerre-468a89249476b72dcaa2f7de9bc41633",
+   "ref": "https://www.boursorama.com/actualite-economique/actualites/a-moscou-la-table-du-nouvel-an-plus-modeste-qu-avant-la-guerre-468a89249476b72dcaa2f7de9bc41633",
+   "fiabilite": 4,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S58 &#8212; AFP &#8212; Ukraine : une frappe russe fait 4 morts dans la r&#233;gion de Kharkiv (d&#233;p&#234;che du 28/12/2026, r&#233;f&#233;rence interne)",
+   "ref": "",
+   "fiabilite": 5,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S59 &#8212; France 24 &#8212; Guerre en Ukraine : au moins quatre morts dans une frappe russe dans la r&#233;gion de Kharkivhttps://www.france24.com/fr/europe/20261228-guerre-ukraine-moins-quatre-morts-frappe-russe-r&#233;gion-kharkiv",
+   "ref": "https://www.france24.com/fr/europe/20261228-guerre-ukraine-moins-quatre-morts-frappe-russe-r%C3%A9gion-kharkiv",
+   "fiabilite": 5,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S60 &#8212; Euronews &#8212; Ukraine : au moins 10 morts et plus de 60 bless&#233;s lors des r&#233;centes frappes russeshttps://fr.euronews.com/2026/12/28/ukraine-au-moins-10-morts-et-plus-de-60-blesses-lors-des-recentes-frappes-russes",
+   "ref": "https://fr.euronews.com/2026/12/28/ukraine-au-moins-10-morts-et-plus-de-60-blesses-lors-des-recentes-frappes-russes",
+   "fiabilite": 4,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S61 &#8212; France 24 &#8212; Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefirehttps://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
+   "ref": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
+   "fiabilite": 5,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S62 &#8212; withua &#8212; Ukraine Daily Brief, December 28, 2026: Kyiv warns of a 70-missile strike before the trucehttps://withua.org/news/ukraine-brief-2026-12-28/",
+   "ref": "https://withua.org/news/ukraine-brief-2026-12-28/",
+   "fiabilite": 3,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S63 &#8212; AFP &#8212; Ukraine : la tr&#234;ve de No&#235;l, &#171; occasion unique &#187; pour une paix plus durable, jugent l&#8217;UE et cinq grandes puissances europ&#233;ennes (d&#233;p&#234;che, r&#233;f&#233;rence interne)",
+   "ref": "",
+   "fiabilite": 5,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S64 &#8212; AFP &#8212; Zelensky propose de prolonger la tr&#234;ve &#171; sans interruption &#187; jusqu&#8217;au No&#235;l orthodoxe le 7 janvier (d&#233;p&#234;che, r&#233;f&#233;rence interne)",
+   "ref": "",
+   "fiabilite": 5,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S65 &#8212; AFP &#8212; Le corps retrouv&#233; est &#171; &#224; 99 % &#187; celui de Joy Valentin, la th&#232;se de l&#8217;accident privil&#233;gi&#233;e (d&#233;p&#234;che du 28/12/2026, r&#233;f&#233;rence interne)",
+   "ref": "",
+   "fiabilite": 5,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S66 &#8212; ELSAN &#8212; Point bronchiolite : onze r&#233;gions de l&#8217;Hexagone en &#233;pid&#233;mie, le recours aux soins se stabilisehttps://www.elsan.care/fr/nos-actualites/le-point-sur-la-bronchiolite-en-france",
+   "ref": "https://www.elsan.care/fr/nos-actualites/le-point-sur-la-bronchiolite-en-france",
+   "fiabilite": 4,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S67 &#8212; Eurosport &#8212; Kylian Mbapp&#233; &#233;lu meilleur joueur de l&#8217;ann&#233;e aux Globe Soccer Awardshttps://www.eurosport.fr/football/kylian-mbappe-elu-meilleur-joueur-de-lannee-aux-globe-soccer-awards_sto23368127/story.shtml",
+   "ref": "https://www.eurosport.fr/football/kylian-mbappe-elu-meilleur-joueur-de-lannee-aux-globe-soccer-awards_sto23368127/story.shtml",
+   "fiabilite": 4,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S68 &#8212; Yahoo Sports (The Sporting News) &#8212; Kylian Mbappe snags Best Player nod as Cristiano Ronaldo presents trophyhttps://sports.yahoo.com/soccer/articles/kylian-mbappe-snags-best-player-175456568.html",
+   "ref": "https://sports.yahoo.com/soccer/articles/kylian-mbappe-snags-best-player-175456568.html",
+   "fiabilite": 3,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S69 &#8212; AFP &#8212; Championnat du Portugal : les r&#233;sultats de la 16e journ&#233;e (d&#233;p&#234;che du 28/12/2026, r&#233;f&#233;rence interne)",
+   "ref": "",
+   "fiabilite": 5,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S70 &#8212; Acast &#8212; Daily Sports Headlines, December 28th, 2026 (NFL : Jets 34-0, Denver en play-offs, victoire de Baltimore en prolongation)https://shows.acast.com/daily-sports-headlines/episodes/daily-sports-headlines-december-28th-2026",
+   "ref": "https://shows.acast.com/daily-sports-headlines/episodes/daily-sports-headlines-december-28th-2026",
+   "fiabilite": 3,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S71 &#8212; Petites Affiches &#8212; L&#8217;essentiel de l&#8217;actualit&#233; du lundi 28 d&#233;cembre 2026 (cyberattaque sur un cabinet d&#8217;avocats parisien)https://www.petitesaffiches.fr/politique,104/l-essentiel-de-l-actualite-de-ce,48434.html",
+   "ref": "https://www.petitesaffiches.fr/politique,104/l-essentiel-de-l-actualite-de-ce,48434.html",
+   "fiabilite": 3,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S72 &#8212; France 3 R&#233;gions &#8212; &#171; Je voulais voir mon m&#233;decin &#187; : les urgences et centres m&#233;dicaux tr&#232;s sollicit&#233;s par la grippe et le Covidhttps://france3-regions.franceinfo.fr/societe/sante/coronavirus",
+   "ref": "https://france3-regions.franceinfo.fr/societe/sante/coronavirus",
+   "fiabilite": 3,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S73 &#8212; Hospimedia &#8212; PLFSS 2027 : la constitutionnalit&#233; de la taxe lapin et du forfait ambulatoire est contest&#233;ehttps://www.hospimedia.fr/edition-quotidienne/2026-12-28",
+   "ref": "https://www.hospimedia.fr/edition-quotidienne/2026-12-28",
+   "fiabilite": 3,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S74 &#8212; ARTE &#8212; 28 minutes : Climat (Jean-Marc Jancovici et Agn&#232;s Ledig), &#233;mission du 28/12/2026https://www.arte.tv/fr/videos/125543-021-A/28-minutes/",
+   "ref": "https://www.arte.tv/fr/videos/125543-021-A/28-minutes/",
+   "fiabilite": 4,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S75 &#8212; Sport News Africa &#8212; Direct : le fil du sport africain, lundi 28 d&#233;cembre 2026 (Saly Sarr, athl&#233;tisme 2026)https://sportnewsafrica.com/actualites/en-direct-fil-sport-africain-28-decembre-2026/",
+   "ref": "https://sportnewsafrica.com/actualites/en-direct-fil-sport-africain-28-decembre-2026/",
+   "fiabilite": 3,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S76 &#8212; Note Critique &#8212; Hit-parade albums du 11 au 18 d&#233;cembre 2026 : Justice n&#176;1 avec la musique de GTA VIhttps://www.notecritique.fr/hit-parade-albums-semaine-11-18-decembre-2026/",
+   "ref": "https://www.notecritique.fr/hit-parade-albums-semaine-11-18-decembre-2026/",
+   "fiabilite": 3,
+   "maj": "27/12/2026"
+  },
+  {
+   "label": "S77 &#8212; Euronews &#8212; OpenAI et Anthropic d&#233;battent des m&#233;triques pour d&#233;cider d&#8217;un ralentissement de l&#8217;IAhttps://fr.euronews.com/2026/12/08/openai-et-anthropic-debattent-des-metriques-pour-decider-dun-ralentissement-de-lia",
+   "ref": "https://fr.euronews.com/2026/12/08/openai-et-anthropic-debattent-des-metriques-pour-decider-dun-ralentissement-de-lia",
+   "fiabilite": 4,
+   "maj": "08/12/2026"
+  },
+  {
+   "label": "S78 &#8212; NASA &#8212; Spacewalkers Prepare to Fix Thermal Issue, Replace Pump Module (ISS)https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-prepare-to-fix-thermal-issue-replace-pump-module/",
+   "ref": "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-prepare-to-fix-thermal-issue-replace-pump-module/",
+   "fiabilite": 5,
+   "maj": "24/12/2026"
+  },
+  {
+   "label": "S79 &#8212; L&#233;gifrance &#8212; Code de la consommation (articles L221-18 &#224; L221-29)https://www.legifrance.gouv.fr/codes/texte/lc/LEGITEXT000006069565",
+   "ref": "https://www.legifrance.gouv.fr/codes/texte/lc/LEGITEXT000006069565",
+   "fiabilite": 5,
+   "maj": "28/12/2026"
+  },
+  {
+   "label": "S80 &#8212; RTS &#8212; Serbie : Radomir Saicic &#233;lu pr&#233;sident avec 86,6 % des voixhttps://www.rts.ch/info/monde/2026/article/serbie-radomir-saicic-elu-president-avec-86-6-des-voix-29459998.html",
+   "ref": "https://www.rts.ch/info/monde/2026/article/serbie-radomir-saicic-elu-president-avec-86-6-des-voix-29459998.html",
+   "fiabilite": 4,
+   "maj": "27/12/2026"
+  },
+  {
+   "label": "S81 &#8212; AFP &#8212; Poutine re&#231;oit le Premier ministre slovaque au Kremlin, discussion du conflit en Ukraine (d&#233;p&#234;che du 28/12/2026, r&#233;f&#233;rence interne)",
+   "ref": "",
+   "fiabilite": 5,
+   "maj": "28/12/2026"
+  }
+ ]
+}
