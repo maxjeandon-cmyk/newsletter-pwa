@@ -1,5 +1,5 @@
 {
-  "maj": "29/12/2026 01:10",
+  "maj": "29/12/2026 11:51",
   "titre": "Révolte lycéenne — France 2026",
   "intro": "Mouvement lycéen et étudiant : blocus des lycées, revendications sur les moyens de l'éducation, réponse du gouvernement. Quatre lectures ici : la chronique « Version des Lycéens » (le fil jour après jour, écrit du point de vue des élèves, chapitres transverses en fin de fil), la « Version du gouvernement », les « Faits multisources » (les seules informations corroborées par plusieurs médias indépendants) et la « Chronologie résumée » des jalons.",
   "note": "Badge ✅ vérifié : information corroborée par au moins deux médias indépendants. Badge ⚠️ non vérifié : une seule source à ce stade — une piste, pas un fait. Les déclarations sont attribuées à leurs auteurs, jamais reformulées.",
@@ -19,6 +19,21 @@
     "Mercredi 7 octobre (lendemain de l'acte III) : cours perturbés dans 459 lycées ; usage des grenades assourdissantes suspendu ; le policier auteur du tir tendu au visage d un élève est mis en examen ; à Lens, la mère du lycéen amputé annonce porter plainte ; Laurent Nuñez juge « excessif » de parler de répression policière."
   ],
   "version_gouvernement": [
+    {
+      "id": "amy8l644j-2ljq",
+      "date": "29/12/2026",
+      "titre": "Les conseils de discipline au lycée peuvent désormais être engagés par l'académie, les syndicats dénoncent une \"escalad…",
+      "texte": "Les directeurs académiques des services départementaux de l'Éducation nationale peuvent, depuis un décret paru ce mardi 29 décembre, engager un conseil disciplinaire contre un élève pour des atteinte…",
+      "source": "Europe 1 / Le Figaro / BFMTV / Libération",
+      "sources": [
+        "Europe 1",
+        "Le Figaro",
+        "BFMTV",
+        "Libération"
+      ],
+      "url": "https://www.bfmtv.com/societe/education/les-conseils-de-discipline-au-lycee-peuvent-desormais-etre-engages-par-l-academie-les-syndicats-denoncent-une-escalade-repressive_AD-202612290199.html",
+      "verifie": true
+    },
     {
       "id": "amy5otdrz-b97g",
       "date": "27/12/2026",
