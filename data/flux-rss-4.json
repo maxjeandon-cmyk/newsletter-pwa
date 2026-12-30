@@ -309,6 +309,26 @@
       "flux": [
         "https://phys.org/rss-feed/earth-news/"
       ]
+    },
+    {
+      "id": "euronews-fr-economie",
+      "nom": "Euronews — Économie",
+      "emoji": "💶",
+      "categorie": "Économie 💰",
+      "ligne": "l'économie européenne en continu, FR",
+      "flux": [
+        "https://fr.euronews.com/rss?format=mrss&level=theme&name=economy"
+      ]
+    },
+    {
+      "id": "euronews-fr-culture",
+      "nom": "Euronews — Culture",
+      "emoji": "🎨",
+      "categorie": "Culture & idées 🎭",
+      "ligne": "la culture européenne en continu, FR",
+      "flux": [
+        "https://fr.euronews.com/rss?format=mrss&level=theme&name=culture"
+      ]
     }
   ]
 }
