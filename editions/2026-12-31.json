@@ -1,0 +1,546 @@
+{
+  "date": "2026-12-31",
+  "genere_le": "2026-12-31T23:47:21.802Z",
+  "html": "editions/2026-12-31.html",
+  "resume_executif": [
+    "France, budget : apr\u00e8s la validation du Conseil constitutionnel, les budgets de l'\u00c9tat et de la S\u00e9curit\u00e9 sociale pour 2027 sont promulgu\u00e9s au Journal officiel et seront en vigueur d\u00e8s le 1er janvier, une premi\u00e8re depuis la dissolution de 2024 (S13, S14).",
+    "IA, s\u00e9curit\u00e9 : Dario Amodei affirme qu'Anthropic a d\u00e9jou\u00e9 des tentatives d'intrusion comparables au piratage de Google, pendant que DeepSeek impose son mod\u00e8le V4.1-Flash (56,3 % des jetons OpenRouter) et que les entreprises europ\u00e9ennes transf\u00e8rent des usages vers Mistral AI (S1, S2, S3).",
+    "Ukraine : la tr\u00eave de 48 heures du Nouvel An est \u00ab globalement respect\u00e9e \u00bb mais chaque camp accuse l'autre de la violer ; l'\u00e9change record de 350 prisonniers par camp s'est achev\u00e9 en Bi\u00e9lorussie et un cessez-le-feu est attendu du 6 au 8 janvier (S51, S54, S56, S58).",
+    "\u00c9tats-Unis / Chine : Donald Trump a sign\u00e9 l'interdiction de vendre des voitures chinoises aux \u00c9tats-Unis pendant quinze ans, P\u00e9kin d\u00e9non\u00e7ant une \u00ab forte insatisfaction \u00bb ; Xi Jinping annonce une croissance 2026 \u00ab autour de 4,6 % \u00bb, dans la fourchette la plus basse fix\u00e9e en des d\u00e9cennies (S42, S47).",
+    "Climat : la temp\u00eate \u00c9ric mettra 63 d\u00e9partements en vigilance orange vendredi, dont 52 pour le vent ; M\u00e9t\u00e9o-France parle d'une \u00ab temp\u00eate hivernale classique \u00bb, sans commune mesure avec les temp\u00eates de 1999 (S34, S35)."
+  ],
+  "chapitres": [
+    {
+      "id": "intelligence-artificielle",
+      "emoji": "\ud83e\udd16",
+      "nom": "Intelligence artificielle",
+      "resume": "La s\u00e9curit\u00e9 des laboratoires reste le grand th\u00e8me de fin d'ann\u00e9e : Anthropic affirme avoir d\u00e9jou\u00e9 des tentatives d'intrusion comparables au piratage qui a vis\u00e9 Google \u00e0 No\u00ebl, quand Mistral confirme une br\u00e8che dans ses bac \u00e0 sable Vibe et que DeepSeek \u00e9crase les compteurs d'usage pendant que xAI ouvre Grok 5 \u00e0 quelques \u00e9lus."
+    },
+    {
+      "id": "spatial",
+      "emoji": "\ud83d\ude80",
+      "nom": "Spatial",
+      "resume": "L'ann\u00e9e spatiale se referme sur un bilan in\u00e9dit : 311 lancements orbitaux en 2026, dont 141 par SpaceX, tandis qu'une Vega C et une Falcon 9 militaire doivent verrouiller les derniers cr\u00e9neaux de l'ann\u00e9e entre Kourou et la Floride."
+    },
+    {
+      "id": "economie-pour-les-nuls",
+      "emoji": "\ud83d\udcb0",
+      "nom": "L\u2019\u00c9conomie pour les nuls",
+      "resume": "C\u00f4t\u00e9 monde, le cuivre s'envole apr\u00e8s une annonce de Donald Trump et le p\u00e9trole referme une ann\u00e9e marqu\u00e9e par la guerre au Moyen-Orient ; c\u00f4t\u00e9 France, les budgets 2027 promulgu\u00e9s au Journal officiel entrent en vigueur d\u00e8s le 1er janvier, une premi\u00e8re depuis 2024, avec une dette publique qui culmine \u00e0 122 % du PIB."
+    },
+    {
+      "id": "droit-pour-les-nuls",
+      "emoji": "\u2696\ufe0f",
+      "nom": "Le Droit pour les nuls",
+      "resume": "La temp\u00eate \u00c9ric approche : le moment id\u00e9al pour comprendre la garantie \u00ab temp\u00eate \u00bb de l'assurance habitation, ce que la loi impose, ce qui d\u00e9pend du contrat, et comment d\u00e9clarer un sinistre avant que le vent ne frappe \u00e0 la porte."
+    },
+    {
+      "id": "jeu-video-pop-culture",
+      "emoji": "\ud83c\udfae",
+      "nom": "Jeu vid\u00e9o & pop culture",
+      "resume": "Entre deux f\u00eates, l'industrie livre ses derni\u00e8res surprises de l'ann\u00e9e : PlayStation Plus, Steam et Xbox ajustent leurs catalogues de fin d\u00e9cembre, le calendrier referme un mois de 3 371 sorties r\u00e9f\u00e9renc\u00e9es, et Silent Hill pr\u00e9pare sa prochaine vague."
+    },
+    {
+      "id": "culture",
+      "emoji": "\ud83c\udfad",
+      "nom": "Culture",
+      "resume": "Pour la derni\u00e8re journ\u00e9e de l'ann\u00e9e, les sorties s'effacent devant le r\u00e9veillon : plateformes et salles rivalisent de programmes, de Top Gun Maverick qui arrive sur Disney+ ce soir m\u00eame \u00e0 la s\u00e9rie \u00e9v\u00e9nement Harry Potter sur HBO Max, en passant par les grands DVD et Blu-ray du mois."
+    },
+    {
+      "id": "sciences",
+      "emoji": "\ud83d\udd2c",
+      "nom": "Sciences",
+      "resume": "La recherche referme l'ann\u00e9e sur des r\u00e9sultats notables : un atlas des transcrits du cortex humain, deux bulles radio g\u00e9antes autour d'une galaxie elliptique, l'effet de la gravit\u00e9 sur les volcans sous-marins des mondes oc\u00e9aniques, et une \u00e9tude sur les greffes de foie."
+    },
+    {
+      "id": "climat",
+      "emoji": "\ud83c\udf0d",
+      "nom": "Climat",
+      "resume": "La temp\u00eate \u00c9ric mettra 63 d\u00e9partements en vigilance orange vendredi soir : une \u00ab temp\u00eate hivernale classique \u00bb selon M\u00e9t\u00e9o-France, qui n'emp\u00eache pas de mesurer l'\u00e9cart entre les d\u00e9clarations officielles et les r\u00e9alit\u00e9s d'une ann\u00e9e 2026 marqu\u00e9e par les catastrophes climatiques."
+    },
+    {
+      "id": "politique-francaise",
+      "emoji": "\ud83c\uddeb\ud83c\uddf7",
+      "nom": "Politique fran\u00e7aise",
+      "resume": "Budgets promulgu\u00e9s, pr\u00e9sidentielle \u00e0 trois mois et quart, r\u00e9veillon sous haute s\u00e9curit\u00e9 : la politique fran\u00e7aise referme l'ann\u00e9e sur un cadre budg\u00e9taire in\u00e9dit depuis 2024 et une course \u00e0 l'\u00c9lys\u00e9e qui s'acc\u00e9l\u00e8re, \u00e0 l'heure o\u00f9 le pays pr\u00e9pare une temp\u00eate."
+    },
+    {
+      "id": "etats-unis",
+      "emoji": "\ud83c\uddfa\ud83c\uddf8",
+      "nom": "\u00c9tats-Unis",
+      "resume": "Donald Trump a sign\u00e9 l'interdiction des voitures chinoises pour quinze ans, Washington assume ses frappes sur Cuba devant le Congr\u00e8s et les d\u00e9mocrates pr\u00e9parent leur prise de contr\u00f4le des deux chambres : les \u00c9tats-Unis terminent l'ann\u00e9e entre bras de fer commercial et tensions des war powers."
+    },
+    {
+      "id": "chine",
+      "emoji": "\ud83c\udde8\ud83c\uddf3",
+      "nom": "Chine",
+      "resume": "Xi Jinping a prononc\u00e9 son traditionnel message de v\u0153ux \u00e0 l'heure o\u00f9 P\u00e9kin referme une ann\u00e9e \u00e9conomique \u00ab \u00e0 deux vitesses \u00bb : croissance 2026 projet\u00e9e \u00ab autour de 4,6 % \u00bb, opposition frontale \u00e0 la loi am\u00e9ricaine sur les puces et contre-mesures annonc\u00e9es."
+    },
+    {
+      "id": "russie",
+      "emoji": "\ud83c\uddf7\ud83c\uddfa",
+      "nom": "Russie",
+      "resume": "La tr\u00eave de 48 heures du Nouvel An tient \u00e0 peine : Moscou et Kyiv s'accusent mutuellement de la violer, l'\u00e9change de prisonniers record s'ach\u00e8ve en Bi\u00e9lorussie, et les Ukrainiens redoutent la reprise des frappes d\u00e8s la fin du cessez-le-feu."
+    },
+    {
+      "id": "geopolitique",
+      "emoji": "\ud83c\udf10",
+      "nom": "G\u00e9opolitique",
+      "resume": "Le monde s'appr\u00eate \u00e0 tourner la page 2026 \u00ab ann\u00e9e marqu\u00e9e par la guerre, les ravages climatiques et les craintes li\u00e9es \u00e0 l'IA \u00bb : tr\u00eave fragile en Ukraine, premiers soldats ivoiriens en Ha\u00efti, fin de mission de la FINUL au Liban et tension isra\u00e9lo-syrienne persistante."
+    },
+    {
+      "id": "grande-info-semaine",
+      "emoji": "\ud83d\udcf0",
+      "nom": "Grande information de la semaine",
+      "resume": "Du basculement cubain \u00e0 la promulgation des budgets fran\u00e7ais, de la plus grande vague de tr\u00eaves en Ukraine au piratage de Google \u00e0 No\u00ebl : la semaine du 28 au 31 d\u00e9cembre referme 2026 sur un monde instable et une France politiquement remise en ordre de marche."
+    }
+  ],
+  "sources": [
+    {
+      "label": "S1 \u2014 AI Briefing \u2014 AI News, Thursday, December 31, 2026",
+      "ref": "https://aibriefing.dev/2026-12-31/",
+      "fiabilite": 3,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S2 \u2014 ActuIA \u2014 Veille IA du 31 d\u00e9cembre 2026 : 8 br\u00e8ves",
+      "ref": "https://www.actuia.com/veille/2026-12-31/",
+      "fiabilite": 3,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S3 \u2014 AFP \u2014 \u00ab IA : Anthropic a r\u00e9sist\u00e9 \u00e0 une attaque, affirme son patron, apr\u00e8s le vol de code chez Google \u00bb (d\u00e9p\u00eache du 30/12/2026, r\u00e9f. interne, reprise Reuters/ActuIA)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S4 \u2014 AIBriefs \u2014 AI News Today: Thursday, December 31, 2026",
+      "ref": "https://aibriefs.news/ai-news-today",
+      "fiabilite": 3,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S5 \u2014 NASASpaceFlight.com \u2014 Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
+      "ref": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926",
+      "fiabilite": 4,
+      "maj": "29/12/2026"
+    },
+    {
+      "label": "S6 \u2014 SpaceNexus \u2014 SpaceNexus Daily, Dec 31, 2026",
+      "ref": "https://spacenexus.us/briefing/2026-12-31",
+      "fiabilite": 3,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S7 \u2014 Flight Atlas \u2014 Rocket Launch Statistics 2026: 311 Launches So Far",
+      "ref": "https://www.flightatlas.org/history/2026/statistics",
+      "fiabilite": 3,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S8 \u2014 SpaceNexus \u2014 State of Space 2026: The Year So Far, in Numbers",
+      "ref": "https://spacenexus.us/state-of-space/2026",
+      "fiabilite": 3,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S9 \u2014 NASA \u2014 APOD: 2026 December 31 \u2014 A Year of Launches",
+      "ref": "https://apod.nasa.gov/apod/astropix.html",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S10 \u2014 SpaceEdu Chronicle \u2014 SpaceX Launches &amp; Space News Today",
+      "ref": "https://spaceedu.org/chronicle/",
+      "fiabilite": 2,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S11 \u2014 presse-agence.fr \u2014 \u00c9conomie France 2026 : croissance atone et flamb\u00e9e des taux d'emprunt au bilan de l'ann\u00e9e",
+      "ref": "https://presseagence.fr/paris-economie-croissance-atone-et-flambee-des-taux-demprunt-au-bilan-de-lannee-2026/",
+      "fiabilite": 3,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S12 \u2014 Banque de France \u2014 Projections macro\u00e9conomiques, d\u00e9cembre 2026",
+      "ref": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/projections-macroeconomiques-decembre-2026",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S13 \u2014 Boursorama \u2014 Une premi\u00e8re depuis la dissolution de 2024 : la France aura bien ses budgets d\u00e8s le 1er janvier",
+      "ref": "https://www.boursorama.com/actualite-economique/actualites/une-premiere-depuis-la-dissolution-de-2024-la-france-aura-bien-ses-budgets-des-le-1er-janvier-4743afb019f3bf0e5c7a19f9bd2fb486",
+      "fiabilite": 4,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S14 \u2014 TV5MONDE \u2014 Le budget 2027 promulgu\u00e9 au Journal officiel",
+      "ref": "https://information.tv5monde.com/france/le-budget-2027-promulgue-au-journal-officiel-2850830",
+      "fiabilite": 4,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S15 \u2014 eco3min \u2014 Inflation en France : chiffre du mois, ventilation, r\u00e9gime",
+      "ref": "https://eco3min.fr/inflation-france-en-direct/",
+      "fiabilite": 3,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S16 \u2014 BNP Paribas \u2014 Barom\u00e8tre de l'inflation, d\u00e9cembre 2026",
+      "ref": "https://economic-research.bnpparibas.com/fr/articles/barometre-de-linflation-decembre-2026",
+      "fiabilite": 4,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S17 \u2014 France Inflation \u2014 Bilan 2026 : prix, inflation, pouvoir d'achat, placements, croissance et finances publiques",
+      "ref": "https://www.france-inflation.com/bilan-annuel-2026.php",
+      "fiabilite": 3,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S18 \u2014 Axios \u2014 Politics &amp; Policy, December 31, 2026 (cuivre en hausse apr\u00e8s l'annonce Trump)",
+      "ref": "https://www.axios.com/politics-policy/2026/12/31",
+      "fiabilite": 3,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S19 \u2014 service-public.fr \u2014 Assurance habitation et garanties (fiches en vigueur)",
+      "ref": "https://www.service-public.fr",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S20 \u2014 L\u00e9gifrance \u2014 Code des assurances (articles L113-2, L114-1, L121-1, L125-1)",
+      "ref": "https://www.legifrance.gouv.fr",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S21 \u2014 s2pmag \u2014 Actualit\u00e9 gaming du 31 d\u00e9cembre 2026 : PlayStation Plus, Steam, Xbox",
+      "ref": "https://s2pmag.ch/actualite-gaming-du-31-decembre-2026-playstation-plus-steam-xbox-et-les-dernieres-surprises-de-lannee/",
+      "fiabilite": 3,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S22 \u2014 Pro-Gamer.fr \u2014 Actualit\u00e9s jeux vid\u00e9o du 31 d\u00e9cembre 2026",
+      "ref": "https://pro-gamer.fr/category/news/",
+      "fiabilite": 3,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S23 \u2014 Alafdel \u2014 Steam Trends Today: December 31, 2026",
+      "ref": "https://alafdel.net/steam-trends-today-december-31-2026/",
+      "fiabilite": 2,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S24 \u2014 Pro-Gamer.fr \u2014 Sorties jeux vid\u00e9o d\u00e9cembre 2026 : calendrier officiel",
+      "ref": "https://pro-gamer.fr/sorties-jeux-video/decembre-2026/",
+      "fiabilite": 3,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S25 \u2014 Geekit \u2014 Actualit\u00e9s gaming : Silent Hill, Konami pr\u00e9pare deux nouvelles vagues",
+      "ref": "https://www.geekit.fr/actualites/gaming",
+      "fiabilite": 3,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S26 \u2014 CineTrailers \u2014 R\u00e9veillon du 31 d\u00e9cembre : 10 films et s\u00e9ries \u00e0 regarder en streaming pour finir 2026",
+      "ref": "https://cinetrailers.fr/actus/que-regarder-31-decembre-reveillon-nouvel-an-films-series-streaming-netflix-disney-plus-hbo-max/",
+      "fiabilite": 3,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S27 \u2014 Movie in the Air \u2014 S\u00e9ries et films de d\u00e9cembre 2026 : sorties, Netflix, ARTE",
+      "ref": "https://movieintheair.com/2026/11/films-series-decembre-2026/",
+      "fiabilite": 3,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S28 \u2014 Prochainement \u2014 Adaptations de livres en d\u00e9cembre 2026 : films et s\u00e9ries",
+      "ref": "https://prochainement-pi.vercel.app/guides/adaptations-livres-decembre-2026",
+      "fiabilite": 2,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S29 \u2014 L'\u00c9claireur Fnac \u2014 Top des sorties films en Blu-ray et DVD de d\u00e9cembre 2026",
+      "ref": "https://leclaireur.fnac.com/selection/cp46288-top-des-sorties-films-en-blu-ray-et-dvd-de-decembre-2026/",
+      "fiabilite": 3,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S30 \u2014 EurekAlert / University of Exeter \u2014 An atlas of transcripts in the human cortex could help diagnose genetic disorders",
+      "ref": "https://www.eurekalert.org/news-releases/browse?view=summaries&amp;date=12/30/2026",
+      "fiabilite": 4,
+      "maj": "30/12/2026"
+    },
+    {
+      "label": "S31 \u2014 Phys.org \u2014 Giant radio bubbles offer clues to the origin of odd radio circles ; Gravity shapes seafloor volcanoes on ocean worlds",
+      "ref": "https://phys.org/archive/30-12-2026/page2.html",
+      "fiabilite": 4,
+      "maj": "30/12/2026"
+    },
+    {
+      "label": "S32 \u2014 BrightSurf \u2014 Science News for December 31, 2026 (soins coordonn\u00e9s apr\u00e8s greffe de foie)",
+      "ref": "https://www.brightsurf.com/archive/2026/december/31",
+      "fiabilite": 2,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S33 \u2014 Frontier Research Index \u2014 New Scientific Discoveries This Week (25 to 31 Dec 2026), Ranked",
+      "ref": "https://frontierresearch.co/this-week",
+      "fiabilite": 3,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S34 \u2014 AFP \u2014 \u00ab Temp\u00eate \u00c9ric : 63 d\u00e9partements en vigilance orange vendredi \u00bb (d\u00e9p\u00eache du 31/12/2026, 11h37, r\u00e9f. interne)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S35 \u2014 AFP \u2014 \u00ab France : appel \u00e0 la vigilance sur les deux-tiers du territoire avant une temp\u00eate \u00bb (d\u00e9p\u00eache du 31/12/2026, 16h54, r\u00e9f. interne)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S36 \u2014 site-meteo.fr \u2014 Bulletin m\u00e9t\u00e9o du jeudi 31 d\u00e9cembre 2026 : fin d'ann\u00e9e sous les nuages et la pluie",
+      "ref": "https://www.site-meteo.fr/bulletin",
+      "fiabilite": 3,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S37 \u2014 AFP \u2014 \u00ab Le monde tourne la page 2026, ann\u00e9e marqu\u00e9e par la guerre, les ravages climatiques et les craintes li\u00e9es \u00e0 l'IA \u00bb (d\u00e9p\u00eache du 31/12/2026, r\u00e9f. interne)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S38 \u2014 France Culture / Radio France \u2014 Journal de 7h du jeudi 31 d\u00e9cembre 2026 : le Conseil constitutionnel a valid\u00e9 l'essentiel du budget",
+      "ref": "https://www.radiofrance.fr/franceculture/podcasts/journal-de-7-h/journal-de-7h-du-jeudi-31-decembre-2026-2091795",
+      "fiabilite": 4,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S39 \u2014 Polyfact \u2014 Synth\u00e8se des matinales, jeudi 31 d\u00e9cembre 2026 (Nu\u00f1ez, Kasbarian, Maillard)",
+      "ref": "https://www.polyfact.com/blog/matinales/2026-12-31",
+      "fiabilite": 3,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S40 \u2014 AFP \u2014 \u00ab Actualit\u00e9s du jeudi 31 d\u00e9cembre 2026 \u00bb (d\u00e9fil\u00e9 des d\u00e9p\u00eaches du jour, r\u00e9f. interne)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S41 \u2014 HeadTopics / Le Parisien \u2014 R\u00e9veillon des Champs-\u00c9lys\u00e9es 2027 : programme et acc\u00e8s",
+      "ref": "https://fr.headtopics.com/news/reveillon-des-champs-elysees-2027-programme-et-acces-pour-91168054",
+      "fiabilite": 2,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S42 \u2014 AFP \u2014 \u00ab Trump signs bill banning Chinese car sales in US for 15 years: lawmakers \u00bb (d\u00e9p\u00eache du 31/12/2026, 07h41, r\u00e9f. interne)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S43 \u2014 The Open Ballot \u2014 Daily Briefing, Dec. 31: Trump Signs Ban on Chinese Cars Until at Least 2042",
+      "ref": "https://ballotwithoutborders.org/daily-briefing-2026-12-31/",
+      "fiabilite": 2,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S44 \u2014 NBC News / Meet the Press NOW \u2014 December 31 (d\u00e9mocrates pr\u00eats \u00e0 contr\u00f4ler les deux chambres)",
+      "ref": "https://www.nbcnews.com/meet-the-press/video/meet-the-press-now-december-31-276154949667",
+      "fiabilite": 4,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S45 \u2014 SecureResearch \u2014 US Politics Brief, Dec 31, 2026: Cuba Strikes Draw War Powers Notice",
+      "ref": "https://secureresearch.com/politics/2026-12-31.html",
+      "fiabilite": 2,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S46 \u2014 AFP \u2014 \u00ab Trump confirme un \u00e9change de 1.400 prisonniers russes et ukrainiens les 30 et 31 d\u00e9cembre \u00bb (d\u00e9p\u00eache du 29/12/2026, r\u00e9f. interne)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "29/12/2026"
+    },
+    {
+      "label": "S47 \u2014 AFP \u2014 \u00ab Xi says China 2026 growth projected around 4.6%: state media \u00bb (d\u00e9p\u00eache du 31/12/2026, 11h35, r\u00e9f. interne)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S48 \u2014 CCTV \u2014 Xinwen Lianbo du 31 d\u00e9cembre 2026, 19h00 (message de v\u0153ux de Xi Jinping)",
+      "ref": "https://tv.cctv.com/2026/12/31/VIDE15IfLsqARO4D8zTL64kg261231.shtml",
+      "fiabilite": 4,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S49 \u2014 Minist\u00e8re chinois des Affaires \u00e9trang\u00e8res \u2014 Conf\u00e9rence de presse de Mao Ning, 31 d\u00e9cembre 2026",
+      "ref": "https://www.fmprc.gov.cn/eng/xw/fyrbt/202612/t20261231_12089481.html",
+      "fiabilite": 4,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S50 \u2014 Radio-Canada \u2014 La tr\u00eave du Nouvel An en vigueur entre l'Ukraine et la Russie",
+      "ref": "https://ici.radio-canada.ca/article/info/2310501/ukraine-russie-echange-prisonniers-treve-nouvel-an",
+      "fiabilite": 4,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S51 \u2014 RFI \u2014 La Russie accuse l'Ukraine d'avoir viol\u00e9 la tr\u00eave du Nouvel An avec des attaques de drones et d'artillerie",
+      "ref": "https://www.rfi.fr/fr/europe/20261231-direct-la-russie-accuse-l-ukraine-d-avoir-viol%C3%A9-la-tr%C3%AAve-du-nouvel-an-avec-des-attaques-de-drones-et-d-artillerie",
+      "fiabilite": 4,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S52 \u2014 France 24 \u2014 L'Ukraine d\u00e9nonce des frappes de drones russes \u00e0 Kharkiv pendant la tr\u00eave, un enfant tu\u00e9",
+      "ref": "https://www.france24.com/fr/europe/20261231-ukraine-en-direct-cessez-le-feu-nouvel-an-debut-la-russie-dit-le-respecter-zelensky-poutine-treve",
+      "fiabilite": 4,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S53 \u2014 20 Minutes \u2014 Kiev accuse la Russie de rompre la tr\u00eave avec plus de 3.000 attaques de drones",
+      "ref": "https://www.20minutes.fr/monde/ukraine/4272827-20261231-direct-guerre-ukraine-kiev-bombarde-region-lougansk-debut-treve-nouvel-an",
+      "fiabilite": 3,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S54 \u2014 20 Minutes \u2014 La tr\u00eave \u00ab globalement respect\u00e9e \u00bb, les Ukrainiens redoutent les frappes",
+      "ref": "https://www.20minutes.fr/monde/ukraine/4272949-20261231-guerre-ukraine-treve-globalement-respectee-ukrainiens-redoutent-frappes",
+      "fiabilite": 3,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S55 \u2014 Euronews \u2014 Guerre en Ukraine : \u00e9change de 350 prisonniers sur fond de tr\u00eave fragile",
+      "ref": "https://fr.euronews.com/2026/12/31/guerre-en-ukraine-echange-de-350-prisonniers-sur-fond-de-treve-fragile",
+      "fiabilite": 4,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S56 \u2014 Quartz France \u2014 La Russie et l'Ukraine accomplissent le plus grand \u00e9change de prisonniers avec 350 chacun",
+      "ref": "https://fr.qz.com/russia-ukraine-complete-largest-prisoner-swap-belarus-123126",
+      "fiabilite": 3,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S57 \u2014 TVA Nouvelles \u2014 Deux frappes de drones russes en Ukraine pendant la tr\u00eave du Nouvel An, un enfant tu\u00e9",
+      "ref": "https://www.tvanouvelles.ca/2026/12/31/rare-repit-la-treve-du-nouvel-an-entre-lukraine-et-la-russie-semble-respectee",
+      "fiabilite": 3,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S58 \u2014 AFP \u2014 \u00ab La Russie et l'Ukraine \u00e9changent 350 prisonniers de guerre de chaque camp \u00bb (d\u00e9p\u00eache du 30/12/2026, 13h17, r\u00e9f. interne)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "30/12/2026"
+    },
+    {
+      "label": "S59 \u2014 Global Watch \u2014 L'essentiel, 31 d\u00e9cembre 2026 : l'ONU re\u00e7oit les corps de six personnes tu\u00e9es lors d'affrontements avec Isra\u00ebl en Syrie",
+      "ref": "https://news.theater-strategy.org/fr/headlines/2026-12-31",
+      "fiabilite": 2,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S60 \u2014 TV5MONDE \u2014 \u00c9dition du 31/12/2026 du 64' : fin de mission de la FINUL au Liban apr\u00e8s 48 ans",
+      "ref": "https://information.tv5monde.com/les-jts/64minutes/edition-du-31122026-actu",
+      "fiabilite": 4,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S61 \u2014 AFP \u2014 \u00ab Derniers d\u00e9veloppements : le monde accueille 2027 \u00bb (d\u00e9p\u00eache du 31/12/2026, 14h40, r\u00e9f. interne)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S62 \u2014 AFP \u2014 \u00ab Actualit\u00e9s du mardi 29 d\u00e9cembre 2026 \u00bb : plus de 5.700 migrants ont p\u00e9ri en 2026 en tentant de rejoindre l'Espagne (d\u00e9p\u00eache, r\u00e9f. interne)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "29/12/2026"
+    },
+    {
+      "label": "S63 \u2014 St\u00e9phane Larue (presse justice) \u2014 Justice et faits divers : les affaires qui ont marqu\u00e9 2026",
+      "ref": "https://stephanelarue.com/justice-faits-divers-2026-le-recap-de-lannee/",
+      "fiabilite": 2,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S64 \u2014 AFP \u2014 \u00ab Alain J\u00e9r\u00f4me, figure des Dossiers de l'\u00c9cran, est mort \u00e0 90 ans \u00bb (d\u00e9p\u00eache du 30/12/2026, r\u00e9f. interne)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "30/12/2026"
+    },
+    {
+      "label": "S65 \u2014 Daily Sports Headlines (Acast) \u2014 December 31, 2026 : Fiesta Bowl, Gator Bowl",
+      "ref": "https://shows.acast.com/daily-sports-headlines/episodes/daily-sports-headlines-december-31-2026",
+      "fiabilite": 3,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S66 \u2014 ORF \u2014 Sport Aktuell vom 31.12.2026 (Musetti-Djokovic, Tour de Ski aux Rousses, Dakar)",
+      "ref": "https://on.orf.at/video/14354065/sport-aktuell-vom-31122026",
+      "fiabilite": 4,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S67 \u2014 Eurofootnews \u2014 Revue de presse sportive europ\u00e9enne du jeudi 31 d\u00e9cembre 2026",
+      "ref": "https://www.eurofootnews.net/revue-de-presse-sportive-europeenne-du-jeudi-31-decembre-2026-bilan-de-lannee-musetti-et-mercato/31/12/2026/",
+      "fiabilite": 2,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S68 \u2014 France 3 R\u00e9gions \u2014 Faits divers du 31 d\u00e9cembre 2026 (Sotteville-l\u00e8s-Rouen, Cuges-les-Pins, traditions d'Alsace)",
+      "ref": "https://france3-regions.franceinfo.fr/faits-divers",
+      "fiabilite": 4,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S69 \u2014 Prodpress \u2014 Strasbourg : deux interpellations dans des lieux de culte, le ministre \u00e9carte la piste terroriste",
+      "ref": "https://www.prodpress.eu/strasbourg-cathedrale-interpellations-31-decembre-2026/",
+      "fiabilite": 2,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S70 \u2014 Sport News Africa \u2014 Match aujourd'hui : le programme foot et NBA du jeudi 31 d\u00e9cembre 2026",
+      "ref": "https://sportnewsafrica.com/actualites/match-aujourdhui-le-programme-foot-et-nba-du-jeudi-31-decembre-2026/",
+      "fiabilite": 3,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S71 \u2014 Sortir \u00e0 Paris \u2014 R\u00e9veillon du Nouvel an sur les Champs-\u00c9lys\u00e9es : les infos pratiques",
+      "ref": "https://www.sortiraparis.com/actualites/noel-et-fetes/articles/337618-reveillon-du-nouvel-an-sur-les-champs-elysees-les-infos-pratiques-pour-faciliter-votre-soiree",
+      "fiabilite": 3,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S72 \u2014 Actu Alt Plus \u2014 R\u00e9veillon 31 d\u00e9cembre 2026 : feu d'artifice \u00e0 minuit, m\u00e9tro gratuit",
+      "ref": "https://www.actu-alt-plus.com/culture-tendances/reveillon-31-decembre-2026/43070/",
+      "fiabilite": 2,
+      "maj": "31/12/2026"
+    }
+  ],
+  "hors_chapitres": [
+    "Sport, football universitaire : Utah reste invaincu et \u00e9carte Miami au Fiesta Bowl pour filer en demi-finale du Sugar Bowl le 15 janvier (deux essais de Wayshawn Parker, trois touchdowns de Devon Dampier) ; Auburn a \u00e9cras\u00e9 Louisville 61-17 au Gator Bowl (S65).",
+    "Sport, tennis : Lorenzo Musetti a domin\u00e9 Novak Djokovic lors d'un match d'exhibition en Arabie saoudite, \u00e0 quelques jours de la reprise (S66).",
+    "Sport, ski : la Tour de Ski s'est ouverte par un sprint aux Rousses, en France ; Matthias Walkner, vainqueur en moto au Dakar, s'aligne cette ann\u00e9e en auto (S66, S67).",
+    "Sport : la derni\u00e8re journ\u00e9e de l'ann\u00e9e propose un programme m\u00ealant Ligue 1, championnats \u00e9trangers et NBA (S70).",
+    "Soci\u00e9t\u00e9, Strasbourg : un homme a \u00e9t\u00e9 interpell\u00e9 apr\u00e8s avoir cri\u00e9 \u00ab Allah Akbar \u00bb \u00e0 l'int\u00e9rieur de la cath\u00e9drale, un second dans un autre lieu de culte ; le ministre de l'Int\u00e9rieur a \u00e9cart\u00e9 la piste terroriste, aucune victime n'est \u00e0 d\u00e9plorer (S69, S40).",
+    "Soci\u00e9t\u00e9 : un mort et sept bless\u00e9s dans un accident de la circulation \u00e0 Sotteville-l\u00e8s-Rouen, ce jeudi en fin d'apr\u00e8s-midi (S68).",
+    "Fait de vie : un chien de chasse tomb\u00e9 dans un gouffre de 20 m\u00e8tres \u00e0 Cuges-les-Pins (Bouches-du-Rh\u00f4ne) a \u00e9t\u00e9 sauv\u00e9 sans encombre par les pompiers (S68).",
+    "R\u00e9veillon, Paris : les Champs-\u00c9lys\u00e9es ouvrent \u00e0 19 h, projection monumentale \u00e0 23 h 50 puis feu d'artifice \u00e0 minuit ; les transports sont gratuits de 17 h \u00e0 midi (S71, S72).",
+    "Soci\u00e9t\u00e9 : Alain J\u00e9r\u00f4me, figure embl\u00e9matique des \u00ab Dossiers de l'\u00c9cran \u00bb, est mort \u00e0 90 ans, annonce sa famille (S64).",
+    "Tradition : d'o\u00f9 vient la coutume alsacienne des feux d'artifice et des p\u00e9tards au Nouvel An ? France 3 revient sur cette tradition venue d'outre-Rhin (S68).",
+    "Monde : l'Australie a lanc\u00e9 le bal de 2027, des dizaines de milliers de personnes bravant la pluie pour les feux d'artifice au-dessus de l'Op\u00e9ra de Sydney et de Bondi (S61).",
+    "Insolite : dans le ciel, l'image astronomique du jour de la NASA fait son bilan de l'ann\u00e9e, \u00ab A Year of Launches \u00bb (S9)."
+  ]
+}
