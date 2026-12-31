@@ -1,5 +1,5 @@
 {
-  "maj": "29/12/2026 11:51",
+  "maj": "31/12/2026 22:21",
   "titre": "Révolte lycéenne — France 2026",
   "intro": "Mouvement lycéen et étudiant : blocus des lycées, revendications sur les moyens de l'éducation, réponse du gouvernement. Quatre lectures ici : la chronique « Version des Lycéens » (le fil jour après jour, écrit du point de vue des élèves, chapitres transverses en fin de fil), la « Version du gouvernement », les « Faits multisources » (les seules informations corroborées par plusieurs médias indépendants) et la « Chronologie résumée » des jalons.",
   "note": "Badge ✅ vérifié : information corroborée par au moins deux médias indépendants. Badge ⚠️ non vérifié : une seule source à ce stade — une piste, pas un fait. Les déclarations sont attribuées à leurs auteurs, jamais reformulées.",
@@ -19,6 +19,20 @@
     "Mercredi 7 octobre (lendemain de l'acte III) : cours perturbés dans 459 lycées ; usage des grenades assourdissantes suspendu ; le policier auteur du tir tendu au visage d un élève est mis en examen ; à Lens, la mère du lycéen amputé annonce porter plainte ; Laurent Nuñez juge « excessif » de parler de répression policière."
   ],
   "version_gouvernement": [
+    {
+      "id": "amyc2kbv6-hiqv",
+      "date": "31/12/2026",
+      "titre": "Paris : la préfecture de police interdit les rassemblements près de lycées et sites universitaires dès lundi",
+      "texte": "La préfecture de police de Paris a pris deux arrêtés interdisant les rassemblements non déclarés aux abords de 20 lycées et 15 sites universitaires, du 4 au 8 janvier. Elle invoque des risques de blo…",
+      "source": "Europe 1 / La Croix / Libération",
+      "sources": [
+        "Europe 1",
+        "La Croix",
+        "Libération"
+      ],
+      "url": "https://www.europe1.fr/societe/paris-la-prefecture-de-police-interdit-les-rassemblements-pres-de-lycees-et-sites-universitaires-des-lundi-1266865?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+      "verifie": true
+    },
     {
       "id": "amy8l644j-2ljq",
       "date": "29/12/2026",
@@ -185,6 +199,34 @@
     }
   ],
   "faits": [
+    {
+      "id": "amyc2kbv5-gfmj",
+      "date": "31/12/2026",
+      "titre": "\"Un même acteur malveillant\": le parquet de Paris sur la piste d'un seul hacker après les cyberattaques contre l'Assemb…",
+      "texte": "Un pirate informatique, surnommé \"0xRuby\", a revendiqué plusieurs cyberattaques visant des sites de l'État comme Parcoursup. Le parquet de Paris confirme que ces attaques ont été menées par \"le même …",
+      "source": "20 minutes / Europe 1 / BFMTV / Libération",
+      "sources": [
+        "20 minutes",
+        "Europe 1",
+        "BFMTV",
+        "Libération"
+      ],
+      "url": "https://www.bfmtv.com/tech/actualites/un-meme-acteur-malveillant-le-parquet-de-paris-sur-la-piste-d-un-seul-hacker-apres-les-cyberattaques-contre-l-assemblee-et-parcoursup_AD-202612310439.html",
+      "verifie": true
+    },
+    {
+      "id": "amyc2kbv6-87qd",
+      "date": "31/12/2026",
+      "titre": "\"On va être là pour te retrouver\": des enquêtes ouvertes après des menaces de mort contre Nathanaël Combary, figure du …",
+      "texte": "Nathanaël Combary, l'une des figures du mouvement lycéen, a indiqué avoir porté plainte à plusieurs reprises après des actes d'intimidation et des menaces de mort à connotation raciste et homophobe. …",
+      "source": "BFMTV / Libération",
+      "sources": [
+        "BFMTV",
+        "Libération"
+      ],
+      "url": "https://www.bfmtv.com/police-justice/on-va-etre-la-pour-te-retrouver-des-enquetes-ouvertes-apres-des-menaces-de-mort-contre-nathanael-combary-figure-du-mouvement-lyceen_AD-202612310485.html",
+      "verifie": true
+    },
     {
       "id": "amxujkpal-ktmn",
       "date": "19/12/2026",
