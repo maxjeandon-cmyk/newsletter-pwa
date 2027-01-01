@@ -2,6 +2,11 @@
   "domaine": "economie",
   "entrees": [
     {
+      "date": "2027-01-01",
+      "titre": "P\u00e9trole au-dessus de +40 % c\u00f4t\u00e9 monde, automobile fran\u00e7aise en hausse de 6,55 %",
+      "html": "editions/archives/economie/2027-01-01.html"
+    },
+    {
       "date": "2026-12-31",
       "titre": "Cuivre en hausse et bilan \u00e9nergie c\u00f4t\u00e9 monde, budgets 2027 promulgu\u00e9s c\u00f4t\u00e9 France",
       "html": "editions/archives/economie/2026-12-31.html"

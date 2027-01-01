@@ -1,0 +1,527 @@
+{
+  "date": "2027-01-01",
+  "genere_le": "2027-01-01T23:30:43.211Z",
+  "html": "editions/2027-01-01.html",
+  "resume_executif": [
+    "Ukraine : la tr\u00eave du Nouvel An, n\u00e9goci\u00e9e sous m\u00e9diation am\u00e9ricaine, est globalement tenue mais fragile : les attaques russes ont toutefois tu\u00e9 six personnes vendredi, selon Kiev, chaque camp accusant l'autre de violations ; l'\u00e9change record de prisonniers \u00ab 350 contre 350 \u00bb a \u00e9t\u00e9 compl\u00e9t\u00e9 jeudi (S40, S41, S42).",
+    "France : Emmanuel Macron a prononc\u00e9 jeudi ses derniers v\u0153ux de pr\u00e9sident (\u00ab l'histoire jugera \u00bb), suivis par 9,5 millions de t\u00e9l\u00e9spectateurs ; \u00e0 cent jours du premier tour de la pr\u00e9sidentielle (11 avril), Marine Le Pen caracole en t\u00eate des sondages (31 \u00e0 35 %) mais la Cour de cassation examine son pourvoi le 4 mars (S22, S23).",
+    "M\u00e9t\u00e9o : la temp\u00eate \u00c9ric a plac\u00e9 68 d\u00e9partements en vigilance orange vendredi, avec trains annul\u00e9s et coupures d'\u00e9lectricit\u00e9 ; M\u00e9t\u00e9o-France parle d'une \u00ab temp\u00eate hivernale classique \u00bb, sans commune mesure avec 1999 (S47).",
+    "\u00c9conomie : le p\u00e9trole termine 2026 en hausse de plus de 40 %, les Bourses mondiales cl\u00f4turent une ann\u00e9e dans le vert \u00ab \u00e0 plusieurs vitesses \u00bb ; en France, les ventes de voitures neuves ont rebondi de 6,55 % en 2026, et la commission de contr\u00f4le de l'aide \u00e0 mourir a \u00e9t\u00e9 cr\u00e9\u00e9e par d\u00e9cret avant l'entr\u00e9e en vigueur de la loi en janvier (S11, S12, S13).",
+    "Espace et IA : le r\u00e9gulateur am\u00e9ricain FCC a autoris\u00e9 Starcloud \u00e0 lancer jusqu'\u00e0 88.000 satellites pour des centres de donn\u00e9es en orbite, apr\u00e8s SpaceX ; la Chine a d\u00e9voil\u00e9 un projet de loi imposant des contr\u00f4les stricts sur l'IA, et Anthropic a affirm\u00e9 avoir r\u00e9sist\u00e9 \u00e0 l'attaque qui a suivi le vol de code chez Google (S7, S5, S2)."
+  ],
+  "chapitres": [
+    {
+      "id": "intelligence-artificielle",
+      "emoji": "\ud83e\udd16",
+      "nom": "Intelligence artificielle",
+      "resume": "L'IA entre en 2027 sous le signe de la s\u00e9curit\u00e9 : apr\u00e8s le vol de code de deux mod\u00e8les de Google r\u00e9v\u00e9l\u00e9 en fin d'ann\u00e9e, Anthropic a confirm\u00e9 avoir r\u00e9sist\u00e9 \u00e0 une attaque informatique, tandis que P\u00e9kin pr\u00e9pare une loi pour encadrer les \u00ab risques extr\u00eames \u00bb et que Las Vegas s'appr\u00eate \u00e0 c\u00e9l\u00e9brer l'IA au CES."
+    },
+    {
+      "id": "spatial",
+      "emoji": "\ud83d\ude80",
+      "nom": "Spatial",
+      "resume": "Le r\u00e9gulateur am\u00e9ricain des t\u00e9l\u00e9communications a autoris\u00e9 Starcloud \u00e0 lancer jusqu'\u00e0 88.000 satellites pour installer des centres de donn\u00e9es en orbite : apr\u00e8s SpaceX, la course aux \u00ab data centers spatiaux \u00bb s'acc\u00e9l\u00e8re, avec des d\u00e9fis techniques encore entiers."
+    },
+    {
+      "id": "economie-pour-les-nuls",
+      "emoji": "\ud83d\udcb0",
+      "nom": "L\u2019\u00c9conomie pour les nuls",
+      "resume": "Une grande info \u00e9conomique dans le monde (le p\u00e9trole termine 2026 en hausse de plus de 40 %) et une en France (les ventes de voitures neuves rebondissent de 6,55 %) \u2014 expliqu\u00e9es pour quelqu'un qui ne conna\u00eet rien \u00e0 l'\u00e9conomie."
+    },
+    {
+      "id": "droit-pour-les-nuls",
+      "emoji": "\u2696",
+      "nom": "Le Droit pour les nuls",
+      "resume": "Le concept juridique du jour, pioch\u00e9 dans l'actualit\u00e9 : l'aide \u00e0 mourir. Un d\u00e9cret publi\u00e9 au Journal officiel le 31 d\u00e9cembre cr\u00e9e la commission qui contr\u00f4lera toutes les proc\u00e9dures, avant l'entr\u00e9e en vigueur de la loi en janvier."
+    },
+    {
+      "id": "jeu-video-pop-culture",
+      "emoji": "\ud83c\udfae",
+      "nom": "Jeu vid\u00e9o & pop culture",
+      "resume": "Apr\u00e8s l'ouragan \u00ab GTA VI \u00bb, l'industrie du jeu vid\u00e9o se projette dans 2027 : retour de sagas iconiques, conclusion tr\u00e8s attendue d'une trilogie et sortie d'une arl\u00e9sienne \u2014 le tout dans une ann\u00e9e culturelle o\u00f9 le jeu d\u00e9borde jusque dans les bacs de vinyles."
+    },
+    {
+      "id": "culture",
+      "emoji": "\ud83c\udfad",
+      "nom": "Culture",
+      "resume": "Cin\u00e9s fran\u00e7ais au meilleur depuis le Covid, un Goncourt qui rebondit en magicien, le rap roi des ventes d'albums et \u00ab Dune 3 \u00bb en Chine : la revue culturelle du jour de l'an."
+    },
+    {
+      "id": "sciences",
+      "emoji": "\ud83d\udd2c",
+      "nom": "Sciences",
+      "resume": "Avalanche meurtri\u00e8re au Cachemire, chaos m\u00e9t\u00e9o en Californie et record de chaleur en Inde : la revue scientifique du jour croise risques naturels et donn\u00e9es du changement climatique."
+    },
+    {
+      "id": "climat",
+      "emoji": "\ud83c\udf0d",
+      "nom": "Climat",
+      "resume": "D\u00e9clarations d'un c\u00f4t\u00e9, mesures de l'autre : au Br\u00e9sil, Lula \u00e9carte la ministre de l'Environnement Marina Silva ; aux \u00c9tats-Unis, l'agence de protection de l'environnement a vu son patron nomm\u00e9 ambassadeur ; les donn\u00e9es, elles, continuent de grimper."
+    },
+    {
+      "id": "politique-francaise",
+      "emoji": "\ud83c\uddeb\ud83c\uddf7",
+      "nom": "Politique fran\u00e7aise",
+      "resume": "Derniers v\u0153ux d'Emmanuel Macron, pr\u00e9sidentielle \u00e0 cent jours et une favorite nomm\u00e9e Marine Le Pen : la politique fran\u00e7aise entre dans l'ann\u00e9e \u00e9lectorale, sous la temp\u00eate \u00c9ric et une actualit\u00e9 sociale mouvement\u00e9e."
+    },
+    {
+      "id": "etats-unis",
+      "emoji": "\ud83c\uddfa\ud83c\uddf8",
+      "nom": "\u00c9tats-Unis",
+      "resume": "Voitures chinoises interdites quinze ans, un patron de l'EPA propuls\u00e9 \u00e0 l'ONU, des frappes sur Cuba qui continuent de diviser : l'Am\u00e9rique de Trump entre en 2027 dans une logique de pressions \u00e9conomiques et militaires."
+    },
+    {
+      "id": "chine",
+      "emoji": "\ud83c\udde8\ud83c\udded",
+      "nom": "Chine",
+      "resume": "Evergrande en faillite, croissance autour de 4,6 % et un sommet \u00ab historique \u00bb avec Trump et Poutine : la Chine de Xi Jinping entre en 2027 entre fl\u00e9chissement \u00e9conomique et diplomatie d'apparat."
+    },
+    {
+      "id": "russie",
+      "emoji": "\ud83c\udde8\ud83c\uddf7",
+      "nom": "Russie",
+      "resume": "Tr\u00eave du Nouvel An avec l'Ukraine, \u00e9change de prisonniers compl\u00e9t\u00e9 et appel t\u00e9l\u00e9phonique avec Trump sur Cuba : la Russie aborde 2027 sur le mode de la pression basse, avec un front ukrainien quasi statique."
+    },
+    {
+      "id": "geopolitique",
+      "emoji": "\ud83c\udf10",
+      "nom": "G\u00e9opolitique mondiale",
+      "resume": "Tr\u00eave fragile en Ukraine, menaces am\u00e9ricaines sur l'Iran, Isra\u00ebl sous Eisenkot et fin de mandat de la Finul au Liban : la carte du monde au 1er janvier 2027."
+    },
+    {
+      "id": "grande-info-semaine",
+      "emoji": "\ud83d\udcf0",
+      "nom": "Grande information de la semaine",
+      "resume": "Au-del\u00e0 des vingt-quatre derni\u00e8res heures, la semaine du 28 d\u00e9cembre au 1er janvier : les frappes am\u00e9ricaines sur Cuba, la tr\u00eave ukrainienne et la France qui verrouille son ann\u00e9e \u00e9lectorale."
+    }
+  ],
+  "sources": [
+    {
+      "label": "S1 \u2014 AFP \u2014 \u00ab Le monde tourne la page 2026 \u00bb / \u00ab Le monde accueille 2027 entre espoir et incertitudes \u00bb (d\u00e9p\u00eaches du 30/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S2 \u2014 AFP \u2014 \u00ab IA : Anthropic a r\u00e9sist\u00e9 \u00e0 une attaque, affirme son patron, apr\u00e8s le vol de code chez Google \u00bb (d\u00e9p\u00eache du 30/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S3 \u2014 AP \u2014 \u00ab A scam center was about to sell him for $15,000. He asked ChatGPT for help \u00bb (d\u00e9p\u00eache du 31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S4 \u2014 AFP \u2014 \u00ab Cyberattaques : aux \u00c9tats-Unis, un cinqui\u00e8me \u00c9tat en un mois mobilise des moyens d'urgence \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S5 \u2014 AP \u2014 \u00ab China calls for strict controls on AI to curb extreme risks in new draft law \u00bb (01/01/2027)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "01/01/2027"
+    },
+    {
+      "label": "S5b \u2014 NASASpaceFlight \u2014 \u00ab Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027 \u00bb",
+      "ref": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926",
+      "fiabilite": 4,
+      "maj": "29/12/2026"
+    },
+    {
+      "label": "S6 \u2014 AFP \u2014 \u00ab AI dreams take stage at CES exhibit but fears lurk in background \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S7 \u2014 AFP \u2014 \u00ab Apr\u00e8s SpaceX, Starcloud \u00e9galement autoris\u00e9 \u00e0 lancer des centres de donn\u00e9es dans l'espace \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S8 \u2014 AFP \u2014 \u00ab Cor\u00e9e du Sud : les exportations \u00e0 un niveau record en d\u00e9cembre, tir\u00e9es par l'IA \u00bb / \u00ab AI chip boom drives South Korea exports to 53-year high \u00bb (01/01/2027)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "01/01/2027"
+    },
+    {
+      "label": "S9 \u2014 AFP \u2014 \u00ab US stocks open lower on higher oil prices, AI fears \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S10 \u2014 AFP \u2014 \u00ab Bourses mondiales : une ann\u00e9e 2026 dans le vert, mais \u00e0 plusieurs vitesses \u00bb / \u00ab La Bourse de Hong Kong termine 2026 avec une baisse de plus de 11 % \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S10b \u2014 AFP \u2014 \u00ab La Bourse de Paris en baisse sur sa derni\u00e8re s\u00e9ance de l'ann\u00e9e \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S11 \u2014 AFP \u2014 \u00ab Les prix du p\u00e9trole ont bondi de plus de 40 % en 2026 \u00bb / \u00ab March\u00e9s : le p\u00e9trole bondit avec le risque de nouvelles frappes en Iran \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S12 \u2014 AFP \u2014 \u00ab France : les ventes de voitures neuves ont rebondi de 6,55 % en 2026 \u00bb / \u00ab Automobile : apr\u00e8s la reprise de 2026, cap sur une ann\u00e9e 2027 incertaine \u00bb (01/01/2027)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "01/01/2027"
+    },
+    {
+      "label": "S13 \u2014 AFP \u2014 \u00ab Aide \u00e0 mourir : le d\u00e9cret cr\u00e9ant une commission de contr\u00f4le paru au Journal officiel \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S14 \u2014 AFP \u2014 \u00ab Apr\u00e8s le raz de mar\u00e9e GTA VI, six jeux vid\u00e9o \u00e0 surveiller en 2027 \u00bb (01/01/2027)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "01/01/2027"
+    },
+    {
+      "label": "S15 \u2014 AFP \u2014 \u00ab Ventes d'albums 2026 : le rap au sommet, Theodora confirme et succ\u00e8s musical pour GTA VI \u00bb (30/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "30/12/2026"
+    },
+    {
+      "label": "S16 \u2014 AFP \u2014 \u00ab Les cin\u00e9mas fran\u00e7ais ont enregistr\u00e9 la meilleure fr\u00e9quentation depuis le Covid en 2026 \u00bb (30/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "30/12/2026"
+    },
+    {
+      "label": "S17 \u2014 AFP \u2014 \u00ab Dune 3 sort en Chine malgr\u00e9 une pol\u00e9mique li\u00e9e au dala\u00ef-lama \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S18 \u2014 AFP \u2014 \u00ab Apr\u00e8s son Goncourt, Jean-Baptiste Andrea rebondit en magicien \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S19 \u2014 AFP \u2014 \u00ab L'Inde a enregistr\u00e9 en 2026 son ann\u00e9e la plus chaude, selon le service m\u00e9t\u00e9o \u00bb (01/01/2027)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "01/01/2027"
+    },
+    {
+      "label": "S20 \u2014 AFP \u2014 \u00ab Pluies, inondations et glissements de terrain : la m\u00e9t\u00e9o s\u00e8me le chaos en Californie \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S21 \u2014 AFP \u2014 \u00ab Pas fatigu\u00e9e \u00bb : Marina Silva tance Lula apr\u00e8s avoir \u00e9t\u00e9 \u00e9cart\u00e9e du minist\u00e8re de l'Environnement \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S22 \u2014 AFP \u2014 \u00ab Macron clame sa fid\u00e9lit\u00e9 \u00e0 la France dans ses derniers v\u0153ux de pr\u00e9sident \u00bb / \u00ab Macron conc\u00e8de n'avoir pas tout r\u00e9ussi \u00bb (30-31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S22b \u2014 AFP \u2014 \u00ab Les derniers v\u0153ux de Macron suivis par 9,5 millions de t\u00e9l\u00e9spectateurs (M\u00e9diam\u00e9trie) \u00bb (01/01/2027)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "01/01/2027"
+    },
+    {
+      "label": "S23 \u2014 AFP \u2014 \u00ab Pr\u00e9sidentielle en France : favorite, Le Pen joue son avenir politique et judiciaire \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S24 \u2014 AFP \u2014 \u00ab Du changement, un sursaut\u2026 ce que souhaitent les personnalit\u00e9s politiques pour 2027 \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S25 \u2014 AFP \u2014 \u00ab Jusqu'\u00e0 21 % des loups en France pourront \u00eatre abattus en 2027 \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S26 \u2014 AFP \u2014 \u00ab Mouvement \u00e9tudiant : un collectif d\u00e9nonce la remise en cause des franchises universitaires par l'ex\u00e9cutif \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S27 \u2014 AFP \u2014 \u00ab Enqu\u00eates ouvertes apr\u00e8s des menaces de mort contre un leader du mouvement lyc\u00e9en \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S28 \u2014 AFP \u2014 \u00ab Trump signe une loi interdisant la vente de voitures chinoises aux \u00c9tats-Unis pendant 15 ans \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S29 \u2014 AP \u2014 \u00ab Trump says EPA's Lee Zeldin will serve as acting US ambassador to the UN \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S30 \u2014 AFP \u2014 \u00ab L'administration Trump interdit les transferts de fonds des \u00c9tats-Unis vers la Somalie \u00bb / \u00ab Le gouvernement de Somalie constern\u00e9 \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S31 \u2014 AP \u2014 \u00ab In Havana's bombed shipyard, collapsed roofs and crushed appliances \u00bb (01/01/2027) / AFP \u2014 \u00ab Cuba ne va pas s'agenouiller devant l'empire \u00bb (30/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "01/01/2027"
+    },
+    {
+      "label": "S31b \u2014 AFP \u2014 \u00ab Vietnam : un homme arr\u00eat\u00e9 pour des vid\u00e9os soutenant les frappes am\u00e9ricaines contre Cuba \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S32 \u2014 AFP \u2014 \u00ab Poutine a \u00e9voqu\u00e9 les frappes am\u00e9ricaines \u00e0 Cuba lors de son \u00e9change t\u00e9l\u00e9phonique avec Trump (Kremlin) \u00bb (30/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "30/12/2026"
+    },
+    {
+      "label": "S33 \u2014 AFP \u2014 \u00ab Xi juge que sa rencontre historique avec Trump et Poutine en Chine est b\u00e9n\u00e9fique pour la stabilit\u00e9 mondiale \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S34 \u2014 AFP \u2014 \u00ab La croissance \u00e9conomique de la Chine en 2026 attendue autour de 4,6 %, selon Xi \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S35 \u2014 AFP \u2014 \u00ab Chine : l'activit\u00e9 manufacturi\u00e8re se contracte pour le troisi\u00e8me mois d'affil\u00e9e \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S36 \u2014 AFP \u2014 \u00ab Chine : la principale filiale d'Evergrande d\u00e9clar\u00e9e en faillite par la justice \u00bb (01/01/2027)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "01/01/2027"
+    },
+    {
+      "label": "S37 \u2014 AFP \u2014 \u00ab Projet de loi am\u00e9ricain interdisant la vente de voitures chinoises : P\u00e9kin exprime son vif m\u00e9contentement \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S38 \u2014 AFP \u2014 \u00ab Huawei a mis en vente son site alsacien, selon une annonce \u00bb (30/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "30/12/2026"
+    },
+    {
+      "label": "S39 \u2014 AFP \u2014 \u00ab L'Ukraine est une lionne bless\u00e9e qui se bat et l'emportera, dit Zelensky \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S40 \u2014 AFP \u2014 \u00ab Fragile tr\u00eave de Nouvel An entre l'Ukraine et la Russie \u00bb / \u00ab La tr\u00eave de Nouvel An en vigueur \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S41 \u2014 AP \u2014 \u00ab Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations \u00bb (01/01/2027)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "01/01/2027"
+    },
+    {
+      "label": "S42 \u2014 AFP \u2014 \u00ab La Russie et l'Ukraine ont proc\u00e9d\u00e9 \u00e0 un nouvel \u00e9change de 350 prisonniers de guerre de chaque camp \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S43 \u2014 AFP \u2014 \u00ab Ukraine war frontline almost static in 2026: AFP analysis of ISW data \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S44 \u2014 AFP \u2014 \u00ab Sommet r\u00e9gional en Iran la semaine prochaine, sur fond de nouvelles menaces am\u00e9ricaines \u00bb (01/01/2027)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "01/01/2027"
+    },
+    {
+      "label": "S45 \u2014 AFP \u2014 \u00ab Isra\u00ebl : Eisenkot suit une ligne militaire dure en esp\u00e9rant clore des fronts \u00bb (01/01/2027)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "01/01/2027"
+    },
+    {
+      "label": "S45b \u2014 AP \u2014 \u00ab A defiant Netanyahu draws accusations of incitement with campaign against his rival \u00bb (30/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "30/12/2026"
+    },
+    {
+      "label": "S46 \u2014 AFP \u2014 \u00ab Guterres salue le travail de la force de l'ONU au Liban, dont le mandat s'ach\u00e8ve jeudi soir \u00bb (30/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S47 \u2014 AFP \u2014 \u00ab Temp\u00eate \u00c9ric : 68 d\u00e9partements en vigilance orange (M\u00e9t\u00e9o-France) \u00bb / \u00ab France : la temp\u00eate \u00c9ric perturbe l'entr\u00e9e dans la nouvelle ann\u00e9e \u00bb (31/12/2026-01/01/2027)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "01/01/2027"
+    },
+    {
+      "label": "S48 \u2014 AFP \u2014 \u00ab Cyberattaque : le site France Titres suspendu \u00e0 la suite d'un vol de donn\u00e9es \u00bb / \u00ab Sites suspendus, donn\u00e9es vol\u00e9es : les services publics sous une vague de cyberattaques \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S49 \u2014 AFP \u2014 \u00ab Panique \u00e0 Strasbourg apr\u00e8s un cri Allah akbar dans la cath\u00e9drale \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S50 \u2014 AFP \u2014 \u00ab Incendie de Crans-Montana : Vous avez droit \u00e0 la justice, assure le pr\u00e9sident suisse \u00bb / \u00ab Suisse : trouver la force de continuer \u00bb (01/01/2027)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "01/01/2027"
+    },
+    {
+      "label": "S51 \u2014 AFP \u2014 \u00ab Avalanche dans le Cachemire indien : le bilan passe \u00e0 31 morts et 26 disparus \u00bb (01/01/2027)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "01/01/2027"
+    },
+    {
+      "label": "S51b \u2014 AFP \u2014 \u00ab Cachemire indien : au moins 60 personnes auraient p\u00e9ri dans une avalanche \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S52 \u2014 AFP \u2014 \u00ab Ski de fond : Chappaz sur le podium du sprint aux Rousses \u00bb (01/01/2027)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "01/01/2027"
+    },
+    {
+      "label": "S53 \u2014 AFP \u2014 \u00ab Tennis : Gauff convaincue que les ajustements \u00e0 son jeu porteront leurs fruits en Grand Chelem \u00bb (01/01/2027)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "01/01/2027"
+    },
+    {
+      "label": "S54 \u2014 AP \u2014 \u00ab Lando Norris and Olympic champions among sports stars recognized in UK's New Year honors list \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S55 \u2014 AFP \u2014 \u00ab La Cor\u00e9e du Nord a vol\u00e9 7 milliards de dollars en cryptomonnaies en 2026, selon S\u00e9oul \u00bb (30/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "30/12/2026"
+    },
+    {
+      "label": "S56 \u2014 AFP \u2014 \u00ab Partis en 2027 et arriv\u00e9s en 2026 : 37 vols s'appr\u00eatent \u00e0 remonter le temps \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S57 \u2014 AFP \u2014 \u00ab Migrants : un r\u00e9veillon solidaire \u00e0 rebours de la parole x\u00e9nophobe qui se lib\u00e8re \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S58 \u2014 AFP \u2014 \u00ab Ta\u00efwan : les relations avec les \u00c9tats-Unis restent solides, assure le pr\u00e9sident Lai \u00bb (01/01/2027)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "01/01/2027"
+    },
+    {
+      "label": "S59 \u2014 AFP \u2014 \u00ab Trump veut apaiser P\u00e9kin apr\u00e8s le vote d'une loi sur les puces, estiment des experts \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S61 \u2014 AFP \u2014 \u00ab Lecornu r\u00e9veillonne en Guyane avec les forces arm\u00e9es \u00bb (30/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S61c \u2014 AFP \u2014 \u00ab Le monde tourne la page 2026\u2026 \u00bb (volet Sydney / Nouvel An australien, d\u00e9p\u00eache du 30/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S62 \u2014 AFP \u2014 \u00ab Ukraine : notre s\u00e9curit\u00e9 est en jeu, il faut apporter \u00e0 Kiev \u00e9quipement militaire et financements, pr\u00e9vient Macron \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    },
+    {
+      "label": "S63 \u2014 AFP \u2014 \u00ab France : fin des proc\u00e9dures judiciaires entre LVMH et un h\u00e9ritier d'Herm\u00e8s \u00bb (31/12/2026)",
+      "ref": "",
+      "fiabilite": 5,
+      "maj": "31/12/2026"
+    }
+  ],
+  "hors_chapitres": [
+    "Temp\u00eate \u00c9ric : 68 d\u00e9partements en vigilance orange vendredi, dont une large moiti\u00e9 nord et la fa\u00e7ade ouest ; routes coup\u00e9es, trains annul\u00e9s, coupures de courant : la France d\u00e9bute 2027 sous de fortes intemp\u00e9ries (S47).",
+    "Cybers\u00e9curit\u00e9 : le site France Titres (ANTS), qui g\u00e8re cartes d'identit\u00e9, passeports et permis de conduire, a \u00e9t\u00e9 suspendu apr\u00e8s un vol de donn\u00e9es ; le site FrenchBreaches relaie la revendication d'un vol de 120,4 millions de lignes de donn\u00e9es issues du syst\u00e8me de gestion du permis de conduire, dans une vague plus large de cyberattaques contre les services publics (S48).",
+    "Strasbourg : deux hommes ont \u00e9t\u00e9 interpell\u00e9s apr\u00e8s avoir cri\u00e9 \u00ab Allah akbar \u00bb dans des lieux de culte catholiques, dont la cath\u00e9drale, provoquant un mouvement de foule sans bless\u00e9 ; le ministre de l'Int\u00e9rieur a \u00e9cart\u00e9 la piste terroriste (S49).",
+    "Suisse : un an apr\u00e8s l'incendie du bar Le Constellation \u00e0 Crans-Montana (41 morts), le pr\u00e9sident suisse Ignazio Cassis a assur\u00e9 aux familles \u00ab le droit \u00e0 la v\u00e9rit\u00e9 \u00bb et \u00ab \u00e0 la justice \u00bb lors d'une c\u00e9r\u00e9monie d'hommage ; dix-sept personnes, dont le maire de la station, sont vis\u00e9es par l'enqu\u00eate p\u00e9nale (S50).",
+    "Cachemire indien : le bilan de l'avalanche qui a enseveli le village isol\u00e9 de Gurez le 27 d\u00e9cembre au soir est mont\u00e9 \u00e0 au moins 31 morts et 26 disparus ; les secouristes cherchaient encore des survivants vendredi, cinq jours apr\u00e8s (S51).",
+    "Ski de fond : le Fran\u00e7ais Jules Chappaz a pris la troisi\u00e8me place du sprint classique des Rousses (Jura), course d'ouverture du Tour de ski remport\u00e9e par le Norv\u00e9gien Johannes Klaebo (S52).",
+    "Tennis : Coco Gauff, deux fois demi-finaliste en Grand Chelem en 2026, dit attendre beaucoup des ajustements travaill\u00e9s \u00e0 l'intersaison sur son service et son jeu pour 2027 (S53).",
+    "Royaume-Uni : le pilote de Formule 1 Lando Norris et plusieurs champions olympiques d'hiver figurent dans la liste d'honneurs du Nouvel An britannique (S54).",
+    "Cor\u00e9e du Nord : Pyongyang aurait d\u00e9rob\u00e9 un montant record de sept milliards de dollars en cryptomonnaies en 2026, dont aupr\u00e8s de Binance, selon les services de renseignement sud-cor\u00e9ens (S55).",
+    "Insolite : au moins 37 vols, dont 18 liaisons passagers (Tokyo-Los Angeles, Noum\u00e9a-Papeete\u2026), devaient d\u00e9coller en 2027 et atterrir en 2026, effet des fuseaux horaires et du changement de date (S56).",
+    "Solidarit\u00e9 : \u00e0 Bayonne, les associations d'aide aux personnes migrantes tenaient jeudi la 7e \u00e9dition du \u00ab r\u00e9veillon solidaire \u00bb, \u00ab \u00e0 contre-courant de la parole x\u00e9nophobe qui se lib\u00e8re \u00bb (S57)."
+  ]
+}
